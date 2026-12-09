@@ -1,0 +1,322 @@
+{
+  "data": {
+    "total": 72,
+    "limit": 72,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Checkout.AddressValidation.originalAddress",
+        "Value": "Adresse d'origine"
+      },
+      {
+        "Key": "Checkout.AddressValidation.subtitle",
+        "Value": "Pour garantir une livraison précise, nous suggérons les modifications mises en évidence ci-dessous. Veuillez choisir l'adresse que vous souhaitez utiliser. Si aucune option n'est correcte, modifiez votre adresse."
+      },
+      {
+        "Key": "Checkout.AddressValidation.suggestedAddress",
+        "Value": "Adresse suggérée"
+      },
+      {
+        "Key": "Checkout.AddressValidation.title",
+        "Value": "Vérifiez votre adresse"
+      },
+      {
+        "Key": "Checkout.Addresses.billToNewAddress",
+        "Value": "Facturer à une nouvelle adresse"
+      },
+      {
+        "Key": "Checkout.Addresses.billingAddressTitle",
+        "Value": "Adresse de facturation"
+      },
+      {
+        "Key": "Checkout.Addresses.shippingAddressTitle",
+        "Value": "Adresse de livraison"
+      },
+      {
+        "Key": "Checkout.BillToShippingAddress.cartSyncError",
+        "Value": "Nous n'avons pas pu enregistrer vos modifications. Veuillez réessayer ultérieurement."
+      },
+      {
+        "Key": "Checkout.BillToShippingAddress.title",
+        "Value": "Facturer à l'adresse de livraison"
+      },
+      {
+        "Key": "Checkout.EmptyCart.button",
+        "Value": "Commencer mes achats"
+      },
+      {
+        "Key": "Checkout.EmptyCart.title",
+        "Value": "Votre panier est vide"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.estimated",
+        "Value": "Livraison estimée"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.freeShipping",
+        "Value": "Gratuite"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.label",
+        "Value": "Livraison"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.taxToBeDetermined",
+        "Value": "À déterminer"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.withTaxes",
+        "Value": "Taxes comprises"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.withoutTaxes",
+        "Value": "Hors taxes"
+      },
+      {
+        "Key": "Checkout.LoginForm.account",
+        "Value": "Vous avez déjà un compte?"
+      },
+      {
+        "Key": "Checkout.LoginForm.ariaLabel",
+        "Value": "Email"
+      },
+      {
+        "Key": "Checkout.LoginForm.cartSyncError",
+        "Value": "Nous n'avons pas pu enregistrer vos modifications. Veuillez réessayer ultérieurement."
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.alreadyHaveAccount",
+        "Value": "Il semble que vous ayez déjà un compte."
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.forFasterCheckout",
+        "Value": "pour un paiement plus rapide."
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.signInButton",
+        "Value": "Se connecter"
+      },
+      {
+        "Key": "Checkout.LoginForm.floatingLabel",
+        "Value": "Email *"
+      },
+      {
+        "Key": "Checkout.LoginForm.invalidEmailError",
+        "Value": "Veuillez saisir une adresse email valide."
+      },
+      {
+        "Key": "Checkout.LoginForm.missingEmailError",
+        "Value": "Saisissez une adresse email."
+      },
+      {
+        "Key": "Checkout.LoginForm.placeholder",
+        "Value": "Saisissez votre adresse email"
+      },
+      {
+        "Key": "Checkout.LoginForm.signIn",
+        "Value": "Se connecter"
+      },
+      {
+        "Key": "Checkout.LoginForm.signOut",
+        "Value": "Se déconnecter"
+      },
+      {
+        "Key": "Checkout.LoginForm.switch",
+        "Value": "Voulez-vous changer de compte?"
+      },
+      {
+        "Key": "Checkout.LoginForm.title",
+        "Value": "Coordonnées"
+      },
+      {
+        "Key": "Checkout.MergedCartBanner.items.many",
+        "Value": "{{count}} articles d'une session précédente ont été ajoutés à votre panier. Veuillez vérifier votre nouveau sous-total."
+      },
+      {
+        "Key": "Checkout.MergedCartBanner.items.one",
+        "Value": "1 article d'une session précédente a été ajouté à votre panier. Veuillez vérifier votre nouveau sous-total."
+      },
+      {
+        "Key": "Checkout.OutOfStock.actions.removeOutOfStock",
+        "Value": "Retirer les articles en rupture de stock"
+      },
+      {
+        "Key": "Checkout.OutOfStock.actions.reviewCart",
+        "Value": "Vérifier le panier"
+      },
+      {
+        "Key": "Checkout.OutOfStock.alert",
+        "Value": "Rupture de stock!"
+      },
+      {
+        "Key": "Checkout.OutOfStock.lowInventory.many",
+        "Value": "Seulement {{count}} restants!"
+      },
+      {
+        "Key": "Checkout.OutOfStock.lowInventory.one",
+        "Value": "Dernier article!"
+      },
+      {
+        "Key": "Checkout.OutOfStock.message",
+        "Value": "Les articles suivants sont en rupture de stock:"
+      },
+      {
+        "Key": "Checkout.OutOfStock.title",
+        "Value": "Votre panier contient des articles en rupture de stock"
+      },
+      {
+        "Key": "Checkout.PaymentMethods.cartSyncError",
+        "Value": "Nous n'avons pas pu enregistrer vos modifications. Veuillez réessayer ultérieurement."
+      },
+      {
+        "Key": "Checkout.PaymentMethods.emptyState",
+        "Value": "Aucun moyen de paiement disponible"
+      },
+      {
+        "Key": "Checkout.PaymentMethods.title",
+        "Value": "Paiement"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.availableCreditLabel",
+        "Value": "Crédit disponible"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitError",
+        "Value": "Le paiement sur compte ne peut pas être utilisé pour cette commande car le montant de votre commande dépasse votre montant de crédit."
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarning",
+        "Value": "La limite de crédit est de {{creditLimit}}. Elle sera dépassée de {{exceededAmount}} avec cette commande."
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningMiddle",
+        "Value": ". Elle sera dépassée de"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningPrefix",
+        "Value": "La limite de crédit est de"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningSuffix",
+        "Value": "avec cette commande."
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberHint",
+        "Value": ""
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberLabel",
+        "Value": "Numéro de référence personnalisé"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberPlaceholder",
+        "Value": "Saisissez le numéro de référence personnalisé"
+      },
+      {
+        "Key": "Checkout.PlaceOrder.button",
+        "Value": "Passer la commande"
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.missingReferenceNumberError",
+        "Value": "Le numéro de référence est requis"
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberHint",
+        "Value": ""
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberLabel",
+        "Value": "Numéro de référence personnalisé"
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberPlaceholder",
+        "Value": "Saisissez le numéro de référence personnalisé"
+      },
+      {
+        "Key": "Checkout.Quote.dataError",
+        "Value": "Nous n'avons pas pu récupérer les données du devis. Veuillez réessayer ultérieurement."
+      },
+      {
+        "Key": "Checkout.Quote.permissionDenied",
+        "Value": "Vous n'avez pas l'autorisation de passer commande avec ce devis."
+      },
+      {
+        "Key": "Checkout.ServerError.button",
+        "Value": "Réessayer"
+      },
+      {
+        "Key": "Checkout.ServerError.contactSupport",
+        "Value": "Si vous continuez à rencontrer des problèmes, veuillez contacter le support."
+      },
+      {
+        "Key": "Checkout.ServerError.permissionDenied",
+        "Value": "Vous n'avez pas l'autorisation de finaliser le paiement. Veuillez contacter votre administrateur pour obtenir de l'aide."
+      },
+      {
+        "Key": "Checkout.ServerError.title",
+        "Value": "Nous n'avons pas pu traiter votre commande"
+      },
+      {
+        "Key": "Checkout.ServerError.unexpected",
+        "Value": "Une erreur inattendue s'est produite lors du traitement de votre commande. Veuillez réessayer ultérieurement."
+      },
+      {
+        "Key": "Checkout.ShippingMethods.cartSyncError",
+        "Value": "Nous n'avons pas pu enregistrer vos modifications. Veuillez réessayer ultérieurement."
+      },
+      {
+        "Key": "Checkout.ShippingMethods.emptyState",
+        "Value": "Cette commande ne peut pas être expédiée à l'adresse fournie. Veuillez vérifier les détails de l'adresse que vous avez saisis et assurez-vous qu'ils sont corrects."
+      },
+      {
+        "Key": "Checkout.ShippingMethods.title",
+        "Value": "Options de livraison"
+      },
+      {
+        "Key": "Checkout.Summary.Edit",
+        "Value": "Modifier"
+      },
+      {
+        "Key": "Checkout.Summary.heading",
+        "Value": "Votre panier ({count})"
+      },
+      {
+        "Key": "Checkout.TermsAndConditions.error",
+        "Value": "Veuillez accepter les Conditions Générales pour continuer."
+      },
+      {
+        "Key": "Checkout.TermsAndConditions.label",
+        "Value": "J'ai lu, compris et j'accepte nos <a href='https://www.adobe.com/legal/terms.html' target='_blank'>Conditions d'utilisation, Conditions de vente, Politique de confidentialité et Politique de retour</a>."
+      },
+      {
+        "Key": "Checkout.title",
+        "Value": "Paiement"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "dnt": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "Key"
+      }
+    ],
+    ":colWidths": [
+      105,
+      105
+    ]
+  },
+  ":names": [
+    "data",
+    "dnt"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}

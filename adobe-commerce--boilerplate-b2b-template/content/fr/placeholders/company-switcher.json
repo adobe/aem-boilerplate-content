@@ -1,0 +1,38 @@
+{
+  "data": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "",
+        "Value": ""
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "dnt": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "Key"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  ":names": [
+    "data",
+    "dnt"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}
