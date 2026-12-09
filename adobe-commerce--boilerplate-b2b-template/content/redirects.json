@@ -1,0 +1,25 @@
+{
+  "total": 3,
+  "limit": 3,
+  "offset": 0,
+  "data": [
+    {
+      "source": "/customer/account",
+      "destination": "/customer/account"
+    },
+    {
+      "source": "/customer/requisition-list-sharing",
+      "destination": "/customer/requisition-list-sharing"
+    },
+    {
+      "source": "/customer/requisition-list-public-share",
+      "destination": "/customer/requisition-list-public-share"
+    }
+  ],
+  ":colWidths": [
+    300,
+    300
+  ],
+  ":sheetname": "data",
+  ":type": "sheet"
+}

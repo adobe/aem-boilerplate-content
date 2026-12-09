@@ -1,0 +1,21 @@
+{
+  "total": 2,
+  "limit": 2,
+  "offset": 0,
+  "data": [
+    {
+      "key": "Product Details Page Template",
+      "value": "/docs/library/templates/product-details-page"
+    },
+    {
+      "key": "Category Page Template",
+      "value": "/docs/library/templates/category-page"
+    }
+  ],
+  ":colWidths": [
+    300,
+    737
+  ],
+  ":sheetname": "data",
+  ":type": "sheet"
+}

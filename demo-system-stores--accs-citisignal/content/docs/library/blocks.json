@@ -1,0 +1,127 @@
+{
+  "data": {
+    "total": 14,
+    "limit": 14,
+    "offset": 0,
+    "data": [
+      {
+        "name": "Hero",
+        "path": "/docs/library/blocks/hero"
+      },
+      {
+        "name": "Accordion",
+        "path": "/docs/library/blocks/accordion"
+      },
+      {
+        "name": "Cards",
+        "path": "/docs/library/blocks/cards"
+      },
+      {
+        "name": "Carousel",
+        "path": "/docs/library/blocks/carousel"
+      },
+      {
+        "name": "Columns",
+        "path": "/docs/library/blocks/columns"
+      },
+      {
+        "name": "Fragment",
+        "path": "/docs/library/blocks/fragment"
+      },
+      {
+        "name": "Metadata",
+        "path": "/docs/library/blocks/metadata"
+      },
+      {
+        "name": "Section-metadata",
+        "path": "/docs/library/blocks/section-metadata"
+      },
+      {
+        "name": "Product Recommendations",
+        "path": "/docs/library/blocks/product-recommendations"
+      },
+      {
+        "name": "Video",
+        "path": "/docs/library/blocks/video"
+      },
+      {
+        "name": "Tabs",
+        "path": "/docs/library/blocks/tabs"
+      },
+      {
+        "name": "Product-teaser",
+        "path": "/docs/library/blocks/product-teaser"
+      },
+      {
+        "name": "Hero-v2",
+        "path": "/docs/library/blocks/hero-v2"
+      },
+      {
+        "name": "Targeted-block",
+        "path": "/docs/library/blocks/targeted-block"
+      }
+    ],
+    ":colWidths": [
+      300,
+      807
+    ]
+  },
+  "options": {
+    "total": 8,
+    "limit": 8,
+    "offset": 0,
+    "data": [
+      {
+        "key": "style",
+        "blocks": "section-metadata, marketo, chart",
+        "values": "xxs-spacing | xs-spacing | s-spacing | m-spacing | l-spacing | xl-spacing | xxl-spacing | dark | light | quiet"
+      },
+      {
+        "key": "gap",
+        "blocks": "ALL",
+        "values": "100 | 200 | 300 | 400 | 500 | 600 | 700 | 800"
+      },
+      {
+        "key": "background",
+        "blocks": "section-metadata",
+        "values": "dark-grey=#676767 | light-grey=#EFEFEF | Adobe-red=#FF0000 | blue=#0077B6 | green=#00A36C | express-gradient=linear-gradient(90deg, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%)"
+      },
+      {
+        "key": "spacing",
+        "blocks": "section-metadata",
+        "values": "400 | 500 | 600 | 700 | 800"
+      },
+      {
+        "key": "spacing",
+        "blocks": "ALL",
+        "values": "100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900"
+      },
+      {
+        "key": "template",
+        "blocks": "metadata",
+        "values": "blog-post | product-page | feature-page"
+      },
+      {
+        "key": "type",
+        "blocks": "section-metadata",
+        "values": "commerce=https://content.da.live/aabsites/citisignal/media/icons/commerce-icon.png | content=https://content.da.live/aabsites/citisignal/media/icons/commerce-icon.png"
+      },
+      {
+        "key": "backgound-fit",
+        "blocks": "banner-image",
+        "values": "cover | "
+      }
+    ],
+    ":colWidths": [
+      300,
+      300,
+      300
+    ]
+  },
+  ":names": [
+    "data",
+    "options"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}

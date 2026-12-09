@@ -1,0 +1,17 @@
+{
+  "total": 1,
+  "limit": 1,
+  "offset": 0,
+  "data": [
+    {
+      "source": "/.well-known/apple-developer-merchantid-domain-association",
+      "destination": "/.well-known/apple-developer-merchantid-domain-association.bin"
+    }
+  ],
+  ":colWidths": [
+    489,
+    458
+  ],
+  ":sheetname": "data",
+  ":type": "sheet"
+}
