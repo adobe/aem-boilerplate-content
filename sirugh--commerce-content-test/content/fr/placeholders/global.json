@@ -1,0 +1,134 @@
+{
+  "data": {
+    "total": 25,
+    "limit": 25,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Global.CommerceOrderHeader.backToAllOrders",
+        "Value": "< Retour à toutes les commandes"
+      },
+      {
+        "Key": "Global.CommerceReturnHeader.backToAllReturns",
+        "Value": "< Retour à tous les retours"
+      },
+      {
+        "Key": "Global.quantityLabel",
+        "Value": "Quantité"
+      },
+      {
+        "Key": "Global.AddProductToCart",
+        "Value": "Ajouter au panier"
+      },
+      {
+        "Key": "Global.AddingToCart",
+        "Value": "Ajout au panier"
+      },
+      {
+        "Key": "Global.UpdateProductInCart",
+        "Value": "Mettre à jour dans le panier"
+      },
+      {
+        "Key": "Global.UpdatingInCart",
+        "Value": "Mise à jour du panier"
+      },
+      {
+        "Key": "Global.MiniCartAddedMessage",
+        "Value": "Produit(s) ajouté(s) à votre panier"
+      },
+      {
+        "Key": "Global.MiniCartUpdatedMessage",
+        "Value": "Produit(s) mis à jour dans votre panier"
+      },
+      {
+        "Key": "Global.CartEditButton",
+        "Value": "Modifier"
+      },
+      {
+        "Key": "Global.CartMoveToWishlist",
+        "Value": "Déplacer vers la liste de souhaits"
+      },
+      {
+        "Key": "Global.CartRemoveFromWishlist",
+        "Value": "Retirer de la liste de souhaits"
+      },
+      {
+        "Key": "Global.CartUpdatedProductMessage",
+        "Value": "{product} a été mis à jour dans votre panier."
+      },
+      {
+        "Key": "Global.CartUpdatedProductName",
+        "Value": "Produit"
+      },
+      {
+        "Key": "Global.ViewProduct",
+        "Value": "Voir le produit"
+      },
+      {
+        "Key": "Global.SelectProductOptions",
+        "Value": "Sélectionner les options"
+      },
+      {
+        "Key": "Global.Cancel",
+        "Value": "Annuler"
+      },
+      {
+        "Key": "Global.ViewAllDetails",
+        "Value": "Voir tous les détails"
+      },
+      {
+        "Key": "Global.ProductLoadError",
+        "Value": "Échec du chargement des détails du produit"
+      },
+      {
+        "Key": "Global.Search",
+        "Value": "Rechercher"
+      },
+      {
+        "Key": "Global.SearchViewAll",
+        "Value": "Tout afficher"
+      },
+      {
+        "Key": "Global.Filters",
+        "Value": "Filtres"
+      },
+      {
+        "Key": "Dropin.PriceRange.from.label",
+        "Value": "De  "
+      },
+      {
+        "Key": "Dropin.PriceRange.to.label",
+        "Value": "À  "
+      },
+      {
+        "Key": "Dropin.PriceRange.asLowAs.label",
+        "Value": "À partir de"
+      }
+    ],
+    ":colWidths": [
+      387,
+      206
+    ]
+  },
+  "dnt": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "Key"
+      }
+    ],
+    ":colWidths": [
+      128,
+      127
+    ]
+  },
+  ":names": [
+    "data",
+    "dnt"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}

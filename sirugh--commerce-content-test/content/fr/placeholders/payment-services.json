@@ -1,0 +1,90 @@
+{
+  "data": {
+    "total": 14,
+    "limit": 14,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.invalidError",
+        "Value": "Saisissez un code CVV valide."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.missingError",
+        "Value": "Ce champ est obligatoire."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.placeholder",
+        "Value": "CVV*"
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.invalidError",
+        "Value": "Saisissez une date d’expiration valide."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.missingError",
+        "Value": "Ce champ est obligatoire."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.placeholder",
+        "Value": "MM/AA*"
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.invalidError",
+        "Value": "Saisissez un numéro de carte valide."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.missingError",
+        "Value": "Ce champ est obligatoire."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.placeholder",
+        "Value": "Numéro de carte*"
+      },
+      {
+        "Key": "PaymentServices.CreditCard.messages.methodNotAvailable",
+        "Value": "Moyen de paiement non disponible. Veuillez contacter l’assistance."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.messages.methodNotLoaded",
+        "Value": "Échec du chargement du moyen de paiement. Veuillez réessayer plus tard."
+      }
+    ],
+    ":colWidths": [
+      457,
+      370
+    ]
+  },
+  "dnt": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "Key"
+      }
+    ],
+    ":colWidths": [
+      77,
+      103
+    ]
+  },
+  ":names": [
+    "data",
+    "dnt"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}
