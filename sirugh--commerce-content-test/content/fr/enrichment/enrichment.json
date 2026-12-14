@@ -1,0 +1,30 @@
+{
+  "total": 2,
+  "limit": 2,
+  "offset": 0,
+  "data": [
+    {
+      "path": "/enrichment/product-banner",
+      "title": "Product Promotion",
+      "products": "[\"24-MB03\"]",
+      "categories": "[]",
+      "positions": "[\"below-product\"]"
+    },
+    {
+      "path": "/enrichment/category-banner",
+      "title": "Category Promotion",
+      "products": "[]",
+      "categories": "[\"3\"]",
+      "positions": "[\"below-category\"]"
+    }
+  ],
+  ":colWidths": [
+    300,
+    300,
+    300,
+    300,
+    300
+  ],
+  ":sheetname": "data",
+  ":type": "sheet"
+}

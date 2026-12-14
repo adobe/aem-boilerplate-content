@@ -1,0 +1,81 @@
+{
+  "total": 7,
+  "limit": 7,
+  "offset": 0,
+  "data": [
+    {
+      "path": "/gear",
+      "title": "Gear",
+      "image": "https://www.aemshop.net/default-meta-image.png?width=1200&format=pjpg&optimize=medium",
+      "description": "",
+      "template": "plp",
+      "robots": "",
+      "lastModified": "1743222317"
+    },
+    {
+      "path": "/mini-cart",
+      "title": "Commerce Mini Cart",
+      "image": "https://www.aemshop.net/default-meta-image.png?width=1200&format=pjpg&optimize=medium",
+      "description": "",
+      "template": "",
+      "robots": "",
+      "lastModified": "1738965678"
+    },
+    {
+      "path": "/empty-cart",
+      "title": "Commerce Empty Cart",
+      "image": "https://www.aemshop.net/default-meta-image.png?width=1200&format=pjpg&optimize=medium",
+      "description": "",
+      "template": "",
+      "robots": "",
+      "lastModified": "1738965678"
+    },
+    {
+      "path": "/support",
+      "title": "Contact Us",
+      "image": "https://www.aemshop.net/default-meta-image.png?width=1200&format=pjpg&optimize=medium",
+      "description": "For support, see our public documentation or reach out to us in our Discord Server.",
+      "template": "",
+      "robots": "",
+      "lastModified": "1738965678"
+    },
+    {
+      "path": "/",
+      "title": "Home | AEM+Commerce Boilerplate",
+      "image": "https://www.aemshop.net/media_1007d92d7ce0a93cf7b6c12068ddb67667fccf266.png?width=1200&format=pjpg&optimize=medium",
+      "description": "Use this template repository as the starting point for new AEM+Commerce projects.",
+      "template": "",
+      "robots": "",
+      "lastModified": "1740605962"
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy",
+      "image": "https://www.aemshop.net/default-meta-image.png?width=1200&format=pjpg&optimize=medium",
+      "description": "This is a placeholder privacy policy page. The content here serves as a general template and should be customized to reflect the specific data handling ...",
+      "template": "",
+      "robots": "",
+      "lastModified": "1741115228"
+    },
+    {
+      "path": "/apparel",
+      "title": "Apparel",
+      "image": "https://www.aemshop.net/default-meta-image.png?width=1200&format=pjpg&optimize=medium",
+      "description": "",
+      "template": "plp",
+      "robots": "",
+      "lastModified": "1744919600"
+    }
+  ],
+  ":colWidths": [
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300
+  ],
+  ":sheetname": "data",
+  ":type": "sheet"
+}
