@@ -1,0 +1,46 @@
+{
+  "data": {
+    "total": 3,
+    "limit": 3,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Recommendations.ProductList.addToCart",
+        "Value": "Add To Cart"
+      },
+      {
+        "Key": "Recommendations.ProductList.selectOptions",
+        "Value": "Select Options"
+      },
+      {
+        "Key": "Recommendations.ProductList.viewProduct",
+        "Value": "View Product"
+      }
+    ],
+    ":colWidths": [
+      311,
+      441
+    ]
+  },
+  "dnt": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "Key"
+      }
+    ],
+    ":colWidths": [
+      84,
+      84
+    ]
+  },
+  ":names": [
+    "data",
+    "dnt"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}

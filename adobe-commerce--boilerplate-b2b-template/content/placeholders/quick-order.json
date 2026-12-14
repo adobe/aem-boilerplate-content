@@ -1,0 +1,318 @@
+{
+  "data": {
+    "total": 71,
+    "limit": 71,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "QuickOrder.Search.placeholder",
+        "Value": "Search by SKU..."
+      },
+      {
+        "Key": "QuickOrder.Search.ariaLabel",
+        "Value": "Search for products by SKU"
+      },
+      {
+        "Key": "QuickOrder.Search.emptyState",
+        "Value": "No results found"
+      },
+      {
+        "Key": "QuickOrder.Search.resultsAvailable",
+        "Value": "results available"
+      },
+      {
+        "Key": "QuickOrder.Search.resultAvailable",
+        "Value": "result available"
+      },
+      {
+        "Key": "QuickOrder.Search.srInstructions",
+        "Value": "Use arrow keys or Tab to navigate, Enter or Space to select, Escape to close."
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.title",
+        "Value": "Add Products by SKU"
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.helperText",
+        "Value": "Use commas or paragraphs to separate SKUs."
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.textArea.label",
+        "Value": "Enter Multiple SKUs"
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.textArea.placeholder",
+        "Value": "Enter SKUs here..."
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.button",
+        "Value": "Add to List"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.title",
+        "Value": "Add from File"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.helperText",
+        "Value": "File must be in .csv format and include SKU and QTY columns "
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.downloadSample",
+        "Value": "Download sample"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.inputLabel",
+        "Value": "Choose File"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.selectedFile",
+        "Value": "Selected file"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.invalidFile",
+        "Value": "Invalid CSV file"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.emptyFile",
+        "Value": "File is empty"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.missingColumns",
+        "Value": "Must contain SKU and QTY columns"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.extraColumns",
+        "Value": "Must contain only SKU and QTY columns"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.maxRowsExceeded",
+        "Value": "File exceeds maximum of {maxRows} rows"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.skuRequired",
+        "Value": "Row {rowNumber}: SKU is required"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.invalidQuantity",
+        "Value": "Row {rowNumber}: QTY must be a positive integer"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.noValidData",
+        "Value": "File contains no valid data rows"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.onlyCSV",
+        "Value": "Only CSV files are allowed"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.failedToRead",
+        "Value": "Failed to read file"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.failedToParse",
+        "Value": "Failed to parse CSV file"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.title",
+        "Value": "Enter SKU or search by Product Name"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.quantity",
+        "Value": "Quantity: "
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.price",
+        "Value": "Price: "
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.sku",
+        "Value": "SKU"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.remove",
+        "Value": "Remove"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.removeItem",
+        "Value": "Remove item"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.showOptions",
+        "Value": "Show additional options"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.hideOptions",
+        "Value": "Hide additional options"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.additionalOptions",
+        "Value": "Additional options"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.noAdditionalOptions",
+        "Value": "No additional options available"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.emptyList",
+        "Value": "No products in the list"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.productNotFound",
+        "Value": "Product not found"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.productNotFoundDescription",
+        "Value": "The product with SKU {sku} could not be found"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.configurableProductError",
+        "Value": "Configuration required"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.configurableProductErrorDescription",
+        "Value": "Use ProductOptions Slot in QuickOrderItems container to enable configurable product options."
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.configurableOptionsWarning",
+        "Value": "Product configuration required"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.configurableOptionsWarningDescription",
+        "Value": "Please select all required product options before adding to cart"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.productOptions",
+        "Value": "Product Options"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.outOfStock",
+        "Value": "Out of Stock"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.addAllToCart",
+        "Value": "Add to Cart"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.disabledMessage",
+        "Value": "Quick Order feature disabled"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.validationError",
+        "Value": "Product(s) require(s) your attention"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.backendError",
+        "Value": "An error occurred while adding products to the cart"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.success",
+        "Value": "{count} product(s) successfully added to the cart"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.partialSuccess",
+        "Value": "{count} of {total} products were added to the cart. Some products could not be added"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.unexpectedError",
+        "Value": "An unexpected error has occurred"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.imageColumn",
+        "Value": "Image"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.attributesColumn",
+        "Value": "Attributes"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.skuColumn",
+        "Value": "SKU"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.availabilityColumn",
+        "Value": "Availability"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.priceColumn",
+        "Value": "Price"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.minOrderColumn",
+        "Value": "Min Order / Pack Size"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.quantityColumn",
+        "Value": "Quantity"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.subtotalColumn",
+        "Value": "Subtotal"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.clearButton",
+        "Value": "Clear"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.saveToCsvButton",
+        "Value": "Save to CSV"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.collectDataButton",
+        "Value": "Collect Data"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.inStock",
+        "Value": "In Stock"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.outOfStock",
+        "Value": "Out of Stock"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.tableCaption",
+        "Value": "Product Variants Grid"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.quantityLabel",
+        "Value": "Quantity for"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.showAll",
+        "Value": "Show All Items"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.showLess",
+        "Value": "Show Less"
+      }
+    ],
+    ":colWidths": [
+      582,
+      454
+    ]
+  },
+  "dnt": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "Key"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  ":names": [
+    "data",
+    "dnt"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}

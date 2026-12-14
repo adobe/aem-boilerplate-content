@@ -1,0 +1,3038 @@
+{
+  "account": {
+    "total": 122,
+    "limit": 122,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Account.minifiedView.CustomerInformation.containerTitle",
+        "Value": " Paramètres du compte "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.genderMale",
+        "Value": " Mâle "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.genderFemale",
+        "Value": " Femelle "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.chartTwoSymbols",
+        "Value": " Utilisez des caractères et des chiffres ou des symboles "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.chartThreeSymbols",
+        "Value": " Utilisez des caractères, des chiffres et des symboles "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.chartFourSymbols",
+        "Value": " Utilisez des caractères majuscules, des caractères minuscules, des chiffres et des symboles "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.messageLengthPassword",
+        "Value": " Au moins {minLength} caractères de longueur "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.passwordMismatch",
+        "Value": " Les mots de passe ne correspondent pas. Veuillez vous assurer que les deux champs de mot de passe sont identiques. "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.incorrectCurrentPassword",
+        "Value": " Le mot de passe que vous avez saisi est incorrect. Veuillez vérifier et réessayer. "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.passwordUpdateMessage",
+        "Value": " Votre mot de passe a été mis à jour. "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.containerTitle",
+        "Value": " Changer le mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.currentPassword.placeholder",
+        "Value": " Mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.currentPassword.floatingLabel",
+        "Value": " Mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.newPassword.placeholder",
+        "Value": " Nouveau mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.newPassword.floatingLabel",
+        "Value": " Nouveau mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.confirmPassword.placeholder",
+        "Value": " Confirmer le nouveau mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.confirmPassword.floatingLabel",
+        "Value": " Confirmer le nouveau mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.buttonSecondary",
+        "Value": " Annuler "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.buttonPrimary",
+        "Value": " Sauvegarder "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.customerInformationCard.buttonSecondary",
+        "Value": " Changer le mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.customerInformationCard.buttonPrimary",
+        "Value": " Modifier"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.customerInformationCard.accountCreation",
+        "Value": " date de création du compte "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.containerTitle",
+        "Value": " Modifier les détails "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.buttonSecondary",
+        "Value": " Annuler "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.buttonPrimary",
+        "Value": " Sauvegarder "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.accountSuccess",
+        "Value": " Les informations de votre compte ont été mises à jour. "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.accountError",
+        "Value": " Les informations de votre compte n'ont pas été mises à jour. "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.passwordField.placeholder",
+        "Value": " Mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.passwordField.floatingLabel",
+        "Value": " Mot de passe "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.containerTitle",
+        "Value": " Adresses "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.editAddressFormTitle",
+        "Value": " Modifier l'adresse "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.differentAddressFormTitle",
+        "Value": " Livraison à la nouvelle adresse "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.viewAllAddressesButton",
+        "Value": " Liste d'adresses "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.differentAddressButton",
+        "Value": " Utilisez une autre adresse "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.actionRemove",
+        "Value": " Retirer "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.actionEdit",
+        "Value": " Modifier "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.cardLabelShipping",
+        "Value": " Expédition "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.cardLabelBilling",
+        "Value": " Facturation "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.defaultLabelText",
+        "Value": " DÉFAUT "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.removeAddressModal.title",
+        "Value": " Supprimer l'adresse "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.removeAddressModal.description",
+        "Value": " Êtes-vous sûr de vouloir supprimer cette adresse ? "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.removeAddressModal.actionCancel",
+        "Value": " Annuler "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.removeAddressModal.actionConfirm",
+        "Value": " Retirer "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.containerTitle",
+        "Value": " Commandes récentes "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.viewAllOrdersButton",
+        "Value": " Voir toutes les commandes "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.ariaLabelLink",
+        "Value": " Redirection vers les informations complètes de la commande"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.dateOrderPlaced",
+        "Value": " Date de la commande passée "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.orderNumber",
+        "Value": " Numéro de commande : "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.itemsAmount",
+        "Value": " articles "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.carrier",
+        "Value": " Transporteur: "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.returns",
+        "Value": " Retour(s) : "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.orderDate",
+        "Value": " Placé sur "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListSelectDate.pastSixMonths",
+        "Value": " Les 6 derniers mois "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListSelectDate.currentYear",
+        "Value": " Année en cours "
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListSelectDate.viewAll",
+        "Value": " Afficher tout "
+      },
+      {
+        "Key": "Account.minifiedView.EmptyList.Addresses.message",
+        "Value": " Aucune adresse enregistrée "
+      },
+      {
+        "Key": "Account.minifiedView.EmptyList.OrdersList.message",
+        "Value": " Aucune commande "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.containerTitle",
+        "Value": " Adresses "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.editAddressFormTitle",
+        "Value": " Modifier l'adresse "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.differentAddressFormTitle",
+        "Value": " Livraison à la nouvelle adresse "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.newAddressFormTitle",
+        "Value": " Ajouter une adresse "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addNewAddressButton",
+        "Value": " Créer un nouveau "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.differentAddressButton",
+        "Value": " Utilisez une autre adresse "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.actionRemove",
+        "Value": " Retirer "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.actionEdit",
+        "Value": " Modifier "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.cardLabelShipping",
+        "Value": " Expédition "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.cardLabelBilling",
+        "Value": " Facturation "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.defaultLabelText",
+        "Value": " DÉFAUT "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.removeAddressModal.title",
+        "Value": " Supprimer l'adresse "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.removeAddressModal.description",
+        "Value": " Êtes-vous sûr de vouloir supprimer cette adresse ? "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.removeAddressModal.actionCancel",
+        "Value": " Annuler "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.removeAddressModal.actionConfirm",
+        "Value": " Retirer "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.containerTitle",
+        "Value": "Vos commandes "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.ariaLabelLink",
+        "Value": " Redirection vers les informations complètes de la commande "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.dateOrderPlaced",
+        "Value": " Date de la commande passée "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.orderNumber",
+        "Value": " Numéro de commande : "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.itemsAmount",
+        "Value": " articles "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.carrier",
+        "Value": " Transporteur: "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.returns",
+        "Value": " Retour(s) : "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.orderDate",
+        "Value": " Placé sur "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListSelectDate.pastSixMonths",
+        "Value": " Les 6 derniers mois "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListSelectDate.currentYear",
+        "Value": " Année en cours "
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListSelectDate.viewAll",
+        "Value": " Afficher tout "
+      },
+      {
+        "Key": "Account.fullSizeView.EmptyList.Addresses.message",
+        "Value": " Aucune adresse enregistrée "
+      },
+      {
+        "Key": "Account.fullSizeView.EmptyList.OrdersList.message",
+        "Value": " Aucune commande "
+      },
+      {
+        "Key": "Account.AddressForm.formText.secondaryButton",
+        "Value": " Annuler "
+      },
+      {
+        "Key": "Account.AddressForm.formText.primaryButton",
+        "Value": " Sauvegarder "
+      },
+      {
+        "Key": "Account.AddressForm.formText.defaultShippingLabel",
+        "Value": " Définir comme adresse de livraison par défaut "
+      },
+      {
+        "Key": "Account.AddressForm.formText.defaultBillingLabel",
+        "Value": " Définir comme adresse de facturation par défaut "
+      },
+      {
+        "Key": "Account.AddressForm.formText.saveAddressBook",
+        "Value": " Enregistrer dans le carnet d'adresses "
+      },
+      {
+        "Key": "Account.FormText.requiredFieldError",
+        "Value": " Ce champ est obligatoire. "
+      },
+      {
+        "Key": "Account.FormText.numericError",
+        "Value": " Seules les valeurs numériques sont autorisées. "
+      },
+      {
+        "Key": "Account.FormText.alphaNumWithSpacesError",
+        "Value": " Seuls les caractères alphanumériques et les espaces sont autorisés. "
+      },
+      {
+        "Key": "Account.FormText.alphaNumericError",
+        "Value": " Seuls les caractères alphanumériques sont autorisés. "
+      },
+      {
+        "Key": "Account.FormText.alphaError",
+        "Value": " Seuls les caractères alphabétiques sont autorisés. "
+      },
+      {
+        "Key": "Account.FormText.emailError",
+        "Value": " S'il vous plaît, mettez une adresse email valide. "
+      },
+      {
+        "Key": "Account.FormText.dateError",
+        "Value": " Veuillez saisir une date valide. "
+      },
+      {
+        "Key": "Account.FormText.dateLengthError",
+        "Value": " La date doit être comprise entre {min} et {max}. "
+      },
+      {
+        "Key": "Account.FormText.urlError",
+        "Value": " Veuillez saisir une URL valide, par exemple : http://www.adobe.com. "
+      },
+      {
+        "Key": "Account.FormText.lengthTextError",
+        "Value": "La longueur du texte doit être comprise entre {min} et {max} caractères. "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.removeButton.default",
+        "Value": " Supprimer l'adresse "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.editButton.shipping",
+        "Value": " Modifier l'adresse de livraison par défaut "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.ariaLabelAddressPicker",
+        "Value": " formulaire "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.editButton.shippingAndBilling",
+        "Value": " Modifier l'adresse définie par défaut pour la livraison et la facturation "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.editButton.default",
+        "Value": " Modifier l'adresse "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.editButton.shipping",
+        "Value": " Modifier l'adresse de livraison par défaut "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.removeButton.billing",
+        "Value": " Supprimer l'adresse de facturation par défaut "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.removeButton.shipping",
+        "Value": " Supprimer l'adresse de livraison par défaut "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.editButton.billing",
+        "Value": " Modifier l'adresse de facturation par défaut "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.removeButton.default",
+        "Value": " Supprimer l'adresse "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.removeButton.shippingAndBilling",
+        "Value": " Supprimer l'adresse définie comme adresse par défaut pour la livraison et la facturation "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.editButton.shippingAndBilling",
+        "Value": " Modifier l'adresse définie par défaut pour la livraison et la facturation "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.removeButton.billing",
+        "Value": " Supprimer l'adresse de facturation par défaut "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.editButton.billing",
+        "Value": " Modifier l'adresse de facturation par défaut "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.ariaLabelAddressPicker",
+        "Value": " formulaire "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.removeButton.shippingAndBilling",
+        "Value": " Supprimer l'adresse définie comme adresse par défaut pour la livraison et la facturation "
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.editButton.default",
+        "Value": " Modifier l'adresse "
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.removeButton.shipping",
+        "Value": " Supprimer l'adresse de livraison par défaut "
+      },
+      {
+        "Key": "Account.AddressForm.fields.street.label",
+        "Value": " Adresse de la rue "
+      },
+      {
+        "Key": "Account.AddressForm.fields.street.placeholder",
+        "Value": " Entrez le nom de votre rue "
+      },
+      {
+        "Key": "Account.AddressForm.fields.street_multiline_2.label",
+        "Value": " Numéro de maison/d'appartement "
+      },
+      {
+        "Key": "Account.AddressForm.fields.street_multiline_2.placeholder",
+        "Value": " Saisissez votre numéro de maison ou d'appartement"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "auth": {
+    "total": 58,
+    "limit": 58,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Auth.PasswordValidationMessage.chartTwoSymbols",
+        "Value": " Utilisez des caractères et des chiffres ou des symboles "
+      },
+      {
+        "Key": "Auth.PasswordValidationMessage.chartThreeSymbols",
+        "Value": " Utilisez des caractères, des chiffres et des symboles "
+      },
+      {
+        "Key": "Auth.PasswordValidationMessage.chartFourSymbols",
+        "Value": " Utilisez des caractères majuscules, des caractères minuscules, des chiffres et des symboles "
+      },
+      {
+        "Key": "Auth.PasswordValidationMessage.messageLengthPassword",
+        "Value": " Au moins {minLength} caractères de longueur "
+      },
+      {
+        "Key": "Auth.ResetPasswordForm.title",
+        "Value": " Réinitialisez votre mot de passe "
+      },
+      {
+        "Key": "Auth.ResetPasswordForm.buttonPrimary",
+        "Value": " Réinitialiser le mot de passe "
+      },
+      {
+        "Key": "Auth.ResetPasswordForm.buttonSecondary",
+        "Value": " Retour à la page de connexion "
+      },
+      {
+        "Key": "Auth.SignInForm.title",
+        "Value": " Se connecter "
+      },
+      {
+        "Key": "Auth.SignInForm.buttonPrimary",
+        "Value": " Se connecter "
+      },
+      {
+        "Key": "Auth.SignInForm.buttonSecondary",
+        "Value": " S'inscrire "
+      },
+      {
+        "Key": "Auth.SignInForm.buttonTertiary",
+        "Value": " Mot de passe oublié ? "
+      },
+      {
+        "Key": "Auth.SignUpForm.title",
+        "Value": " S'inscrire "
+      },
+      {
+        "Key": "Auth.SignUpForm.buttonPrimary",
+        "Value": " Créer un compte "
+      },
+      {
+        "Key": "Auth.SignUpForm.buttonSecondary",
+        "Value": " Déjà membre ? Se connecter "
+      },
+      {
+        "Key": "Auth.SignUpForm.privacyPolicyDefaultText",
+        "Value": " J'ai lu et j'accepte les conditions d'utilisation et la politique de confidentialité. "
+      },
+      {
+        "Key": "Auth.SignUpForm.subscribedDefaultText",
+        "Value": " Abonnez-vous à notre newsletter et soyez le premier informé des nouveautés, des soldes et des offres exclusives. "
+      },
+      {
+        "Key": "Auth.SignUpForm.keepMeLoggedText",
+        "Value": " Me garder connecté après la création du compte "
+      },
+      {
+        "Key": "Auth.SignUpForm.failedCreateCustomerAddress",
+        "Value": " Impossible de créer les adresses des clients : "
+      },
+      {
+        "Key": "Auth.SignUpForm.confirmPassword.placeholder",
+        "Value": " Confirmez le mot de passe "
+      },
+      {
+        "Key": "Auth.SignUpForm.confirmPassword.floatingLabel",
+        "Value": " Confirmez le mot de passe * "
+      },
+      {
+        "Key": "Auth.SignUpForm.confirmPassword.passwordMismatch",
+        "Value": " Les mots de passe ne correspondent pas. Veuillez vous assurer que les deux champs de mot de passe sont identiques. "
+      },
+      {
+        "Key": "Auth.UpdatePasswordForm.title",
+        "Value": " Mettre à jour le mot de passe "
+      },
+      {
+        "Key": "Auth.UpdatePasswordForm.buttonPrimary",
+        "Value": " Mettre à jour le mot de passe "
+      },
+      {
+        "Key": "Auth.FormText.requiredFieldError",
+        "Value": " Ce champ est obligatoire. "
+      },
+      {
+        "Key": "Auth.FormText.numericError",
+        "Value": " Seules les valeurs numériques sont autorisées. "
+      },
+      {
+        "Key": "Auth.FormText.alphaNumWithSpacesError",
+        "Value": " Seuls les caractères alphanumériques et les espaces sont autorisés."
+      },
+      {
+        "Key": "Auth.FormText.alphaNumericError",
+        "Value": " Seuls les caractères alphanumériques sont autorisés. "
+      },
+      {
+        "Key": "Auth.FormText.alphaError",
+        "Value": " Seuls les caractères alphabétiques sont autorisés. "
+      },
+      {
+        "Key": "Auth.FormText.emailError",
+        "Value": " S'il vous plaît, mettez une adresse email valide. "
+      },
+      {
+        "Key": "Auth.FormText.dateError",
+        "Value": " Veuillez saisir une date valide. "
+      },
+      {
+        "Key": "Auth.FormText.dateLengthError",
+        "Value": " La date doit être comprise entre {min} et {max}. "
+      },
+      {
+        "Key": "Auth.FormText.dateMaxError",
+        "Value": " La date doit être inférieure ou égale à {max}. "
+      },
+      {
+        "Key": "Auth.FormText.dateMinError",
+        "Value": " La date doit être supérieure ou égale à {min}. "
+      },
+      {
+        "Key": "Auth.FormText.urlError",
+        "Value": " Veuillez saisir une URL valide, par exemple : https://www.website.com. "
+      },
+      {
+        "Key": "Auth.FormText.lengthTextError",
+        "Value": " La longueur du texte doit être comprise entre {min} et {max} caractères. "
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.title",
+        "Value": " Vérifiez votre adresse e-mail "
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.subtitle",
+        "Value": " Nous avons envoyé un courriel à "
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.mainText",
+        "Value": " Consultez votre boîte de réception et cliquez sur le lien que nous venons de vous envoyer pour confirmer votre adresse e-mail et activer votre compte. "
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.buttonSecondary",
+        "Value": " Renvoyer l'e-mail "
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.buttonPrimary",
+        "Value": " Fermer "
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.accountConfirmMessage",
+        "Value": " Compte confirmé "
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.accountConfirmationEmailSuccessMessage",
+        "Value": " Félicitations ! Votre compte à l'adresse {email} a été confirmé avec succès. "
+      },
+      {
+        "Key": "Auth.Notification.errorNotification",
+        "Value": " La mise à jour de votre mot de passe a échoué en raison d'erreurs de validation. Veuillez vérifier vos informations et réessayer. "
+      },
+      {
+        "Key": "Auth.Notification.updatePasswordMessage",
+        "Value": " Le mot de passe a été mis à jour. "
+      },
+      {
+        "Key": "Auth.Notification.updatePasswordActionMessage",
+        "Value": " Se connecter "
+      },
+      {
+        "Key": "Auth.Notification.successPasswordResetEmailNotification",
+        "Value": " Si un compte est associé à {email}, vous recevrez un courriel contenant un lien pour réinitialiser votre mot de passe. "
+      },
+      {
+        "Key": "Auth.Notification.resendEmailNotification.informationText",
+        "Value": " Ce compte n'est pas confirmé. "
+      },
+      {
+        "Key": "Auth.Notification.resendEmailNotification.buttonText",
+        "Value": " Renvoyer l'e-mail de confirmation "
+      },
+      {
+        "Key": "Auth.Notification.emailConfirmationMessage",
+        "Value": " Veuillez consulter votre boîte mail pour le lien de confirmation. "
+      },
+      {
+        "Key": "Auth.Notification.technicalErrors.technicalErrorSendEmail",
+        "Value": " Une erreur technique s'est produite lors de l'envoi du courriel. Veuillez réessayer plus tard. "
+      },
+      {
+        "Key": "Auth.SuccessNotification.headingText",
+        "Value": " Accueillir!"
+      },
+      {
+        "Key": "Auth.SuccessNotification.messageText",
+        "Value": " Nous sommes ravis de vous voir ! "
+      },
+      {
+        "Key": "Auth.SuccessNotification.primaryButtonText",
+        "Value": " Continuez vos achats "
+      },
+      {
+        "Key": "Auth.SuccessNotification.secondaryButtonText",
+        "Value": " Déconnexion "
+      },
+      {
+        "Key": "Auth.Api.customerTokenErrorMessage",
+        "Value": " Impossible de se connecter. Veuillez réessayer plus tard ou contacter l'assistance si le problème persiste. "
+      },
+      {
+        "Key": "Auth.InputPassword.placeholder",
+        "Value": " Mot de passe "
+      },
+      {
+        "Key": "Auth.InputPassword.floatingLabel",
+        "Value": " Mot de passe * "
+      },
+      {
+        "Key": "Auth.ResetPasswordForm.formAriaLabel",
+        "Value": " Formulaire de réinitialisation du mot de passe "
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "cart": {
+    "total": 160,
+    "limit": 160,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Cart.Cart.heading",
+        "Value": " Panier ({count}) "
+      },
+      {
+        "Key": "Cart.Cart.editCart",
+        "Value": " Modifier "
+      },
+      {
+        "Key": "Cart.Cart.viewAll",
+        "Value": " Voir tout dans le panier "
+      },
+      {
+        "Key": "Cart.Cart.viewMore",
+        "Value": " Voir plus "
+      },
+      {
+        "Key": "Cart.MiniCart.heading",
+        "Value": " Panier ({count}) "
+      },
+      {
+        "Key": "Cart.MiniCart.subtotal",
+        "Value": " Total "
+      },
+      {
+        "Key": "Cart.MiniCart.subtotalExcludingTaxes",
+        "Value": " Sous-total hors taxes "
+      },
+      {
+        "Key": "Cart.MiniCart.cartLink",
+        "Value": " Voir le panier "
+      },
+      {
+        "Key": "Cart.MiniCart.checkoutLink",
+        "Value": " Vérifier "
+      },
+      {
+        "Key": "Cart.EmptyCart.heading",
+        "Value": " Votre panier est vide. "
+      },
+      {
+        "Key": "Cart.EmptyCart.cta",
+        "Value": " Commencez vos achats "
+      },
+      {
+        "Key": "Cart.PriceSummary.taxToBeDetermined",
+        "Value": " À déterminer "
+      },
+      {
+        "Key": "Cart.PriceSummary.checkout",
+        "Value": " Vérifier "
+      },
+      {
+        "Key": "Cart.PriceSummary.orderSummary",
+        "Value": " Résumé de la commande "
+      },
+      {
+        "Key": "Cart.PriceSummary.subTotal.label",
+        "Value": " Total "
+      },
+      {
+        "Key": "Cart.PriceSummary.subTotal.withTaxes",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Cart.PriceSummary.subTotal.withoutTaxes",
+        "Value": " hors taxes "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.label",
+        "Value": " Expédition "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.editZipAction",
+        "Value": " Appliquer "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.estimated",
+        "Value": " Livraison estimée "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.estimatedDestination",
+        "Value": " Livraison estimée à "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.destinationLinkAriaLabel",
+        "Value": " Changer de destination"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.zipPlaceholder",
+        "Value": " Code postal "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.withTaxes",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.withoutTaxes",
+        "Value": " hors taxes "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.alternateField.zip",
+        "Value": " Estimation en fonction du pays/code postal "
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.alternateField.state",
+        "Value": " Estimation par pays/état "
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.total",
+        "Value": " Total des taxes "
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.totalOnly",
+        "Value": " Impôt "
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.breakdown",
+        "Value": " Impôts "
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.showBreakdown",
+        "Value": " Afficher le détail des taxes "
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.hideBreakdown",
+        "Value": " Masquer le détail des impôts "
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.estimated",
+        "Value": " Impôt estimé "
+      },
+      {
+        "Key": "Cart.PriceSummary.total.estimated",
+        "Value": " Total estimé "
+      },
+      {
+        "Key": "Cart.PriceSummary.total.free",
+        "Value": " Gratuit "
+      },
+      {
+        "Key": "Cart.PriceSummary.total.label",
+        "Value": " Total "
+      },
+      {
+        "Key": "Cart.PriceSummary.total.withoutTax",
+        "Value": " Total hors taxes "
+      },
+      {
+        "Key": "Cart.PriceSummary.estimatedShippingForm.country.placeholder",
+        "Value": " Pays "
+      },
+      {
+        "Key": "Cart.PriceSummary.estimatedShippingForm.state.placeholder",
+        "Value": " État "
+      },
+      {
+        "Key": "Cart.PriceSummary.estimatedShippingForm.zip.placeholder",
+        "Value": " Code postal "
+      },
+      {
+        "Key": "Cart.PriceSummary.estimatedShippingForm.apply.label",
+        "Value": " Appliquer "
+      },
+      {
+        "Key": "Cart.PriceSummary.freeShipping",
+        "Value": " Gratuit "
+      },
+      {
+        "Key": "Cart.PriceSummary.coupon.applyAction",
+        "Value": " Appliquer "
+      },
+      {
+        "Key": "Cart.PriceSummary.coupon.placeholder",
+        "Value": " Saisissez le code "
+      },
+      {
+        "Key": "Cart.PriceSummary.coupon.title",
+        "Value": " code de réduction "
+      },
+      {
+        "Key": "Cart.CartItem.discountedPrice",
+        "Value": " prix réduit "
+      },
+      {
+        "Key": "Cart.CartItem.download",
+        "Value": " déposer "
+      },
+      {
+        "Key": "Cart.CartItem.message",
+        "Value": " Note "
+      },
+      {
+        "Key": "Cart.CartItem.recipient",
+        "Value": " À "
+      },
+      {
+        "Key": "Cart.CartItem.regularPrice",
+        "Value": " Prix ​​régulier "
+      },
+      {
+        "Key": "Cart.CartItem.sender",
+        "Value": " Depuis "
+      },
+      {
+        "Key": "Cart.CartItem.file",
+        "Value": " fichier {count} "
+      },
+      {
+        "Key": "Cart.CartItem.files",
+        "Value": "{count} fichiers "
+      },
+      {
+        "Key": "Cart.CartItem.lowInventory",
+        "Value": " Il ne reste plus que {count} ! "
+      },
+      {
+        "Key": "Cart.CartItem.insufficientQuantity",
+        "Value": " Seulement {inventory} de {count} en stock "
+      },
+      {
+        "Key": "Cart.CartItem.insufficientQuantityGeneral",
+        "Value": " Pas assez d'articles à vendre "
+      },
+      {
+        "Key": "Cart.CartItem.notAvailableMessage",
+        "Value": " Quantité demandée non disponible "
+      },
+      {
+        "Key": "Cart.CartItem.discountPercentage",
+        "Value": " {réduction}% de réduction "
+      },
+      {
+        "Key": "Cart.CartItem.savingsAmount",
+        "Value": " Économies "
+      },
+      {
+        "Key": "Cart.EstimateShipping.label",
+        "Value": " Expédition "
+      },
+      {
+        "Key": "Cart.EstimateShipping.editZipAction",
+        "Value": " Appliquer "
+      },
+      {
+        "Key": "Cart.EstimateShipping.estimated",
+        "Value": " Livraison estimée "
+      },
+      {
+        "Key": "Cart.EstimateShipping.estimatedDestination",
+        "Value": " Livraison estimée à "
+      },
+      {
+        "Key": "Cart.EstimateShipping.destinationLinkAriaLabel",
+        "Value": " Changer de destination "
+      },
+      {
+        "Key": "Cart.EstimateShipping.zipPlaceholder",
+        "Value": " Code postal "
+      },
+      {
+        "Key": "Cart.EstimateShipping.withTaxes",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Cart.EstimateShipping.withoutTaxes",
+        "Value": " hors taxes "
+      },
+      {
+        "Key": "Cart.EstimateShipping.alternateField.zip",
+        "Value": " Estimation en fonction du pays/code postal "
+      },
+      {
+        "Key": "Cart.EstimateShipping.alternateField.state",
+        "Value": " Estimation par pays/état "
+      },
+      {
+        "Key": "Cart.OutOfStockMessage.heading",
+        "Value": " Votre panier contient des articles en stock limité. "
+      },
+      {
+        "Key": "Cart.OutOfStockMessage.message",
+        "Value": " Veuillez ajuster les quantités pour continuer "
+      },
+      {
+        "Key": "Cart.OutOfStockMessage.alert",
+        "Value": " En rupture de stock "
+      },
+      {
+        "Key": "Cart.OutOfStockMessage.action",
+        "Value": " Retirez du panier tous les articles en rupture de stock "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.wrapping",
+        "Value": " Emballage : "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.formMessageTitle",
+        "Value": " Message cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.modalConfirmButton",
+        "Value": " Appliquer "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.errors.empty",
+        "Value": " Veuillez saisir un code de carte cadeau. "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.title",
+        "Value": " Emballage cadeau pour "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.giftReceiptText",
+        "Value": " Le prix ne figurera pas sur le reçu ni sur la facture. "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.printedCard.inclTax",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.printedCardIncluded.title",
+        "Value": " Inclure la carte imprimée"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.itemGiftWrapping.exclTax",
+        "Value": " hors taxes "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.wrappingSubText",
+        "Value": ""
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formTo",
+        "Value": " À "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.sender",
+        "Value": " Depuis: "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formFromPlaceholder",
+        "Value": " Nom de l'expéditeur "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.giftReceiptIncluded.subtitle",
+        "Value": " Le prix ne figurera pas sur le reçu ni sur la facture. "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.printedCardIncluded.subtitle",
+        "Value": ""
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.message",
+        "Value": " Message: "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formTitle",
+        "Value": " Ajouter un message à l'article (facultatif) "
+      },
+      {
+        "Key": "Cart.CartSummaryTable.subtotal",
+        "Value": " Total "
+      },
+      {
+        "Key": "Cart.CartSummaryTable.item",
+        "Value": " Article "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.ariaLabelModalClose",
+        "Value": " fermer "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.appliedGiftCards.label.plural",
+        "Value": " cartes-cadeaux "
+      },
+      {
+        "Key": "Cart.GiftOptions.formText.requiredFieldError",
+        "Value": " Ce champ est obligatoire "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.giftMessageTitle",
+        "Value": " Message cadeau "
+      },
+      {
+        "Key": "Cart.CartSummaryTable.mobilePrice",
+        "Value": " Prix "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formFromPlaceholder",
+        "Value": " Nom de l'expéditeur "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formFrom",
+        "Value": " Depuis "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.title",
+        "Value": " Options de commande de cadeaux sélectionnées "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formTitle",
+        "Value": " Ajouter un message à la commande (facultatif) "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.giftWrapOptions",
+        "Value": " Option d'emballage : "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.appliedGiftCards.label.singular",
+        "Value": " carte-cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.ariaLabelModalOpen",
+        "Value": " ouvrir "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.modalCancelButton",
+        "Value": " Annuler "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.orderGiftWrapping.exclTax",
+        "Value": " hors taxes "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.printedCard.exclTax",
+        "Value": " hors taxes "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.printedCardIncluded.subtitle",
+        "Value": ""
+      },
+      {
+        "Key": "Cart.PriceSummary.coupon.ariaLabelRemove",
+        "Value": " Supprimer le coupon"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.orderGiftWrapping.title",
+        "Value": " Emballage cadeau sur commande "
+      },
+      {
+        "Key": "Cart.CartItem.includingTax",
+        "Value": " Taxes incluses "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.printCardText",
+        "Value": ""
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.title",
+        "Value": " Cet article est un cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formTo",
+        "Value": " À "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.ariaLabelRemove",
+        "Value": " Retirer la carte-cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formFrom",
+        "Value": " Depuis "
+      },
+      {
+        "Key": "Cart.CartSummaryTable.mobileSubtotal",
+        "Value": " Total "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.orderGiftWrapping.inclTax",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.appliedGiftCards.remainingBalance",
+        "Value": " Solde restant "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formToPlaceholder",
+        "Value": " Nom du destinataire "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.formTitle",
+        "Value": " Votre message cadeau "
+      },
+      {
+        "Key": "Cart.CartSummaryTable.qty",
+        "Value": " Qté "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.printCard",
+        "Value": " Utiliser la carte imprimée "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.giftOptionsWrap.title",
+        "Value": " Emballez cette commande comme cadeau "
+      },
+      {
+        "Key": "Cart.CartSummaryTable.price",
+        "Value": " Prix "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formToPlaceholder",
+        "Value": " Nom du destinataire "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.giftReceiptIncluded.subtitle",
+        "Value": " Le prix ne figurera pas sur le reçu ni sur la facture. "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.defaultTitle",
+        "Value": " Emballage cadeau pour chariot "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.recipient",
+        "Value": " À: "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.giftReceiptIncluded.title",
+        "Value": " Utilisez le reçu-cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.ariaLabelModal",
+        "Value": " Modèle de cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formMessagePlaceholder",
+        "Value": " Message cadeau "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.ariaLabel",
+        "Value": " Saisissez le code de la carte cadeau "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.printedCard.title",
+        "Value": " Carte imprimée "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.wrappingText",
+        "Value": " Choix d'emballage "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.giftWrap",
+        "Value": " Emballez cette commande comme cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.giftOptionsWrap.subtitle",
+        "Value": " Option d'emballage :"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.applyAction",
+        "Value": " Appliquer "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.label",
+        "Value": " Carte-cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.customize",
+        "Value": " Personnaliser "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.giftMessageTitle",
+        "Value": " Message cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.giftOptionsWrap.subtitle",
+        "Value": " Option d'emballage : "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.itemGiftWrapping.inclTax",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.title",
+        "Value": " Carte-cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.formTo",
+        "Value": " À "
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.ariaLabelWrapping",
+        "Value": " Options d'emballage "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.giftReceiptIncluded.title",
+        "Value": " Utilisez le reçu-cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.customize",
+        "Value": " Personnaliser "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.giftReceipt",
+        "Value": " Utilisez le reçu-cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.giftOptionsWrap.title",
+        "Value": " Emballez cet article comme cadeau "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.accordionHeading",
+        "Value": " options cadeaux "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.accordionHeading",
+        "Value": " options cadeaux "
+      },
+      {
+        "Key": "Cart.PriceSummary.total.saved",
+        "Value": " Total des économies réalisées "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formMessagePlaceholder",
+        "Value": " Message cadeau "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.itemGiftWrapping.title",
+        "Value": " Emballage cadeau "
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.placeholder",
+        "Value": " Saisissez le code "
+      },
+      {
+        "Key": "Cart.CartSummaryTable.mobileQty",
+        "Value": " Qté "
+      },
+      {
+        "Key": "Cart.CartItem.excludingTax",
+        "Value": " Hors taxes "
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.formFrom",
+        "Value": " Depuis "
+      },
+      {
+        "Key": "Cart.GiftOptions.product.printedCardIncluded.title",
+        "Value": " Inclure la carte imprimée "
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "checkout": {
+    "total": 72,
+    "limit": 72,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Checkout.AddressValidation.originalAddress",
+        "Value": " Adresse d'origine "
+      },
+      {
+        "Key": "Checkout.AddressValidation.subtitle",
+        "Value": " Pour garantir une livraison correcte, nous vous suggérons les modifications indiquées ci-dessous. Veuillez choisir l'adresse que vous souhaitez utiliser. Si aucune des options ne convient, modifiez votre adresse. "
+      },
+      {
+        "Key": "Checkout.AddressValidation.suggestedAddress",
+        "Value": " Adresse suggérée "
+      },
+      {
+        "Key": "Checkout.AddressValidation.title",
+        "Value": " Vérifiez votre adresse"
+      },
+      {
+        "Key": "Checkout.Addresses.billToNewAddress",
+        "Value": " Facturer à la nouvelle adresse "
+      },
+      {
+        "Key": "Checkout.Addresses.billingAddressTitle",
+        "Value": " Adresse de facturation "
+      },
+      {
+        "Key": "Checkout.Addresses.shippingAddressTitle",
+        "Value": " Adresse de livraison "
+      },
+      {
+        "Key": "Checkout.BillToShippingAddress.cartSyncError",
+        "Value": " Nous n'avons pas pu enregistrer vos modifications. Veuillez réessayer plus tard. "
+      },
+      {
+        "Key": "Checkout.BillToShippingAddress.title",
+        "Value": " Adresse de facturation "
+      },
+      {
+        "Key": "Checkout.EmptyCart.button",
+        "Value": " Commencez vos achats "
+      },
+      {
+        "Key": "Checkout.EmptyCart.title",
+        "Value": " Votre panier est vide. "
+      },
+      {
+        "Key": "Checkout.EstimateShipping.estimated",
+        "Value": " Livraison estimée "
+      },
+      {
+        "Key": "Checkout.EstimateShipping.freeShipping",
+        "Value": " Gratuit "
+      },
+      {
+        "Key": "Checkout.EstimateShipping.label",
+        "Value": " Expédition "
+      },
+      {
+        "Key": "Checkout.EstimateShipping.taxToBeDetermined",
+        "Value": " À déterminer "
+      },
+      {
+        "Key": "Checkout.EstimateShipping.withTaxes",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Checkout.EstimateShipping.withoutTaxes",
+        "Value": " Hors taxes "
+      },
+      {
+        "Key": "Checkout.LoginForm.account",
+        "Value": " Vous avez déjà un compte ? "
+      },
+      {
+        "Key": "Checkout.LoginForm.ariaLabel",
+        "Value": " E-mail "
+      },
+      {
+        "Key": "Checkout.LoginForm.cartSyncError",
+        "Value": " Nous n'avons pas pu enregistrer vos modifications. Veuillez réessayer plus tard. "
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.alreadyHaveAccount",
+        "Value": " Il semblerait que vous ayez déjà un compte. "
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.forFasterCheckout",
+        "Value": " pour un passage en caisse plus rapide. "
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.signInButton",
+        "Value": " Se connecter "
+      },
+      {
+        "Key": "Checkout.LoginForm.floatingLabel",
+        "Value": " E-mail * "
+      },
+      {
+        "Key": "Checkout.LoginForm.invalidEmailError",
+        "Value": " S'il vous plaît, mettez une adresse email valide. "
+      },
+      {
+        "Key": "Checkout.LoginForm.missingEmailError",
+        "Value": " Veuillez saisir une adresse e-mail. "
+      },
+      {
+        "Key": "Checkout.LoginForm.placeholder",
+        "Value": " Saisissez votre adresse e-mail "
+      },
+      {
+        "Key": "Checkout.LoginForm.signIn",
+        "Value": " Se connecter "
+      },
+      {
+        "Key": "Checkout.LoginForm.signOut",
+        "Value": " Se déconnecter "
+      },
+      {
+        "Key": "Checkout.LoginForm.switch",
+        "Value": " Voulez-vous changer de compte ? "
+      },
+      {
+        "Key": "Checkout.LoginForm.title",
+        "Value": " Coordonnées "
+      },
+      {
+        "Key": "Checkout.MergedCartBanner.items.many",
+        "Value": " {{count}} articles d'une session précédente ont été ajoutés à votre panier. Veuillez vérifier votre nouveau sous-total."
+      },
+      {
+        "Key": "Checkout.MergedCartBanner.items.one",
+        "Value": " Un article d'une session précédente a été ajouté à votre panier. Veuillez vérifier votre nouveau sous-total. "
+      },
+      {
+        "Key": "Checkout.OutOfStock.actions.removeOutOfStock",
+        "Value": " Retirer les articles en rupture de stock "
+      },
+      {
+        "Key": "Checkout.OutOfStock.actions.reviewCart",
+        "Value": " Avis sur le panier "
+      },
+      {
+        "Key": "Checkout.OutOfStock.alert",
+        "Value": " En rupture de stock! "
+      },
+      {
+        "Key": "Checkout.OutOfStock.lowInventory.many",
+        "Value": " Il ne reste plus que {{count}} ! "
+      },
+      {
+        "Key": "Checkout.OutOfStock.lowInventory.one",
+        "Value": " Dernier article ! "
+      },
+      {
+        "Key": "Checkout.OutOfStock.message",
+        "Value": " Les articles suivants sont en rupture de stock : "
+      },
+      {
+        "Key": "Checkout.OutOfStock.title",
+        "Value": " Votre panier contient des articles en rupture de stock. "
+      },
+      {
+        "Key": "Checkout.PaymentMethods.cartSyncError",
+        "Value": " Nous n'avons pas pu enregistrer vos modifications. Veuillez réessayer plus tard. "
+      },
+      {
+        "Key": "Checkout.PaymentMethods.emptyState",
+        "Value": " Aucun mode de paiement disponible "
+      },
+      {
+        "Key": "Checkout.PaymentMethods.title",
+        "Value": " Paiement "
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.availableCreditLabel",
+        "Value": " Crédit disponible "
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitError",
+        "Value": " Le paiement sur compte ne peut pas être utilisé pour cette commande car le montant de votre commande dépasse votre limite de crédit. "
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarning",
+        "Value": " La limite de crédit est de {{creditLimit}}. Elle sera dépassée de {{exceededAmount}} avec cette commande. "
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningMiddle",
+        "Value": " Il sera dépassé par "
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningPrefix",
+        "Value": " La limite de crédit est "
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningSuffix",
+        "Value": " avec cette commande. "
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberHint",
+        "Value": ""
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberLabel",
+        "Value": " Numéro de référence personnalisé "
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberPlaceholder",
+        "Value": " Saisissez le numéro de référence personnalisé "
+      },
+      {
+        "Key": "Checkout.PlaceOrder.button",
+        "Value": " Passer la commande "
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.missingReferenceNumberError",
+        "Value": " Un numéro de référence est requis. "
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberHint",
+        "Value": ""
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberLabel",
+        "Value": " Numéro de référence personnalisé "
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberPlaceholder",
+        "Value": " Saisissez le numéro de référence personnalisé "
+      },
+      {
+        "Key": "Checkout.Quote.dataError",
+        "Value": " Impossible de récupérer les données du devis. Veuillez réessayer plus tard."
+      },
+      {
+        "Key": "Checkout.Quote.permissionDenied",
+        "Value": " Vous n'êtes pas autorisé à finaliser la commande avec ce devis. "
+      },
+      {
+        "Key": "Checkout.ServerError.button",
+        "Value": " Essayer à nouveau "
+      },
+      {
+        "Key": "Checkout.ServerError.contactSupport",
+        "Value": " Si vous continuez à rencontrer des problèmes, veuillez contacter l'assistance. "
+      },
+      {
+        "Key": "Checkout.ServerError.permissionDenied",
+        "Value": " Vous n'êtes pas autorisé à finaliser votre commande. Veuillez contacter votre administrateur pour obtenir de l'aide. "
+      },
+      {
+        "Key": "Checkout.ServerError.title",
+        "Value": " Nous n'avons pas pu traiter votre commande. "
+      },
+      {
+        "Key": "Checkout.ServerError.unexpected",
+        "Value": " Une erreur inattendue s'est produite lors du traitement de votre commande. Veuillez réessayer plus tard. "
+      },
+      {
+        "Key": "Checkout.ShippingMethods.cartSyncError",
+        "Value": " Nous n'avons pas pu enregistrer vos modifications. Veuillez réessayer plus tard. "
+      },
+      {
+        "Key": "Checkout.ShippingMethods.emptyState",
+        "Value": " Cette commande ne peut être expédiée à l'adresse indiquée. Veuillez vérifier les informations d'adresse saisies et vous assurer de leur exactitude. "
+      },
+      {
+        "Key": "Checkout.ShippingMethods.title",
+        "Value": " Options de livraison "
+      },
+      {
+        "Key": "Checkout.Summary.Edit",
+        "Value": " Modifier "
+      },
+      {
+        "Key": "Checkout.Summary.heading",
+        "Value": " Votre panier ({count}) "
+      },
+      {
+        "Key": "Checkout.TermsAndConditions.error",
+        "Value": " Veuillez accepter les conditions générales pour continuer. "
+      },
+      {
+        "Key": "Checkout.TermsAndConditions.label",
+        "Value": " J'ai lu, compris et accepté nos <a href='https://www.adobe.com/legal/terms.html' target='_blank'>Conditions d'utilisation, Conditions de vente, Politique de confidentialité et Politique de retour</a>. "
+      },
+      {
+        "Key": "Checkout.title",
+        "Value": " Vérifier "
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "dnt": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "Key"
+      }
+    ],
+    ":colWidths": [
+      136,
+      136
+    ]
+  },
+  "global": {
+    "total": 25,
+    "limit": 25,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Global.CommerceOrderHeader.backToAllOrders",
+        "Value": " < Retour à toutes les commandes "
+      },
+      {
+        "Key": "Global.CommerceReturnHeader.backToAllReturns",
+        "Value": " < Retour à tous les retours "
+      },
+      {
+        "Key": "Global.quantityLabel",
+        "Value": " Quantité "
+      },
+      {
+        "Key": "Global.AddProductToCart",
+        "Value": " Ajouter au panier "
+      },
+      {
+        "Key": "Global.AddingToCart",
+        "Value": " Ajouter au panier "
+      },
+      {
+        "Key": "Global.UpdateProductInCart",
+        "Value": " Mise à jour dans le panier "
+      },
+      {
+        "Key": "Global.UpdatingInCart",
+        "Value": " Mise à jour du panier "
+      },
+      {
+        "Key": "Global.MiniCartAddedMessage",
+        "Value": " Produit(s) ajouté(s) à votre panier "
+      },
+      {
+        "Key": "Global.MiniCartUpdatedMessage",
+        "Value": " Produit(s) mis à jour dans votre panier "
+      },
+      {
+        "Key": "Global.CartEditButton",
+        "Value": " Modifier"
+      },
+      {
+        "Key": "Global.CartMoveToWishlist",
+        "Value": " Ajouter à la liste de souhaits "
+      },
+      {
+        "Key": "Global.CartRemoveFromWishlist",
+        "Value": " Retirer de la liste de souhaits "
+      },
+      {
+        "Key": "Global.CartUpdatedProductMessage",
+        "Value": " {product} a été mis à jour dans votre panier. "
+      },
+      {
+        "Key": "Global.CartUpdatedProductName",
+        "Value": " Produit "
+      },
+      {
+        "Key": "Global.ViewProduct",
+        "Value": " Voir le produit "
+      },
+      {
+        "Key": "Global.SelectProductOptions",
+        "Value": " Sélectionner les options "
+      },
+      {
+        "Key": "Global.Cancel",
+        "Value": " Annuler "
+      },
+      {
+        "Key": "Global.ViewAllDetails",
+        "Value": " Voir tous les détails "
+      },
+      {
+        "Key": "Global.ProductLoadError",
+        "Value": " Impossible de charger les détails du produit "
+      },
+      {
+        "Key": "Global.Search",
+        "Value": " Recherche "
+      },
+      {
+        "Key": "Global.SearchViewAll",
+        "Value": " Afficher tout "
+      },
+      {
+        "Key": "Global.Filters",
+        "Value": " Filtres "
+      },
+      {
+        "Key": "Dropin.PriceRange.from.label",
+        "Value": " Depuis "
+      },
+      {
+        "Key": "Dropin.PriceRange.to.label",
+        "Value": " À "
+      },
+      {
+        "Key": "Dropin.PriceRange.asLowAs.label",
+        "Value": " Aussi bas que "
+      }
+    ],
+    ":colWidths": [
+      387,
+      206
+    ]
+  },
+  "order": {
+    "total": 223,
+    "limit": 223,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Order.CreateReturn.headerText",
+        "Value": " Retourner les articles "
+      },
+      {
+        "Key": "Order.CreateReturn.downloadableCount",
+        "Value": " Fichiers "
+      },
+      {
+        "Key": "Order.CreateReturn.returnedItems",
+        "Value": " Articles retournés : "
+      },
+      {
+        "Key": "Order.CreateReturn.stockStatus.inStock",
+        "Value": " En stock "
+      },
+      {
+        "Key": "Order.CreateReturn.stockStatus.outOfStock",
+        "Value": " En rupture de stock "
+      },
+      {
+        "Key": "Order.CreateReturn.giftCard.sender",
+        "Value": " Expéditeur "
+      },
+      {
+        "Key": "Order.CreateReturn.giftCard.recipient",
+        "Value": " Destinataire "
+      },
+      {
+        "Key": "Order.CreateReturn.giftCard.message",
+        "Value": " Note "
+      },
+      {
+        "Key": "Order.CreateReturn.success.title",
+        "Value": " Retour soumis "
+      },
+      {
+        "Key": "Order.CreateReturn.success.message",
+        "Value": " Votre demande de retour a bien été soumise. "
+      },
+      {
+        "Key": "Order.CreateReturn.buttons.nextStep",
+        "Value": " Continuer "
+      },
+      {
+        "Key": "Order.CreateReturn.buttons.backStep",
+        "Value": " Dos "
+      },
+      {
+        "Key": "Order.CreateReturn.buttons.submit",
+        "Value": " Soumettre le retour "
+      },
+      {
+        "Key": "Order.CreateReturn.buttons.backStore",
+        "Value": " Retour à la commande "
+      },
+      {
+        "Key": "Order.OrderCostSummary.headerText",
+        "Value": " Résumé de la commande"
+      },
+      {
+        "Key": "Order.OrderCostSummary.headerReturnText",
+        "Value": " Résumé du retour "
+      },
+      {
+        "Key": "Order.OrderCostSummary.subtotal.title",
+        "Value": " Total "
+      },
+      {
+        "Key": "Order.OrderCostSummary.shipping.title",
+        "Value": " Expédition "
+      },
+      {
+        "Key": "Order.OrderCostSummary.shipping.freeShipping",
+        "Value": " Livraison gratuite "
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.accordionTitle",
+        "Value": " Impôts "
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.accordionTotalTax",
+        "Value": " Total des taxes "
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.totalExcludingTaxes",
+        "Value": " Total hors taxes "
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.title",
+        "Value": " Impôt "
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.incl",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.excl",
+        "Value": " Hors taxes "
+      },
+      {
+        "Key": "Order.OrderCostSummary.discount.title",
+        "Value": " Rabais "
+      },
+      {
+        "Key": "Order.OrderCostSummary.discount.subtitle",
+        "Value": " réduction "
+      },
+      {
+        "Key": "Order.OrderCostSummary.total.title",
+        "Value": " Total "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.viewAllOrdersButton",
+        "Value": " Voir tous les retours "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.ariaLabelLink",
+        "Value": " Redirection vers les informations complètes de la commande "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.emptyOrdersListMessage",
+        "Value": " Aucun retour "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.minifiedViewTitle",
+        "Value": " Retours récents "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.orderNumber",
+        "Value": " Numéro de commande : "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnNumber",
+        "Value": " Numéro de retour : "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.carrier",
+        "Value": " Transporteur: "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.itemText.none",
+        "Value": ""
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.itemText.one",
+        "Value": " article "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.itemText.many",
+        "Value": " articles "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.pending",
+        "Value": " En attente "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.authorized",
+        "Value": " Autorisé "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.partiallyAuthorized",
+        "Value": " Autorisation partielle "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.received",
+        "Value": " Reçu "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.partiallyReceived",
+        "Value": " Reçu partiellement"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.approved",
+        "Value": " Approuvé "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.partiallyApproved",
+        "Value": " Approuvé partiellement "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.rejected",
+        "Value": " Rejeté "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.partiallyRejected",
+        "Value": " Rejeté partiellement "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.denied",
+        "Value": " Refusé "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.processedAndClosed",
+        "Value": " Traitement et fermeture effectués "
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.closed",
+        "Value": " Fermé "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.viewAllOrdersButton",
+        "Value": " Voir toutes les commandes "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.ariaLabelLink",
+        "Value": " Redirection vers les informations complètes de la commande "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.emptyOrdersListMessage",
+        "Value": " Aucun retour "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.minifiedViewTitle",
+        "Value": " Retours "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.orderNumber",
+        "Value": " Numéro de commande : "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnNumber",
+        "Value": " Numéro de retour : "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.carrier",
+        "Value": " Transporteur: "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.itemText.none",
+        "Value": ""
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.itemText.one",
+        "Value": " article "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.itemText.many",
+        "Value": " articles "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.pending",
+        "Value": " En attente "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.authorized",
+        "Value": " Autorisé "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.partiallyAuthorized",
+        "Value": " Autorisation partielle "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.received",
+        "Value": " Reçu "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.partiallyReceived",
+        "Value": " Reçu partiellement "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.approved",
+        "Value": " Approuvé "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.partiallyApproved",
+        "Value": " Approuvé partiellement "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.rejected",
+        "Value": " Rejeté "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.partiallyRejected",
+        "Value": " Rejeté partiellement"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.denied",
+        "Value": " Refusé "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.processedAndClosed",
+        "Value": " Traité et fermé "
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.closed",
+        "Value": " Fermé "
+      },
+      {
+        "Key": "Order.OrderProductListContent.cancelledTitle",
+        "Value": " Annulé "
+      },
+      {
+        "Key": "Order.OrderProductListContent.allOrdersTitle",
+        "Value": " Votre commande "
+      },
+      {
+        "Key": "Order.OrderProductListContent.returnedTitle",
+        "Value": " Retourné "
+      },
+      {
+        "Key": "Order.OrderProductListContent.refundedTitle",
+        "Value": " Votre remboursement "
+      },
+      {
+        "Key": "Order.OrderProductListContent.downloadableCount",
+        "Value": " Fichiers "
+      },
+      {
+        "Key": "Order.OrderProductListContent.stockStatus.inStock",
+        "Value": " En stock "
+      },
+      {
+        "Key": "Order.OrderProductListContent.stockStatus.outOfStock",
+        "Value": " En rupture de stock "
+      },
+      {
+        "Key": "Order.OrderProductListContent.GiftCard.sender",
+        "Value": " Expéditeur "
+      },
+      {
+        "Key": "Order.OrderProductListContent.GiftCard.recipient",
+        "Value": " Destinataire "
+      },
+      {
+        "Key": "Order.OrderProductListContent.GiftCard.message",
+        "Value": " Note "
+      },
+      {
+        "Key": "Order.OrderSearchForm.title",
+        "Value": " Saisissez vos informations pour consulter les détails de la commande "
+      },
+      {
+        "Key": "Order.OrderSearchForm.description",
+        "Value": " Vous trouverez votre numéro de commande sur le reçu que vous avez reçu par courriel. "
+      },
+      {
+        "Key": "Order.OrderSearchForm.button",
+        "Value": " Voir la commande "
+      },
+      {
+        "Key": "Order.OrderSearchForm.email",
+        "Value": " E-mail "
+      },
+      {
+        "Key": "Order.OrderSearchForm.lastname",
+        "Value": " Nom de famille "
+      },
+      {
+        "Key": "Order.OrderSearchForm.orderNumber",
+        "Value": " Numéro de commande "
+      },
+      {
+        "Key": "Order.Form.notifications.requiredFieldError",
+        "Value": " Ce champ est obligatoire. "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.orderNumber",
+        "Value": " Numéro de commande : "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.returnNumber",
+        "Value": " Numéro de retour : "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.itemText.none",
+        "Value": ""
+      },
+      {
+        "Key": "Order.ShippingStatusCard.itemText.one",
+        "Value": " Contenu du colis ({{count}} article) "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.itemText.many",
+        "Value": " Contenu du colis ({{count}} articles) "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.trackButton",
+        "Value": " Suivi du colis "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.carrier",
+        "Value": " Transporteur: "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.prepositionOf",
+        "Value": " de "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.returnOrderCardTitle",
+        "Value": "Détails du colis "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.shippingCardTitle",
+        "Value": " Détails du colis "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.shippingInfoTitle",
+        "Value": " Informations sur la livraison "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.notYetShippedTitle",
+        "Value": " Pas encore expédié "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.notYetShippedImagesTitle.singular",
+        "Value": " Contenu du colis ({{count}} article) "
+      },
+      {
+        "Key": "Order.ShippingStatusCard.notYetShippedImagesTitle.plural",
+        "Value": " Contenu du colis ({{count}} articles) "
+      },
+      {
+        "Key": "Order.OrderStatusContent.noInfoTitle",
+        "Value": " Revenez consulter cette page ultérieurement pour plus de détails. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnMessage",
+        "Value": " La commande a été passée le {ORDER_CREATE_DATE} et votre procédure de retour a débuté le {RETURN_CREATE_DATE}. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.pending",
+        "Value": " En attente "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.authorized",
+        "Value": " Autorisé "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.partiallyAuthorized",
+        "Value": " Autorisation partielle "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.received",
+        "Value": " Reçu "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.partiallyReceived",
+        "Value": " Reçu partiellement "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.approved",
+        "Value": " Approuvé "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.partiallyApproved",
+        "Value": " Approuvé partiellement "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.rejected",
+        "Value": " Rejeté "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.partiallyRejected",
+        "Value": " Rejeté partiellement "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.denied",
+        "Value": " Refusé "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.processedAndClosed",
+        "Value": " Traitement et fermeture effectués "
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.closed",
+        "Value": " Fermé "
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.cancel",
+        "Value": " Annuler la commande "
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.createReturn",
+        "Value": " Retourner ou remplacer "
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.createAnotherReturn",
+        "Value": " Commencez un autre retour "
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.reorder",
+        "Value": " Réorganiser "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPending.title",
+        "Value": " En attente "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPending.message",
+        "Value": " Votre commande a bien été enregistrée le {DATE} et est en cours de traitement. Consultez cette page ultérieurement pour plus de détails lors de l'expédition de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPending.messageWithoutDate",
+        "Value": "Votre commande est en cours de traitement. Consultez cette page ultérieurement pour plus de détails lors de l'expédition de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderProcessing.title",
+        "Value": " Traitement "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderProcessing.message",
+        "Value": " Votre commande a bien été enregistrée le {DATE} et est en cours de traitement. Consultez cette page ultérieurement pour plus de détails lors de l'expédition de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderProcessing.messageWithoutDate",
+        "Value": " Votre commande est en cours de traitement. Consultez cette page ultérieurement pour plus de détails lors de l'expédition de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderOnHold.title",
+        "Value": " En attente "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderOnHold.message",
+        "Value": " Un problème est survenu lors du traitement de votre commande du {DATE}. Veuillez réessayer plus tard ou nous contacter à l'adresse support@adobe.com pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderOnHold.messageWithoutDate",
+        "Value": " Un problème est survenu lors du traitement de votre commande. Veuillez réessayer plus tard ou nous contacter à l'adresse support@adobe.com pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderReceived.title",
+        "Value": " Commande reçue "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderReceived.message",
+        "Value": " Votre commande a bien été enregistrée le {DATE} et est en cours de traitement. Consultez cette page ultérieurement pour plus de détails lors de l'expédition de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderReceived.messageWithoutDate",
+        "Value": " Votre commande est en cours de traitement. Consultez cette page ultérieurement pour plus de détails lors de l'expédition de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderComplete.title",
+        "Value": " Complet "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderComplete.message",
+        "Value": " Votre commande est terminée. Besoin d'aide ? Contactez-nous à l'adresse support@adobe.com "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderCanceled.title",
+        "Value": " Annulé "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderCanceled.message",
+        "Value": " Vous avez annulé cette commande. Le remboursement sera effectué sur votre moyen de paiement initial sous 5 à 7 jours ouvrés. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderCanceled.messageWithoutDate",
+        "Value": " Vous avez annulé cette commande. Le remboursement sera effectué sur votre moyen de paiement initial sous 5 à 7 jours ouvrés. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderSuspectedFraud.title",
+        "Value": " Suspicion de fraude "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderSuspectedFraud.message",
+        "Value": " Un problème est survenu lors du traitement de votre commande du {DATE}. Veuillez réessayer plus tard ou nous contacter à l'adresse support@adobe.com pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderSuspectedFraud.messageWithoutDate",
+        "Value": " Un problème est survenu lors du traitement de votre commande. Veuillez réessayer plus tard ou nous contacter à l'adresse support@adobe.com pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaymentReview.title",
+        "Value": " Examen des paiements "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaymentReview.message",
+        "Value": " Votre commande a bien été enregistrée le {DATE} et est en cours de traitement. Consultez cette page ultérieurement pour plus de détails lors de l'expédition de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaymentReview.messageWithoutDate",
+        "Value": "Votre commande est en cours de traitement. Consultez cette page ultérieurement pour plus de détails lors de l'expédition de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.guestOrderCancellationRequested.title",
+        "Value": " Demande d'annulation "
+      },
+      {
+        "Key": "Order.OrderStatusContent.guestOrderCancellationRequested.message",
+        "Value": " L'annulation a été demandée le {DATE}. Veuillez consulter votre messagerie pour obtenir des instructions supplémentaires. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.guestOrderCancellationRequested.messageWithoutDate",
+        "Value": " L'annulation a été demandée. Veuillez consulter votre messagerie pour plus d'informations. "
+      },
+      {
+        "Key": "Order.CustomerDetails.headerText",
+        "Value": " Informations client "
+      },
+      {
+        "Key": "Order.CustomerDetails.freeShipping",
+        "Value": " Livraison gratuite "
+      },
+      {
+        "Key": "Order.CustomerDetails.orderReturnLabels.createdReturnAt",
+        "Value": " Demande de retour effectuée le : "
+      },
+      {
+        "Key": "Order.CustomerDetails.orderReturnLabels.returnStatusLabel",
+        "Value": " État du retour : "
+      },
+      {
+        "Key": "Order.CustomerDetails.orderReturnLabels.orderNumberLabel",
+        "Value": " Numéro de commande : "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.pending",
+        "Value": " En attente "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.authorized",
+        "Value": " Autorisé "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.partiallyAuthorized",
+        "Value": " Autorisation partielle "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.received",
+        "Value": " Reçu "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.partiallyReceived",
+        "Value": " Reçu partiellement "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.approved",
+        "Value": " Approuvé "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.partiallyApproved",
+        "Value": " Approuvé partiellement "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.rejected",
+        "Value": " Rejeté "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.partiallyRejected",
+        "Value": " Rejeté partiellement "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.denied",
+        "Value": " Refusé "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.processedAndClosed",
+        "Value": " Traitement et fermeture effectués "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.closed",
+        "Value": " Fermé "
+      },
+      {
+        "Key": "Order.CustomerDetails.email.title",
+        "Value": " Coordonnées "
+      },
+      {
+        "Key": "Order.CustomerDetails.shippingAddress.title",
+        "Value": " Adresse de livraison "
+      },
+      {
+        "Key": "Order.CustomerDetails.shippingMethods.title",
+        "Value": " méthode d'expédition "
+      },
+      {
+        "Key": "Order.CustomerDetails.billingAddress.title",
+        "Value": " Adresse de facturation "
+      },
+      {
+        "Key": "Order.CustomerDetails.paymentMethods.title",
+        "Value": " Mode de paiement "
+      },
+      {
+        "Key": "Order.CustomerDetails.returnInformation.title",
+        "Value": " Détails du retour"
+      },
+      {
+        "Key": "Order.Errors.invalidOrder",
+        "Value": " Commande invalide. Veuillez réessayer. "
+      },
+      {
+        "Key": "Order.Errors.invalidSearch",
+        "Value": " Aucune commande ne correspond à ces informations. "
+      },
+      {
+        "Key": "Order.OrderCancel.buttonText",
+        "Value": " Annuler la commande "
+      },
+      {
+        "Key": "Order.OrderCancelForm.title",
+        "Value": " Annuler la commande "
+      },
+      {
+        "Key": "Order.OrderCancelForm.description",
+        "Value": " Veuillez sélectionner un motif pour annuler la commande. "
+      },
+      {
+        "Key": "Order.OrderCancelForm.label",
+        "Value": " Motif de l'annulation "
+      },
+      {
+        "Key": "Order.OrderCancelForm.button",
+        "Value": " Soumettre une annulation "
+      },
+      {
+        "Key": "Order.OrderCancelForm.errorHeading",
+        "Value": " Erreur "
+      },
+      {
+        "Key": "Order.OrderCancelForm.errorDescription",
+        "Value": " Une erreur s'est produite lors du traitement de votre annulation de commande. "
+      },
+      {
+        "Key": "Order.OrderCostSummary.appliedGiftCards.label.singular",
+        "Value": " carte-cadeau "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalCanceledReversal.messageWithoutDate",
+        "Value": " L'annulation de la transaction PayPal a été annulée. Veuillez consulter les détails de votre commande pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalCanceledReversal.message",
+        "Value": " L'annulation de la transaction PayPal a été effectuée le {DATE}. Veuillez consulter les détails de votre commande pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalReversed.message",
+        "Value": " Le paiement PayPal a été annulé le {DATE}. Veuillez nous contacter pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPaypal.message",
+        "Value": " Votre commande est en attente de confirmation de paiement PayPal depuis le {DATE}. Veuillez consulter votre compte PayPal pour connaître le statut du paiement. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderAuthorized.title",
+        "Value": " Autorisé "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderAuthorized.message",
+        "Value": " Votre commande a été autorisée avec succès le {DATE}. Nous commencerons à la traiter prochainement. "
+      },
+      {
+        "Key": "Order.OrderHeader.CreateAccount.message",
+        "Value": " Enregistrez vos informations pour un passage en caisse plus rapide la prochaine fois. "
+      },
+      {
+        "Key": "Order.CreateReturn.configurationsList.quantity",
+        "Value": " Quantité "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderClosed.message",
+        "Value": " La commande passée le {DATE} a été clôturée. Pour toute assistance supplémentaire, veuillez contacter le service client. "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.orderGiftWrapping.inclTax",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.itemGiftWrapping.inclTax",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Order.OrderCostSummary.appliedGiftCards.label.plural",
+        "Value": " cartes-cadeaux "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.itemGiftWrapping.exclTax",
+        "Value": " Hors taxes "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderRejected.title",
+        "Value": " Rejeté "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPlaceholder.messageWithoutDate",
+        "Value": "Votre commande est dans ce statut depuis un certain temps. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderRejected.messageWithoutDate",
+        "Value": " Votre commande a été refusée. Veuillez nous contacter pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPayment.title",
+        "Value": " Paiement en attente "
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.confirmGuestReturn",
+        "Value": " Demande de retour confirmée "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalCanceledReversal.title",
+        "Value": " Annulation PayPal "
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.confirmGuestReturnMessage",
+        "Value": " Votre demande de retour a bien été confirmée. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalReversed.title",
+        "Value": " PayPal a annulé la transaction. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPayment.message",
+        "Value": " Votre commande a bien été enregistrée le {DATE}, mais nous attendons votre paiement. Veuillez procéder au paiement afin que nous puissions traiter votre commande. "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.printedCard.exclTax",
+        "Value": " Hors taxes "
+      },
+      {
+        "Key": "Order.OrderCostSummary.totalFree",
+        "Value": " Gratuit "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPayment.messageWithoutDate",
+        "Value": " Votre commande est en attente de paiement. Veuillez effectuer le paiement afin que nous puissions commencer le traitement de votre commande. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderAuthorized.messageWithoutDate",
+        "Value": " Votre commande a bien été autorisée. Nous allons la traiter sous peu. "
+      },
+      {
+        "Key": "Order.OrderHeader.CreateAccount.button",
+        "Value": " Créer un compte "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderRejected.message",
+        "Value": " Votre commande a été refusée le {DATE}. Veuillez nous contacter pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderHeader.defaultTitle",
+        "Value": " Merci pour votre commande ! "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.itemGiftWrapping.title",
+        "Value": " Emballage cadeau "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPlaceholder.message",
+        "Value": " Votre commande est dans son statut actuel depuis le {DATE}. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderClosed.messageWithoutDate",
+        "Value": " Votre commande a été clôturée. Pour toute assistance supplémentaire, veuillez contacter le service client. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPaypal.messageWithoutDate",
+        "Value": " Votre commande est en attente de confirmation de paiement PayPal. Veuillez consulter votre compte PayPal pour connaître le statut du paiement. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalReversed.messageWithoutDate",
+        "Value": " Le paiement PayPal a été annulé. Veuillez nous contacter pour plus d'informations. "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPlaceholder.title",
+        "Value": ""
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPaypal.title",
+        "Value": " En attente PayPal "
+      },
+      {
+        "Key": "Order.OrderHeader.title",
+        "Value": " {{name}}, merci pour votre commande ! "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.orderGiftWrapping.exclTax",
+        "Value": "Hors taxes "
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderClosed.title",
+        "Value": " Fermé "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.printedCard.title",
+        "Value": " Carte d'imprimante "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.printedCard.inclTax",
+        "Value": " Taxes comprises "
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.orderGiftWrapping.title",
+        "Value": " Emballage cadeau sur commande "
+      },
+      {
+        "Key": "Order.OrderHeader.order",
+        "Value": " COMMANDE N°{{order}} "
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "payment-services": {
+    "total": 14,
+    "limit": 14,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.invalidError",
+        "Value": " Saisissez un code CVV valide. "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.missingError",
+        "Value": " Ce champ est obligatoire. "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.placeholder",
+        "Value": " CVV* "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.invalidError",
+        "Value": " Veuillez saisir une date d'expiration valide. "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.missingError",
+        "Value": " Ce champ est obligatoire. "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.placeholder",
+        "Value": " MM/AA* "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.invalidError",
+        "Value": " Veuillez saisir un numéro de carte valide. "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.missingError",
+        "Value": " Ce champ est obligatoire. "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.placeholder",
+        "Value": " Numéro de carte* "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.messages.methodNotAvailable",
+        "Value": " Mode de paiement indisponible. Veuillez contacter le support. "
+      },
+      {
+        "Key": "PaymentServices.CreditCard.messages.methodNotLoaded",
+        "Value": " Impossible de charger le mode de paiement. Veuillez réessayer plus tard. "
+      }
+    ],
+    ":colWidths": [
+      457,
+      370
+    ]
+  },
+  "pdp": {
+    "total": 19,
+    "limit": 19,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "PDP.Product.Incrementer.label",
+        "Value": " Quantité d'articles "
+      },
+      {
+        "Key": "PDP.Product.OutOfStock.label",
+        "Value": " En rupture de stock "
+      },
+      {
+        "Key": "PDP.Product.AddToCart.label",
+        "Value": " Ajouter au panier "
+      },
+      {
+        "Key": "PDP.Product.Details.label",
+        "Value": " Détails "
+      },
+      {
+        "Key": "PDP.Product.RegularPrice.label",
+        "Value": " Prix ​​régulier "
+      },
+      {
+        "Key": "PDP.Product.SpecialPrice.label",
+        "Value": " Prix ​​spécial"
+      },
+      {
+        "Key": "PDP.Product.PriceRange.From.label",
+        "Value": " Depuis "
+      },
+      {
+        "Key": "PDP.Product.PriceRange.To.label",
+        "Value": " à "
+      },
+      {
+        "Key": "PDP.Product.Image.label",
+        "Value": " Image {clé} du produit {produit} de {total} "
+      },
+      {
+        "Key": "PDP.Swatches.Required.label",
+        "Value": " Requis "
+      },
+      {
+        "Key": "PDP.Swatches.ChooseOption.label",
+        "Value": " Choisissez une option "
+      },
+      {
+        "Key": "PDP.Carousel.label",
+        "Value": " Carrousel "
+      },
+      {
+        "Key": "PDP.Carousel.Next.label",
+        "Value": " Suivant "
+      },
+      {
+        "Key": "PDP.Carousel.Previous.label",
+        "Value": " Précédent "
+      },
+      {
+        "Key": "PDP.Carousel.Slide.label",
+        "Value": " Glisser "
+      },
+      {
+        "Key": "PDP.Carousel.Controls.label",
+        "Value": " Commandes du carrousel "
+      },
+      {
+        "Key": "PDP.Carousel.Controls.Button.label",
+        "Value": " Afficher la diapositive {clé} de {total} "
+      },
+      {
+        "Key": "PDP.Overlay.Close.label",
+        "Value": " Fermer "
+      },
+      {
+        "Key": "PDP.Zoom.Close.label",
+        "Value": " Fermer "
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "recommendations": {
+    "total": 3,
+    "limit": 3,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Recommendations.ProductList.addToCart",
+        "Value": " Ajouter au panier "
+      },
+      {
+        "Key": "Recommendations.ProductList.selectOptions",
+        "Value": " Sélectionner les options "
+      },
+      {
+        "Key": "Recommendations.ProductList.viewProduct",
+        "Value": " Voir le produit "
+      }
+    ],
+    ":colWidths": [
+      311,
+      441
+    ]
+  },
+  "search": {
+    "total": 8,
+    "limit": 8,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Search.PLP.noResults",
+        "Value": " Votre recherche n'a donné aucun résultat. "
+      },
+      {
+        "Key": "Search.PLP.searchError",
+        "Value": " Une erreur s'est produite lors de la recherche. "
+      },
+      {
+        "Key": "Search.SortBy.title",
+        "Value": " Trier par "
+      },
+      {
+        "Key": "Search.SortBy.lowToHigh",
+        "Value": " De faible à élevé "
+      },
+      {
+        "Key": "Search.SortBy.highToLow",
+        "Value": " Du plus haut au plus bas "
+      },
+      {
+        "Key": "Search.Facet.showMore",
+        "Value": " Afficher plus "
+      },
+      {
+        "Key": "Search.Facet.showLess",
+        "Value": " Afficher moins "
+      },
+      {
+        "Key": "Search.Facet.clearAll",
+        "Value": " Effacer tout "
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "wishlist": {
+    "total": 17,
+    "limit": 17,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Wishlist.EmptyWishlist.heading",
+        "Value": " Votre liste de souhaits est vide. "
+      },
+      {
+        "Key": "Wishlist.Alert.addProduct.message",
+        "Value": " {product} a été ajouté à votre liste de souhaits "
+      },
+      {
+        "Key": "Wishlist.Login.logIn",
+        "Value": " Se connecter "
+      },
+      {
+        "Key": "Wishlist.Alert.moveToCart.heading",
+        "Value": " Ajouté au panier "
+      },
+      {
+        "Key": "Wishlist.Wishlist.loading",
+        "Value": "Chargement... "
+      },
+      {
+        "Key": "ProductItem.TrashActionButton",
+        "Value": " Retirer ce produit de la liste de souhaits "
+      },
+      {
+        "Key": "Wishlist.Alert.addProduct.heading",
+        "Value": " Ajouté à la liste de souhaits "
+      },
+      {
+        "Key": "ProductItem.CartActionButton",
+        "Value": " Ajouter au panier "
+      },
+      {
+        "Key": "Wishlist.Alert.moveToCart.message",
+        "Value": " {product} a été ajouté à votre panier "
+      },
+      {
+        "Key": "Wishlist.EmptyWishlist.message",
+        "Value": " Ajoutez des éléments en cliquant sur l'icône en forme de cœur. "
+      },
+      {
+        "Key": "Wishlist.Login.sync",
+        "Value": " pour synchroniser vos éléments enregistrés sur tous vos appareils. "
+      },
+      {
+        "Key": "Wishlist.Wishlist.heading",
+        "Value": " Liste de souhaits {count} "
+      },
+      {
+        "Key": "Wishlist.EmptyWishlist.cta",
+        "Value": " Commencez vos achats "
+      },
+      {
+        "Key": "Wishlist.Alert.removeProduct.heading",
+        "Value": " Retiré de la liste de souhaits "
+      },
+      {
+        "Key": "Wishlist.Alert.viewWishlist",
+        "Value": " Voir la liste de souhaits "
+      },
+      {
+        "Key": "ProductItem.CustomizeActionButton",
+        "Value": " Personnaliser "
+      },
+      {
+        "Key": "Wishlist.Alert.removeProduct.message",
+        "Value": " {product} a été retiré de votre liste de souhaits"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  ":names": [
+    "account",
+    "auth",
+    "cart",
+    "checkout",
+    "dnt",
+    "global",
+    "order",
+    "payment-services",
+    "pdp",
+    "recommendations",
+    "search",
+    "wishlist"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}

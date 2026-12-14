@@ -1,0 +1,1406 @@
+{
+  "data": {
+    "total": 343,
+    "limit": 343,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Company.shared.fields.companyName",
+        "Value": "Company Name"
+      },
+      {
+        "Key": "Company.shared.fields.companyEmail",
+        "Value": "Company Email"
+      },
+      {
+        "Key": "Company.shared.fields.email",
+        "Value": "Email"
+      },
+      {
+        "Key": "Company.shared.fields.legalName",
+        "Value": "Legal Name"
+      },
+      {
+        "Key": "Company.shared.fields.vatTaxId",
+        "Value": "VAT/Tax ID"
+      },
+      {
+        "Key": "Company.shared.fields.resellerId",
+        "Value": "Reseller ID"
+      },
+      {
+        "Key": "Company.shared.fields.accountInformation",
+        "Value": "Account Information"
+      },
+      {
+        "Key": "Company.shared.fields.legalAddress",
+        "Value": "Legal Address"
+      },
+      {
+        "Key": "Company.shared.fields.streetAddress",
+        "Value": "Street Address"
+      },
+      {
+        "Key": "Company.shared.fields.city",
+        "Value": "City"
+      },
+      {
+        "Key": "Company.shared.fields.country",
+        "Value": "Country"
+      },
+      {
+        "Key": "Company.shared.fields.stateProvince",
+        "Value": "State/Province"
+      },
+      {
+        "Key": "Company.shared.fields.zipPostalCode",
+        "Value": "ZIP/Postal Code"
+      },
+      {
+        "Key": "Company.shared.fields.phoneNumber",
+        "Value": "Phone Number"
+      },
+      {
+        "Key": "Company.shared.fields.status",
+        "Value": "Status"
+      },
+      {
+        "Key": "Company.shared.fields.region",
+        "Value": "Region"
+      },
+      {
+        "Key": "Company.shared.fields.postalCode",
+        "Value": "Postal Code"
+      },
+      {
+        "Key": "Company.shared.fields.jobTitle",
+        "Value": "Job Title"
+      },
+      {
+        "Key": "Company.shared.fields.workPhoneNumber",
+        "Value": "Work Phone Number"
+      },
+      {
+        "Key": "Company.shared.fields.userRole",
+        "Value": "User Role"
+      },
+      {
+        "Key": "Company.shared.fields.title",
+        "Value": "New Company"
+      },
+      {
+        "Key": "Company.shared.fields.companyInformation",
+        "Value": "Company Information"
+      },
+      {
+        "Key": "Company.shared.fields.street",
+        "Value": "Street Address"
+      },
+      {
+        "Key": "Company.shared.fields.streetLine2",
+        "Value": "Street Address Line 2"
+      },
+      {
+        "Key": "Company.shared.fields.postcode",
+        "Value": "ZIP/Postal Code"
+      },
+      {
+        "Key": "Company.shared.fields.telephone",
+        "Value": "Phone Number"
+      },
+      {
+        "Key": "Company.shared.fields.companyAdmin",
+        "Value": "Company Administrator"
+      },
+      {
+        "Key": "Company.shared.fields.adminJobTitle",
+        "Value": "Job Title"
+      },
+      {
+        "Key": "Company.shared.fields.adminWorkTelephone",
+        "Value": "Work Phone Number"
+      },
+      {
+        "Key": "Company.shared.fields.adminEmail",
+        "Value": "Email"
+      },
+      {
+        "Key": "Company.shared.fields.adminFirstname",
+        "Value": "First Name"
+      },
+      {
+        "Key": "Company.shared.fields.adminLastname",
+        "Value": "Last Name"
+      },
+      {
+        "Key": "Company.shared.fields.adminGender",
+        "Value": "Gender"
+      },
+      {
+        "Key": "Company.shared.fields.address",
+        "Value": "Address"
+      },
+      {
+        "Key": "Company.shared.fields.submit",
+        "Value": "Register Company"
+      },
+      {
+        "Key": "Company.shared.fields.submitting",
+        "Value": "Registering..."
+      },
+      {
+        "Key": "Company.shared.fields.required",
+        "Value": "Required"
+      },
+      {
+        "Key": "Company.shared.fields.createCompanyError",
+        "Value": "Failed to create company. Please try again."
+      },
+      {
+        "Key": "Company.shared.fields.unexpectedError",
+        "Value": "An unexpected error occurred. Please try again."
+      },
+      {
+        "Key": "Company.shared.buttons.edit",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Company.shared.buttons.cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.shared.buttons.save",
+        "Value": "Save Changes"
+      },
+      {
+        "Key": "Company.shared.buttons.saving",
+        "Value": "Saving..."
+      },
+      {
+        "Key": "Company.shared.buttons.close",
+        "Value": "Close"
+      },
+      {
+        "Key": "Company.shared.buttons.confirm",
+        "Value": "Confirm"
+      },
+      {
+        "Key": "Company.shared.validation.required",
+        "Value": "This field is required"
+      },
+      {
+        "Key": "Company.shared.validation.invalidEmail",
+        "Value": "Please enter a valid email address"
+      },
+      {
+        "Key": "Company.shared.validation.companyNameRequired",
+        "Value": "Company name is required"
+      },
+      {
+        "Key": "Company.shared.validation.emailRequired",
+        "Value": "Email is required"
+      },
+      {
+        "Key": "Company.shared.validation.emailNotAvailable",
+        "Value": "This email is already used by another company"
+      },
+      {
+        "Key": "Company.shared.validation.phoneInvalid",
+        "Value": "Please enter a valid phone number"
+      },
+      {
+        "Key": "Company.shared.validation.postalCodeInvalid",
+        "Value": "Please enter a valid postal code"
+      },
+      {
+        "Key": "Company.shared.validation.companyNameLengthError",
+        "Value": "Company name must not exceed 40 characters"
+      },
+      {
+        "Key": "Company.shared.validation.legalNameLengthError",
+        "Value": "Legal name must not exceed 80 characters"
+      },
+      {
+        "Key": "Company.shared.validation.vatTaxIdLengthError",
+        "Value": "VAT/Tax ID must not exceed 40 characters"
+      },
+      {
+        "Key": "Company.shared.validation.resellerIdLengthError",
+        "Value": "Reseller ID must not exceed 40 characters"
+      },
+      {
+        "Key": "Company.shared.validation.roleNameRequired",
+        "Value": "This is a required field."
+      },
+      {
+        "Key": "Company.shared.validation.roleNameExists",
+        "Value": "User role with this name already exists. Enter a different name to save this role."
+      },
+      {
+        "Key": "Company.shared.messages.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "Company.shared.messages.noData",
+        "Value": "No data available"
+      },
+      {
+        "Key": "Company.shared.messages.error",
+        "Value": "An error occurred"
+      },
+      {
+        "Key": "Company.shared.messages.success",
+        "Value": "Operation completed successfully"
+      },
+      {
+        "Key": "Company.shared.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "Company.shared.ariaLabels.editButton",
+        "Value": "Edit company profile"
+      },
+      {
+        "Key": "Company.shared.ariaLabels.cancelButton",
+        "Value": "Cancel editing"
+      },
+      {
+        "Key": "Company.shared.ariaLabels.saveButton",
+        "Value": "Save company profile changes"
+      },
+      {
+        "Key": "Company.shared.ariaLabels.closeButton",
+        "Value": "Close dialog"
+      },
+      {
+        "Key": "Company.CompanyProfile.containerTitle",
+        "Value": "Company Profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.containerTitle",
+        "Value": "Edit Company Profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.companySuccess",
+        "Value": "Company profile updated successfully"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.companyError",
+        "Value": "Failed to update company profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.buttonSecondary",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.buttonPrimary",
+        "Value": "Save Changes"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.noDataMessage",
+        "Value": "Company profile not available. Please contact your administrator."
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.contacts",
+        "Value": "Contacts"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.companyAdministrator",
+        "Value": "Company Administrator"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.salesRepresentative",
+        "Value": "Sales Representative"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.paymentInformation",
+        "Value": "Payment Information"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.availablePaymentMethods",
+        "Value": "Available Payment Methods"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.shippingInformation",
+        "Value": "Shipping Information"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.availableShippingMethods",
+        "Value": "Available Shipping Methods"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.noPaymentMethods",
+        "Value": "This company has no payment methods. Please contact store administrator."
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.noShippingMethods",
+        "Value": "This company has no shipping methods. Please contact store administrator."
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.companyDetails",
+        "Value": "Company Details"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.addressInformation",
+        "Value": "Address Information"
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.loadError",
+        "Value": "Failed to load company profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.updateError",
+        "Value": "Failed to update company profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.loadingProfile",
+        "Value": "Loading company profile..."
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.savingProfile",
+        "Value": "Saving company profile..."
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.noDataToUpdate",
+        "Value": "No data to update"
+      },
+      {
+        "Key": "Company.CompanyStructure.containerTitle",
+        "Value": "Company Structure"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.addUser",
+        "Value": "Add User"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.addTeam",
+        "Value": "Add Team"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.editSelected",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.remove",
+        "Value": "Remove"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.ok",
+        "Value": "OK"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.close",
+        "Value": "Close"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.save",
+        "Value": "Save"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.deleting",
+        "Value": "Deleting..."
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.removing",
+        "Value": "Removing..."
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.expandAll",
+        "Value": "Expand All"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.collapseAll",
+        "Value": "Collapse All"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.titles.addUser",
+        "Value": "Add User"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.titles.editUser",
+        "Value": "Edit User"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.titles.addTeam",
+        "Value": "Add Team"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.titles.editTeam",
+        "Value": "Edit Team"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.jobTitle",
+        "Value": "Job Title"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.userRole",
+        "Value": "User Role"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.firstName",
+        "Value": "First Name"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.lastName",
+        "Value": "Last Name"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.email",
+        "Value": "Email"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.workPhoneNumber",
+        "Value": "Work Phone Number"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.status",
+        "Value": "Status"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.teamTitle",
+        "Value": "Team Title"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.description",
+        "Value": "Description"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.selectRole",
+        "Value": "Select role..."
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.active",
+        "Value": "Active"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.inactive",
+        "Value": "Inactive"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.companyAdministrator",
+        "Value": "Company Administrator"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.delete",
+        "Value": "Delete"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.expand",
+        "Value": "Expand"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.collapse",
+        "Value": "Collapse"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.addUser",
+        "Value": "Add user"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.addTeam",
+        "Value": "Add team"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.editSelected",
+        "Value": "Edit selected"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.removeSelected",
+        "Value": "Remove selected"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.showDescription",
+        "Value": "Show description"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.companyStructureActions",
+        "Value": "Company structure actions"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.expandAllNodes",
+        "Value": "Expand all nodes"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.collapseAllNodes",
+        "Value": "Collapse all nodes"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.messages.processing",
+        "Value": "Processing..."
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.messages.teamDescription",
+        "Value": "Team description"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.firstNameRequired",
+        "Value": "First name is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.lastNameRequired",
+        "Value": "Last name is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.emailRequired",
+        "Value": "Email is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.emailInvalid",
+        "Value": "Enter a valid email"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.jobTitleRequired",
+        "Value": "Job title is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.workPhoneRequired",
+        "Value": "Work phone number is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.selectRole",
+        "Value": "Select a role"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.teamTitleRequired",
+        "Value": "Team title is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.firstNameMaxLength",
+        "Value": "First name must not exceed 255 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.lastNameMaxLength",
+        "Value": "Last name must not exceed 255 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.emailMaxLength",
+        "Value": "Email must not exceed 254 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.jobTitleMaxLength",
+        "Value": "Job title must not exceed 255 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.telephoneMaxLength",
+        "Value": "Phone number must not exceed 20 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.teamNameMaxLength",
+        "Value": "Team title must not exceed 39 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.teamDescriptionMaxLength",
+        "Value": "Team description must not exceed 1000 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.firstNameInvalidChars",
+        "Value": "First name contains invalid characters. Only letters, numbers, spaces, and ,-._'`& are allowed"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.lastNameInvalidChars",
+        "Value": "Last name contains invalid characters. Only letters, numbers, spaces, and ,-._'`& are allowed"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.telephoneInvalidChars",
+        "Value": "Phone number contains invalid characters. Only 0-9, +, -, (, ), and spaces are allowed"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.loadError",
+        "Value": "Failed to load company structure"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.updateError",
+        "Value": "Failed to update company structure"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.noStructureData",
+        "Value": "No structure data."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.cannotDeleteUser",
+        "Value": "Cannot Delete User"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.cannotDeleteTeam",
+        "Value": "Cannot Delete This Team"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeUserConfirm",
+        "Value": "Remove this user from Company structure?"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.deleteTeamConfirm",
+        "Value": "Delete this team?"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeItemsConfirm",
+        "Value": "Remove {count} item(s)?"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeUserMessage",
+        "Value": "Removing a user changes the account status to Inactive. The user's content is still available to the Company administrator, but the user cannot log in."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.cannotDeleteUserMessage",
+        "Value": "This user has active users or teams assigned to it and cannot be deleted. Please unassign the users or teams first."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.cannotDeleteTeamMessage",
+        "Value": "This team has active users or teams assigned to it and cannot be deleted. Please unassign the users or teams first."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeItemsMessage",
+        "Value": "This action will remove the selected items from the company structure."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.deleteTeamMessage",
+        "Value": "This action cannot be undone. Are you sure you want to delete this team?"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.failedToMoveItem",
+        "Value": "Failed to move item"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.createUserError",
+        "Value": "Failed to create user. You may not have permission to perform this action."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.createTeamError",
+        "Value": "Failed to create team. You may not have permission to perform this action."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.saveUserError",
+        "Value": "An error occurred while saving the user."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.saveTeamError",
+        "Value": "An error occurred while saving the team."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.createUserSuccess",
+        "Value": "The customer was successfully created."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.updateUserSuccess",
+        "Value": "The customer was successfully updated."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.createTeamSuccess",
+        "Value": "The team was successfully created."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.updateTeamSuccess",
+        "Value": "The team was successfully updated."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeUserSuccess",
+        "Value": "User was successfully removed from company structure."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.deleteTeamSuccess",
+        "Value": "Team was successfully deleted."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeMultipleSuccess",
+        "Value": "{count} item(s) were successfully removed."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.moveUserSuccess",
+        "Value": "User was successfully moved."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.moveTeamSuccess",
+        "Value": "Team was successfully moved."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.loadRolesError",
+        "Value": "Failed to load roles"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.fetchPermissionsError",
+        "Value": "Failed to fetch permissions"
+      },
+      {
+        "Key": "Company.CompanyUsers.filters.showAll",
+        "Value": "Show All Users"
+      },
+      {
+        "Key": "Company.CompanyUsers.filters.showActive",
+        "Value": "Show Active Users"
+      },
+      {
+        "Key": "Company.CompanyUsers.filters.showInactive",
+        "Value": "Show Inactive Users"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.id",
+        "Value": "ID"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.name",
+        "Value": "Name"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.email",
+        "Value": "Email"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.role",
+        "Value": "Role"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.team",
+        "Value": "Team"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.status",
+        "Value": "Status"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.actions",
+        "Value": "Actions"
+      },
+      {
+        "Key": "Company.CompanyUsers.status.active",
+        "Value": "Active"
+      },
+      {
+        "Key": "Company.CompanyUsers.status.inactive",
+        "Value": "Inactive"
+      },
+      {
+        "Key": "Company.CompanyUsers.emptyTeam",
+        "Value": "-"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.itemsRange",
+        "Value": "Items {start}-{end} of {total}"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.itemsPerPage",
+        "Value": "Items per page:"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.show",
+        "Value": "Show"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.perPage",
+        "Value": "per page"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.previous",
+        "Value": "Previous"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.next",
+        "Value": "Next"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.pageInfo",
+        "Value": "Page {current} of {total}"
+      },
+      {
+        "Key": "Company.CompanyUsers.emptyActions",
+        "Value": ""
+      },
+      {
+        "Key": "Company.CompanyUsers.noUsersFound",
+        "Value": "No users found."
+      },
+      {
+        "Key": "Company.CompanyUsers.actions.manage",
+        "Value": "Manage"
+      },
+      {
+        "Key": "Company.CompanyUsers.actions.edit",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Company.CompanyUsers.actions.addNewUser",
+        "Value": "Add New User"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.loadingUsers",
+        "Value": "Loading company users"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.usersTable",
+        "Value": "Company users table"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.filterOptions",
+        "Value": "User filter options"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.paginationNav",
+        "Value": "Pagination navigation"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.pageNavigation",
+        "Value": "Page navigation"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.pageSizeSelector",
+        "Value": "Items per page selector"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.previousPageFull",
+        "Value": "Go to previous page, current page {current}"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.nextPageFull",
+        "Value": "Go to next page, current page {current}"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.currentPage",
+        "Value": "Current page {current} of {total}"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.showingUsers",
+        "Value": "Showing {count} users"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.dataLoaded",
+        "Value": "Loaded {count} users"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.dataError",
+        "Value": "Failed to load users."
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.manageUser",
+        "Value": "Manage user {name}"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.editUser",
+        "Value": "Edit user {name}"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.title",
+        "Value": "Manage user"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveText",
+        "Value": "Reactivate the user's account by selecting \"Set as Active\"."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveText",
+        "Value": "Temporarily lock the user's account by selecting \"Set as Inactive\"."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteText",
+        "Value": "Permanently delete the user's account and all associated content by selecting \"Delete\". This action cannot be reverted."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveButton",
+        "Value": "Set as Active"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveButton",
+        "Value": "Set as Inactive"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.settingActiveButton",
+        "Value": "Setting Active..."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.settingInactiveButton",
+        "Value": "Setting Inactive..."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteButton",
+        "Value": "Delete"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deletingButton",
+        "Value": "Deleting..."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.cancelButton",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveErrorGeneric",
+        "Value": "An unexpected error occurred while setting user as active."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveErrorSpecific",
+        "Value": "Failed to set user as active."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveErrorGeneric",
+        "Value": "An unexpected error occurred while setting user as inactive."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveErrorSpecific",
+        "Value": "Failed to set user as inactive."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteErrorGeneric",
+        "Value": "An unexpected error occurred."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteErrorSpecific",
+        "Value": "Failed to delete user."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveSuccess",
+        "Value": "User was successfully activated."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveSuccess",
+        "Value": "User was successfully deactivated."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteSuccess",
+        "Value": "User was successfully deleted."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.ariaLabels.closeModal",
+        "Value": "Close modal"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.ariaLabels.modalDescription",
+        "Value": "User management options including setting as inactive or deleting the user account"
+      },
+      {
+        "Key": "Company.CompanyRegistration.success.pendingApproval",
+        "Value": "Thank you! We're reviewing your request and will contact you soon."
+      },
+      {
+        "Key": "Company.CompanyRegistration.success.companyDetails",
+        "Value": "Company Information"
+      },
+      {
+        "Key": "Company.CustomerCompanyInfo.individualUserMessage",
+        "Value": "You don't have a company account yet."
+      },
+      {
+        "Key": "Company.CustomerCompanyInfo.createAccountCta",
+        "Value": "Create a Company Account"
+      },
+      {
+        "Key": "Company.CompanyCredit.title",
+        "Value": "Company Credit"
+      },
+      {
+        "Key": "Company.CompanyCredit.creditAvailable",
+        "Value": "Available Credit"
+      },
+      {
+        "Key": "Company.CompanyCredit.creditLimit",
+        "Value": "Credit Limit"
+      },
+      {
+        "Key": "Company.CompanyCredit.outstandingBalance",
+        "Value": "Outstanding Balance"
+      },
+      {
+        "Key": "Company.CompanyCredit.messages.loadError",
+        "Value": "Failed to load company credit"
+      },
+      {
+        "Key": "Company.CompanyCredit.emptyState.title",
+        "Value": "No Credit Information"
+      },
+      {
+        "Key": "Company.CompanyCredit.emptyState.message",
+        "Value": "There is no credit information to display."
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.title",
+        "Value": "Credit History"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.date",
+        "Value": "Date"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.operation",
+        "Value": "Operation"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.amount",
+        "Value": "Amount"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.outstandingBalance",
+        "Value": "Outstanding Balance"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.availableCredit",
+        "Value": "Available Credit"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.creditLimit",
+        "Value": "Credit Limit"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.customReference",
+        "Value": "Custom Reference #"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.updatedBy",
+        "Value": "Updated By"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.pagination.itemsRange",
+        "Value": "Items {start}-{end} of {total}"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.pagination.show",
+        "Value": "Show"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.emptyState.title",
+        "Value": "No Credit History"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.emptyState.message",
+        "Value": "There is no credit history to display."
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.dataLoaded",
+        "Value": "Loaded {count} credit history entries"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.dataError",
+        "Value": "Failed to load credit history entries. Please try again."
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.historyTable",
+        "Value": "Credit history table"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.paginationNav",
+        "Value": "Pagination navigation"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.pageSizeSelector",
+        "Value": "Items per page selector"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.showingHistory",
+        "Value": "Showing {count} credit history entries"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.createTitle",
+        "Value": "Add New Role"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.editTitle",
+        "Value": "Edit Role"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.roleInformation",
+        "Value": "Role Information"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.roleName",
+        "Value": "Role Name"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.rolePermissions",
+        "Value": "Role Permissions"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.permissionsDescription",
+        "Value": "Granting permissions does not affect which features are available for your company account. The merchant must enable features to make them available for your account."
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.expandAll",
+        "Value": "Expand All"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.collapseAll",
+        "Value": "Collapse All"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.saveRole",
+        "Value": "Save Role"
+      },
+      {
+        "Key": "Company.FormText.requiredFieldError",
+        "Value": "This is a required field."
+      },
+      {
+        "Key": "Company.FormText.numericError",
+        "Value": "Only numeric values are allowed."
+      },
+      {
+        "Key": "Company.FormText.alphaNumWithSpacesError",
+        "Value": "Only alphanumeric characters and spaces are allowed."
+      },
+      {
+        "Key": "Company.FormText.alphaNumericError",
+        "Value": "Only alphanumeric characters are allowed."
+      },
+      {
+        "Key": "Company.FormText.alphaError",
+        "Value": "Only alphabetic characters are allowed."
+      },
+      {
+        "Key": "Company.FormText.emailError",
+        "Value": "Please enter a valid email address."
+      },
+      {
+        "Key": "Company.FormText.phoneError",
+        "Value": "Please enter a valid phone number."
+      },
+      {
+        "Key": "Company.FormText.postalCodeError",
+        "Value": "Please enter a valid postal code."
+      },
+      {
+        "Key": "Company.FormText.lengthTextError",
+        "Value": "Text length must be between {min} and {max} characters."
+      },
+      {
+        "Key": "Company.FormText.urlError",
+        "Value": "Please enter a valid URL"
+      },
+      {
+        "Key": "Company.FormText.nameError",
+        "Value": "Please enter a valid name"
+      },
+      {
+        "Key": "Company.FormText.selectCountry",
+        "Value": "Please select a country"
+      },
+      {
+        "Key": "Company.FormText.selectRegion",
+        "Value": "Please select a region, state or province"
+      },
+      {
+        "Key": "Company.FormText.selectCountryFirst",
+        "Value": "Please select a country first"
+      },
+      {
+        "Key": "Company.FormText.companyNameLengthError",
+        "Value": "Company name must be between {min} and {max} characters."
+      },
+      {
+        "Key": "Company.FormText.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "Company.FormText.submitting",
+        "Value": "Registering your company..."
+      },
+      {
+        "Key": "Company.AcceptInvitation.title",
+        "Value": "Accept Company Invitation"
+      },
+      {
+        "Key": "Company.AcceptInvitation.loadingText",
+        "Value": "Processing your invitation..."
+      },
+      {
+        "Key": "Company.AcceptInvitation.successMessage",
+        "Value": "You have successfully accepted the invitation to the company."
+      },
+      {
+        "Key": "Company.AcceptInvitation.myAccountButton",
+        "Value": "My Account"
+      },
+      {
+        "Key": "Company.AcceptInvitation.loginButton",
+        "Value": "Go to Login"
+      },
+      {
+        "Key": "Company.AcceptInvitation.invalidLinkError",
+        "Value": "Invalid invitation link. Please check the URL and try again."
+      },
+      {
+        "Key": "Company.AcceptInvitation.companyDisabledError",
+        "Value": "Company functionality is not enabled. Please contact the store administrator."
+      },
+      {
+        "Key": "Company.AcceptInvitation.expiredLinkError",
+        "Value": "This invitation link has expired or is no longer valid."
+      },
+      {
+        "Key": "Company.AcceptInvitation.genericError",
+        "Value": "An error occurred while processing your invitation. Please try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.containerTitle",
+        "Value": "Company Roles & Permissions"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.noAccess.title",
+        "Value": "Access Restricted"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.noAccess.message",
+        "Value": "You do not have permission to view roles and permissions. Please contact your company administrator."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.error.title",
+        "Value": "Error Loading Roles"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.error.message",
+        "Value": "An error occurred while loading roles and permissions. Please try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.deleteModal.title",
+        "Value": "Delete This Role?"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.deleteModal.message",
+        "Value": "This action cannot be undone. Are you sure you want to delete this role?"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.deleteModal.confirm",
+        "Value": "Delete"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.deleteModal.cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.cannotDeleteModal.title",
+        "Value": "Cannot Delete Role"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.cannotDeleteModal.message",
+        "Value": "This role cannot be deleted because users are assigned to it. Reassign the users to another role to continue."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.cannotDeleteModal.ok",
+        "Value": "OK"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.createSuccess",
+        "Value": "Role \"{roleName}\" created successfully!"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.createError",
+        "Value": "Failed to create role. Please try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.createErrorPermissions",
+        "Value": "Failed to create role. Please check your permissions and try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.updateSuccess",
+        "Value": "Role \"{roleName}\" updated successfully!"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.updateError",
+        "Value": "Failed to update role. Please try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.updateErrorPermissions",
+        "Value": "Failed to update role. Please check your permissions and try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.deleteError",
+        "Value": "Failed to delete role. Please try again."
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.addNewRole",
+        "Value": "Add New Role"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.columnId",
+        "Value": "ID"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.columnRole",
+        "Value": "Role"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.columnUsers",
+        "Value": "Users"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.columnActions",
+        "Value": "Actions"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.editButton",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.duplicateButton",
+        "Value": "Duplicate"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.deleteButton",
+        "Value": "Delete"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.viewOnlyLabel",
+        "Value": "View Only"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.systemRoleLabel",
+        "Value": "System Role"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.itemCount",
+        "Value": "Item(s)"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.itemsRange",
+        "Value": "Items {start}-{end} of {total}"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.show",
+        "Value": "Show"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.perPage",
+        "Value": "per page"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.deleteRole.success",
+        "Value": "You have deleted role \"{roleName}\"."
+      },
+      {
+        "Key": "Company.Table.sortedAscending",
+        "Value": "Sorted ascending by {label}"
+      },
+      {
+        "Key": "Company.Table.sortedDescending",
+        "Value": "Sorted descending by {label}"
+      },
+      {
+        "Key": "Company.Table.sortBy",
+        "Value": "Sort by {label}"
+      }
+    ],
+    ":colWidths": [
+      506,
+      686
+    ]
+  },
+  "data-2": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "key"
+      }
+    ],
+    ":colWidths": [
+      141,
+      213
+    ]
+  },
+  ":names": [
+    "data",
+    "data-2"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}

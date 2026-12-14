@@ -1,0 +1,5400 @@
+{
+  "account": {
+    "total": 120,
+    "limit": 120,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Account.minifiedView.CustomerInformation.containerTitle",
+        "Value": "Account settings"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.genderMale",
+        "Value": "Male"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.genderFemale",
+        "Value": "Female"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.chartTwoSymbols",
+        "Value": "Use characters and numbers or symbols"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.chartThreeSymbols",
+        "Value": "Use characters, numbers and symbols"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.chartFourSymbols",
+        "Value": "Use uppercase characters, lowercase characters, numbers and symbols"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.messageLengthPassword",
+        "Value": "At least {minLength} characters long"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.passwordMismatch",
+        "Value": "Passwords do not match. Please make sure both password fields are identical"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.incorrectCurrentPassword",
+        "Value": "The current password you entered is incorrect. Please check and try again."
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.passwordValidationMessage.passwordUpdateMessage",
+        "Value": "Your password has been updated"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.containerTitle",
+        "Value": "Change password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.currentPassword.placeholder",
+        "Value": "Password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.currentPassword.floatingLabel",
+        "Value": "Password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.newPassword.placeholder",
+        "Value": "New Password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.newPassword.floatingLabel",
+        "Value": "New Password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.confirmPassword.placeholder",
+        "Value": "Confirm new password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.confirmPassword.floatingLabel",
+        "Value": "Confirm new password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.buttonSecondary",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.changePassword.buttonPrimary",
+        "Value": "Save"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.customerInformationCard.buttonSecondary",
+        "Value": "Change password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.customerInformationCard.buttonPrimary",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.customerInformationCard.accountCreation",
+        "Value": "Account creation date"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.containerTitle",
+        "Value": "Edit details"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.buttonSecondary",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.buttonPrimary",
+        "Value": "Save"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.accountSuccess",
+        "Value": "Your account information has been updated."
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.accountError",
+        "Value": "Your account information has not been updated."
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.passwordField.placeholder",
+        "Value": "Password"
+      },
+      {
+        "Key": "Account.minifiedView.CustomerInformation.editCustomerInformation.passwordField.floatingLabel",
+        "Value": "Password"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.containerTitle",
+        "Value": "Addresses"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.companyContainerTitle",
+        "Value": "Company Addresses"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.editAddressFormTitle",
+        "Value": "Edit address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.differentAddressFormTitle",
+        "Value": "Deliver to new address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.viewAllAddressesButton",
+        "Value": "View address list"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.differentAddressButton",
+        "Value": "Use a different address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.actionRemove",
+        "Value": "Remove"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.actionEdit",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.cardLabelShipping",
+        "Value": "Shipping"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.cardLabelBilling",
+        "Value": "Billing"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.defaultLabelText",
+        "Value": "DEFAULT"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.removeAddressModal.title",
+        "Value": "Remove address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.removeAddressModal.description",
+        "Value": "Are you sure you would like to remove this address?"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.removeAddressModal.actionCancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.removeAddressModal.actionConfirm",
+        "Value": "Remove"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.containerTitle",
+        "Value": "Recent orders"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.viewAllOrdersButton",
+        "Value": "View all orders"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.ariaLabelLink",
+        "Value": "Redirect to full order information"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.dateOrderPlaced",
+        "Value": "Date order placed"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.orderNumber",
+        "Value": "Order number:"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.itemsAmount",
+        "Value": "items"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.carrier",
+        "Value": "Carrier:"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.returns",
+        "Value": "Return(s):"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListCard.orderDate",
+        "Value": "Placed on"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListSelectDate.pastSixMonths",
+        "Value": "Past 6 months"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListSelectDate.currentYear",
+        "Value": "Current year"
+      },
+      {
+        "Key": "Account.minifiedView.OrdersList.OrdersListSelectDate.viewAll",
+        "Value": "View all"
+      },
+      {
+        "Key": "Account.minifiedView.EmptyList.Addresses.message",
+        "Value": "No saved addresses"
+      },
+      {
+        "Key": "Account.minifiedView.EmptyList.OrdersList.message",
+        "Value": "No orders"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.containerTitle",
+        "Value": "Addresses"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.companyContainerTitle",
+        "Value": "Company Addresses"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.editAddressFormTitle",
+        "Value": "Edit address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.differentAddressFormTitle",
+        "Value": "Deliver to new address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.newAddressFormTitle",
+        "Value": "Add address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addNewAddressButton",
+        "Value": "Create new"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.differentAddressButton",
+        "Value": "Use a different address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.actionRemove",
+        "Value": "Remove"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.actionEdit",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.cardLabelShipping",
+        "Value": "Shipping"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.cardLabelBilling",
+        "Value": "Billing"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.defaultLabelText",
+        "Value": "DEFAULT"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.removeAddressModal.title",
+        "Value": "Remove address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.removeAddressModal.description",
+        "Value": "Are you sure you would like to remove this address?"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.removeAddressModal.actionCancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.removeAddressModal.actionConfirm",
+        "Value": "Remove"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.containerTitle",
+        "Value": "Your orders"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.ariaLabelLink",
+        "Value": "Redirect to full order information"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.dateOrderPlaced",
+        "Value": "Date order placed"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.orderNumber",
+        "Value": "Order number:"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.itemsAmount",
+        "Value": "items"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.carrier",
+        "Value": "Carrier:"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.returns",
+        "Value": "Return(s):"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListCard.orderDate",
+        "Value": "Placed on"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListSelectDate.pastSixMonths",
+        "Value": "Past 6 months"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListSelectDate.currentYear",
+        "Value": "Current year"
+      },
+      {
+        "Key": "Account.fullSizeView.OrdersList.OrdersListSelectDate.viewAll",
+        "Value": "View all"
+      },
+      {
+        "Key": "Account.fullSizeView.EmptyList.Addresses.message",
+        "Value": "No saved addresses"
+      },
+      {
+        "Key": "Account.fullSizeView.EmptyList.OrdersList.message",
+        "Value": "No orders"
+      },
+      {
+        "Key": "Account.AddressForm.formText.secondaryButton",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Account.AddressForm.formText.primaryButton",
+        "Value": "Save"
+      },
+      {
+        "Key": "Account.AddressForm.formText.defaultShippingLabel",
+        "Value": "Set as default shipping address"
+      },
+      {
+        "Key": "Account.AddressForm.formText.defaultBillingLabel",
+        "Value": "Set as default billing address"
+      },
+      {
+        "Key": "Account.AddressForm.formText.saveAddressBook",
+        "Value": "Save in address book"
+      },
+      {
+        "Key": "Account.FormText.requiredFieldError",
+        "Value": "This is a required field."
+      },
+      {
+        "Key": "Account.FormText.numericError",
+        "Value": "Only numeric values are allowed."
+      },
+      {
+        "Key": "Account.FormText.alphaNumWithSpacesError",
+        "Value": "Only alphanumeric characters and spaces are allowed."
+      },
+      {
+        "Key": "Account.FormText.alphaNumericError",
+        "Value": "Only alphanumeric characters are allowed."
+      },
+      {
+        "Key": "Account.FormText.alphaError",
+        "Value": "Only alphabetic characters are allowed."
+      },
+      {
+        "Key": "Account.FormText.emailError",
+        "Value": "Please enter a valid email address."
+      },
+      {
+        "Key": "Account.FormText.dateError",
+        "Value": "Please enter a valid date."
+      },
+      {
+        "Key": "Account.FormText.dateLengthError",
+        "Value": "Date must be between {min} and {max}."
+      },
+      {
+        "Key": "Account.FormText.urlError",
+        "Value": "Please enter a valid URL, e.g., http://www.adobe.com."
+      },
+      {
+        "Key": "Account.FormText.lengthTextError",
+        "Value": "Text length must be between {min} and {max} characters."
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.removeButton.default",
+        "Value": "Remove address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.editButton.shipping",
+        "Value": "Edit default shipping address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.ariaLabelAddressPicker",
+        "Value": "form"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.editButton.shippingAndBilling",
+        "Value": "Edit address set as default for both shipping and billing"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.editButton.default",
+        "Value": "Edit address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.editButton.shipping",
+        "Value": "Edit default shipping address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.removeButton.billing",
+        "Value": "Remove default billing address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.removeButton.shipping",
+        "Value": "Remove default shipping address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.editButton.billing",
+        "Value": "Edit default billing address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.removeButton.default",
+        "Value": "Remove address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.removeButton.shippingAndBilling",
+        "Value": "Remove address set as default for both shipping and billing"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.editButton.shippingAndBilling",
+        "Value": "Edit address set as default for both shipping and billing"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.removeButton.billing",
+        "Value": "Remove default billing address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.editButton.billing",
+        "Value": "Edit default billing address"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.ariaLabelAddressPicker",
+        "Value": "form"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.removeButton.shippingAndBilling",
+        "Value": "Remove address set as default for both shipping and billing"
+      },
+      {
+        "Key": "Account.fullSizeView.Addresses.addressCard.ariaLabel.editButton.default",
+        "Value": "Edit address"
+      },
+      {
+        "Key": "Account.minifiedView.Addresses.addressCard.ariaLabel.removeButton.shipping",
+        "Value": "Remove default shipping address"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "auth": {
+    "total": 58,
+    "limit": 58,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Auth.PasswordValidationMessage.chartTwoSymbols",
+        "Value": "Use characters and numbers or symbols"
+      },
+      {
+        "Key": "Auth.PasswordValidationMessage.chartThreeSymbols",
+        "Value": "Use characters, numbers and symbols"
+      },
+      {
+        "Key": "Auth.PasswordValidationMessage.chartFourSymbols",
+        "Value": "Use uppercase characters, lowercase characters, numbers and symbols"
+      },
+      {
+        "Key": "Auth.PasswordValidationMessage.messageLengthPassword",
+        "Value": "At least {minLength} characters long"
+      },
+      {
+        "Key": "Auth.ResetPasswordForm.title",
+        "Value": "Reset your password"
+      },
+      {
+        "Key": "Auth.ResetPasswordForm.buttonPrimary",
+        "Value": "Reset password"
+      },
+      {
+        "Key": "Auth.ResetPasswordForm.buttonSecondary",
+        "Value": "Back to sign in"
+      },
+      {
+        "Key": "Auth.SignInForm.title",
+        "Value": "Sign in"
+      },
+      {
+        "Key": "Auth.SignInForm.buttonPrimary",
+        "Value": "Sign in"
+      },
+      {
+        "Key": "Auth.SignInForm.buttonSecondary",
+        "Value": "Sign up"
+      },
+      {
+        "Key": "Auth.SignInForm.buttonTertiary",
+        "Value": "Forgot password?"
+      },
+      {
+        "Key": "Auth.SignUpForm.title",
+        "Value": "Sign up"
+      },
+      {
+        "Key": "Auth.SignUpForm.buttonPrimary",
+        "Value": "Create account"
+      },
+      {
+        "Key": "Auth.SignUpForm.buttonSecondary",
+        "Value": "Already a member? Sign in"
+      },
+      {
+        "Key": "Auth.SignUpForm.privacyPolicyDefaultText",
+        "Value": "I've read and accept the Terms of Use and Privacy Policy."
+      },
+      {
+        "Key": "Auth.SignUpForm.subscribedDefaultText",
+        "Value": "Subscribe to our newsletter and be the first to know about new arrivals, sales and exclusive offers."
+      },
+      {
+        "Key": "Auth.SignUpForm.keepMeLoggedText",
+        "Value": "Keep me logged in after account creation"
+      },
+      {
+        "Key": "Auth.SignUpForm.failedCreateCustomerAddress",
+        "Value": "Failed to create customer addresses:"
+      },
+      {
+        "Key": "Auth.SignUpForm.confirmPassword.placeholder",
+        "Value": "Confirm password"
+      },
+      {
+        "Key": "Auth.SignUpForm.confirmPassword.floatingLabel",
+        "Value": "Confirm password *"
+      },
+      {
+        "Key": "Auth.SignUpForm.confirmPassword.passwordMismatch",
+        "Value": "Passwords do not match. Please make sure both password fields are identical."
+      },
+      {
+        "Key": "Auth.UpdatePasswordForm.title",
+        "Value": "Update password"
+      },
+      {
+        "Key": "Auth.UpdatePasswordForm.buttonPrimary",
+        "Value": "Update password"
+      },
+      {
+        "Key": "Auth.FormText.requiredFieldError",
+        "Value": "This is a required field."
+      },
+      {
+        "Key": "Auth.FormText.numericError",
+        "Value": "Only numeric values are allowed."
+      },
+      {
+        "Key": "Auth.FormText.alphaNumWithSpacesError",
+        "Value": "Only alphanumeric characters and spaces are allowed."
+      },
+      {
+        "Key": "Auth.FormText.alphaNumericError",
+        "Value": "Only alphanumeric characters are allowed."
+      },
+      {
+        "Key": "Auth.FormText.alphaError",
+        "Value": "Only alphabetic characters are allowed."
+      },
+      {
+        "Key": "Auth.FormText.emailError",
+        "Value": "Please enter a valid email address."
+      },
+      {
+        "Key": "Auth.FormText.dateError",
+        "Value": "Please enter a valid date."
+      },
+      {
+        "Key": "Auth.FormText.dateLengthError",
+        "Value": "Date must be between {min} and {max}."
+      },
+      {
+        "Key": "Auth.FormText.dateMaxError",
+        "Value": "Date must be less than or equal to {max}."
+      },
+      {
+        "Key": "Auth.FormText.dateMinError",
+        "Value": "Date must be greater than or equal to {min}."
+      },
+      {
+        "Key": "Auth.FormText.urlError",
+        "Value": "Please enter a valid URL, e.g., https://www.website.com."
+      },
+      {
+        "Key": "Auth.FormText.lengthTextError",
+        "Value": "Text length must be between {min} and {max} characters."
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.title",
+        "Value": "Verify your email address"
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.subtitle",
+        "Value": "We`ve sent an email to"
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.mainText",
+        "Value": "Check your inbox and click on the link we just send you to confirm your email address and activate your account."
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.buttonSecondary",
+        "Value": "Resend email"
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.buttonPrimary",
+        "Value": "Close"
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.accountConfirmMessage",
+        "Value": "Account confirmed"
+      },
+      {
+        "Key": "Auth.EmailConfirmationForm.accountConfirmationEmailSuccessMessage",
+        "Value": "Congratulations! Your account at {email} email has been successfully confirmed."
+      },
+      {
+        "Key": "Auth.Notification.errorNotification",
+        "Value": "Your password update failed due to validation errors. Please check your information and try again."
+      },
+      {
+        "Key": "Auth.Notification.updatePasswordMessage",
+        "Value": "The password has been updated."
+      },
+      {
+        "Key": "Auth.Notification.updatePasswordActionMessage",
+        "Value": "Sign in"
+      },
+      {
+        "Key": "Auth.Notification.successPasswordResetEmailNotification",
+        "Value": "If there is an account associated with {email} you will receive an email with a link to reset your password."
+      },
+      {
+        "Key": "Auth.Notification.resendEmailNotification.informationText",
+        "Value": "This account is not confirmed."
+      },
+      {
+        "Key": "Auth.Notification.resendEmailNotification.buttonText",
+        "Value": "Resend confirmation email"
+      },
+      {
+        "Key": "Auth.Notification.emailConfirmationMessage",
+        "Value": "Please check your email for confirmation link."
+      },
+      {
+        "Key": "Auth.Notification.technicalErrors.technicalErrorSendEmail",
+        "Value": "A technical error occurred while trying to send the email. Please try again later."
+      },
+      {
+        "Key": "Auth.SuccessNotification.headingText",
+        "Value": "Welcome!"
+      },
+      {
+        "Key": "Auth.SuccessNotification.messageText",
+        "Value": "We are glad to see you!"
+      },
+      {
+        "Key": "Auth.SuccessNotification.primaryButtonText",
+        "Value": "Continue shopping"
+      },
+      {
+        "Key": "Auth.SuccessNotification.secondaryButtonText",
+        "Value": "Logout"
+      },
+      {
+        "Key": "Auth.Api.customerTokenErrorMessage",
+        "Value": "Unable to log in. Please try again later or contact support if the issue persists."
+      },
+      {
+        "Key": "Auth.InputPassword.placeholder",
+        "Value": "Password"
+      },
+      {
+        "Key": "Auth.InputPassword.floatingLabel",
+        "Value": "Password *"
+      },
+      {
+        "Key": "Auth.ResetPasswordForm.formAriaLabel",
+        "Value": "Reset your password form"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "cart": {
+    "total": 160,
+    "limit": 160,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Cart.Cart.heading",
+        "Value": "Shopping Cart ({count})"
+      },
+      {
+        "Key": "Cart.Cart.editCart",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Cart.Cart.viewAll",
+        "Value": "View all in cart"
+      },
+      {
+        "Key": "Cart.Cart.viewMore",
+        "Value": "View more"
+      },
+      {
+        "Key": "Cart.MiniCart.heading",
+        "Value": "Shopping Cart ({count})"
+      },
+      {
+        "Key": "Cart.MiniCart.subtotal",
+        "Value": "Subtotal"
+      },
+      {
+        "Key": "Cart.MiniCart.subtotalExcludingTaxes",
+        "Value": "Subtotal excluding taxes"
+      },
+      {
+        "Key": "Cart.MiniCart.cartLink",
+        "Value": "View Cart"
+      },
+      {
+        "Key": "Cart.MiniCart.checkoutLink",
+        "Value": "Checkout"
+      },
+      {
+        "Key": "Cart.EmptyCart.heading",
+        "Value": "Your cart is empty"
+      },
+      {
+        "Key": "Cart.EmptyCart.cta",
+        "Value": "Start shopping"
+      },
+      {
+        "Key": "Cart.PriceSummary.taxToBeDetermined",
+        "Value": "TBD"
+      },
+      {
+        "Key": "Cart.PriceSummary.checkout",
+        "Value": "Checkout"
+      },
+      {
+        "Key": "Cart.PriceSummary.orderSummary",
+        "Value": "Order Summary"
+      },
+      {
+        "Key": "Cart.PriceSummary.subTotal.label",
+        "Value": "Subtotal"
+      },
+      {
+        "Key": "Cart.PriceSummary.subTotal.withTaxes",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.subTotal.withoutTaxes",
+        "Value": "excluding taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.label",
+        "Value": "Shipping"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.editZipAction",
+        "Value": "Apply"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.estimated",
+        "Value": "Estimated Shipping"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.estimatedDestination",
+        "Value": "Estimated Shipping to"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.destinationLinkAriaLabel",
+        "Value": "Change destination"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.zipPlaceholder",
+        "Value": "Zip Code"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.withTaxes",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.withoutTaxes",
+        "Value": "excluding taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.alternateField.zip",
+        "Value": "Estimate using country/zip"
+      },
+      {
+        "Key": "Cart.PriceSummary.shipping.alternateField.state",
+        "Value": "Estimate using country/state"
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.total",
+        "Value": "Tax Total"
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.totalOnly",
+        "Value": "Tax"
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.breakdown",
+        "Value": "Taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.showBreakdown",
+        "Value": "Show Tax Breakdown"
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.hideBreakdown",
+        "Value": "Hide Tax Breakdown"
+      },
+      {
+        "Key": "Cart.PriceSummary.taxes.estimated",
+        "Value": "Estimated Tax"
+      },
+      {
+        "Key": "Cart.PriceSummary.total.estimated",
+        "Value": "Estimated Total"
+      },
+      {
+        "Key": "Cart.PriceSummary.total.free",
+        "Value": "Free"
+      },
+      {
+        "Key": "Cart.PriceSummary.total.label",
+        "Value": "Total"
+      },
+      {
+        "Key": "Cart.PriceSummary.total.withoutTax",
+        "Value": "Total excluding taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.estimatedShippingForm.country.placeholder",
+        "Value": "Country"
+      },
+      {
+        "Key": "Cart.PriceSummary.estimatedShippingForm.state.placeholder",
+        "Value": "State"
+      },
+      {
+        "Key": "Cart.PriceSummary.estimatedShippingForm.zip.placeholder",
+        "Value": "Zip Code"
+      },
+      {
+        "Key": "Cart.PriceSummary.estimatedShippingForm.apply.label",
+        "Value": "Apply"
+      },
+      {
+        "Key": "Cart.PriceSummary.freeShipping",
+        "Value": "Free"
+      },
+      {
+        "Key": "Cart.PriceSummary.coupon.applyAction",
+        "Value": "Apply"
+      },
+      {
+        "Key": "Cart.PriceSummary.coupon.placeholder",
+        "Value": "Enter code"
+      },
+      {
+        "Key": "Cart.PriceSummary.coupon.title",
+        "Value": "Discount code"
+      },
+      {
+        "Key": "Cart.CartItem.discountedPrice",
+        "Value": "Discounted Price"
+      },
+      {
+        "Key": "Cart.CartItem.download",
+        "Value": "file"
+      },
+      {
+        "Key": "Cart.CartItem.message",
+        "Value": "Note"
+      },
+      {
+        "Key": "Cart.CartItem.recipient",
+        "Value": "To"
+      },
+      {
+        "Key": "Cart.CartItem.regularPrice",
+        "Value": "Regular Price"
+      },
+      {
+        "Key": "Cart.CartItem.sender",
+        "Value": "From"
+      },
+      {
+        "Key": "Cart.CartItem.file",
+        "Value": "{count} file"
+      },
+      {
+        "Key": "Cart.CartItem.files",
+        "Value": "{count} files"
+      },
+      {
+        "Key": "Cart.CartItem.lowInventory",
+        "Value": "Only {count} left!"
+      },
+      {
+        "Key": "Cart.CartItem.insufficientQuantity",
+        "Value": "Only {inventory} of {count} in stock"
+      },
+      {
+        "Key": "Cart.CartItem.insufficientQuantityGeneral",
+        "Value": "Not enough items for sale"
+      },
+      {
+        "Key": "Cart.CartItem.notAvailableMessage",
+        "Value": "Requested qty. not available"
+      },
+      {
+        "Key": "Cart.CartItem.discountPercentage",
+        "Value": "{discount}% off"
+      },
+      {
+        "Key": "Cart.CartItem.savingsAmount",
+        "Value": "Savings"
+      },
+      {
+        "Key": "Cart.EstimateShipping.label",
+        "Value": "Shipping"
+      },
+      {
+        "Key": "Cart.EstimateShipping.editZipAction",
+        "Value": "Apply"
+      },
+      {
+        "Key": "Cart.EstimateShipping.estimated",
+        "Value": "Estimated Shipping"
+      },
+      {
+        "Key": "Cart.EstimateShipping.estimatedDestination",
+        "Value": "Estimated Shipping to"
+      },
+      {
+        "Key": "Cart.EstimateShipping.destinationLinkAriaLabel",
+        "Value": "Change destination"
+      },
+      {
+        "Key": "Cart.EstimateShipping.zipPlaceholder",
+        "Value": "Zip Code"
+      },
+      {
+        "Key": "Cart.EstimateShipping.withTaxes",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Cart.EstimateShipping.withoutTaxes",
+        "Value": "excluding taxes"
+      },
+      {
+        "Key": "Cart.EstimateShipping.alternateField.zip",
+        "Value": "Estimate using country/zip"
+      },
+      {
+        "Key": "Cart.EstimateShipping.alternateField.state",
+        "Value": "Estimate using country/state"
+      },
+      {
+        "Key": "Cart.OutOfStockMessage.heading",
+        "Value": "Your cart contains items with limited stock"
+      },
+      {
+        "Key": "Cart.OutOfStockMessage.message",
+        "Value": "Please adjust quantities to continue"
+      },
+      {
+        "Key": "Cart.OutOfStockMessage.alert",
+        "Value": "Out of stock"
+      },
+      {
+        "Key": "Cart.OutOfStockMessage.action",
+        "Value": "Remove all out of stock items from cart"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.wrapping",
+        "Value": "Wrapping:"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.formMessageTitle",
+        "Value": "Gift message"
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.modalConfirmButton",
+        "Value": "Apply"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.errors.empty",
+        "Value": "Please enter a gift card code."
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.title",
+        "Value": "Gift wrapping for"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.giftReceiptText",
+        "Value": "The receipt and order invoice will not show the price."
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.printedCard.inclTax",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.printedCardIncluded.title",
+        "Value": "Include printed card"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.itemGiftWrapping.exclTax",
+        "Value": "excluding taxes"
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.wrappingSubText",
+        "Value": ""
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formTo",
+        "Value": "To"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.sender",
+        "Value": "From:"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formFromPlaceholder",
+        "Value": "Sender's name"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.giftReceiptIncluded.subtitle",
+        "Value": "The receipt and order invoice will not show the price."
+      },
+      {
+        "Key": "Cart.GiftOptions.order.printedCardIncluded.subtitle",
+        "Value": ""
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.message",
+        "Value": "Message:"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formTitle",
+        "Value": "Add a message to the item (optional)"
+      },
+      {
+        "Key": "Cart.CartSummaryTable.subtotal",
+        "Value": "Subtotal"
+      },
+      {
+        "Key": "Cart.CartSummaryTable.item",
+        "Value": "Item"
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.ariaLabelModalClose",
+        "Value": "close"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.appliedGiftCards.label.plural",
+        "Value": "Gift cards"
+      },
+      {
+        "Key": "Cart.GiftOptions.formText.requiredFieldError",
+        "Value": "This field is required"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.giftMessageTitle",
+        "Value": "Gift message"
+      },
+      {
+        "Key": "Cart.CartSummaryTable.mobilePrice",
+        "Value": "Price"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formFromPlaceholder",
+        "Value": "Sender's name"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formFrom",
+        "Value": "From"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.title",
+        "Value": "Selected gift order options"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formTitle",
+        "Value": "Add a message to the order (optional)"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.giftWrapOptions",
+        "Value": "Wrapping option:"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.appliedGiftCards.label.singular",
+        "Value": "Gift card"
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.ariaLabelModalOpen",
+        "Value": "open"
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.modalCancelButton",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.orderGiftWrapping.exclTax",
+        "Value": "excluding taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.printedCard.exclTax",
+        "Value": "excluding taxes"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.printedCardIncluded.subtitle",
+        "Value": ""
+      },
+      {
+        "Key": "Cart.PriceSummary.coupon.ariaLabelRemove",
+        "Value": "Remove coupon"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.orderGiftWrapping.title",
+        "Value": "Order gift wrapping"
+      },
+      {
+        "Key": "Cart.CartItem.includingTax",
+        "Value": "Incl. tax"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.printCardText",
+        "Value": ""
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.title",
+        "Value": "This item is a gift"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formTo",
+        "Value": "To"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.ariaLabelRemove",
+        "Value": "Remove gift card"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formFrom",
+        "Value": "From"
+      },
+      {
+        "Key": "Cart.CartSummaryTable.mobileSubtotal",
+        "Value": "Subtotal"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.orderGiftWrapping.inclTax",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.appliedGiftCards.remainingBalance",
+        "Value": "Remaining balance"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formToPlaceholder",
+        "Value": "Recipient's name"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.formTitle",
+        "Value": "Your gift message"
+      },
+      {
+        "Key": "Cart.CartSummaryTable.qty",
+        "Value": "Qty"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.printCard",
+        "Value": "Use printed card"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.giftOptionsWrap.title",
+        "Value": "Gift wrap this order"
+      },
+      {
+        "Key": "Cart.CartSummaryTable.price",
+        "Value": "Price"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formToPlaceholder",
+        "Value": "Recipient's name"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.giftReceiptIncluded.subtitle",
+        "Value": "The receipt and order invoice will not show the price."
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.defaultTitle",
+        "Value": "Gift wrapping for Cart"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.readOnlyFormView.recipient",
+        "Value": "To:"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.giftReceiptIncluded.title",
+        "Value": "Use gift receipt"
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.ariaLabelModal",
+        "Value": "Gift modal"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.formMessagePlaceholder",
+        "Value": "Gift message"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.ariaLabel",
+        "Value": "Enter gift card code"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.printedCard.title",
+        "Value": "Printed card"
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.wrappingText",
+        "Value": "Wrapping choice"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.giftWrap",
+        "Value": "Gift wrap this order"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.giftOptionsWrap.subtitle",
+        "Value": "Wrapping option:"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.applyAction",
+        "Value": "Apply"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.label",
+        "Value": "Gift Card"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.customize",
+        "Value": "Customize"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.formContent.giftMessageTitle",
+        "Value": "Gift message"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.giftOptionsWrap.subtitle",
+        "Value": "Wrapping option:"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.itemGiftWrapping.inclTax",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.title",
+        "Value": "Gift Card"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.formTo",
+        "Value": "To"
+      },
+      {
+        "Key": "Cart.GiftOptions.modal.ariaLabelWrapping",
+        "Value": "Wrapping options"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.giftReceiptIncluded.title",
+        "Value": "Use gift receipt"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.customize",
+        "Value": "Customize"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.giftReceipt",
+        "Value": "Use gift receipt"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.giftOptionsWrap.title",
+        "Value": "Gift wrap this item"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.accordionHeading",
+        "Value": "Gift options"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.accordionHeading",
+        "Value": "Gift options"
+      },
+      {
+        "Key": "Cart.PriceSummary.total.saved",
+        "Value": "Total saved"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.formContent.formMessagePlaceholder",
+        "Value": "Gift message"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftOptionsTax.itemGiftWrapping.title",
+        "Value": "Item gift wrapping"
+      },
+      {
+        "Key": "Cart.PriceSummary.giftCard.placeholder",
+        "Value": "Enter code"
+      },
+      {
+        "Key": "Cart.CartSummaryTable.mobileQty",
+        "Value": "Qty"
+      },
+      {
+        "Key": "Cart.CartItem.excludingTax",
+        "Value": "Excl. tax"
+      },
+      {
+        "Key": "Cart.GiftOptions.order.readOnlyFormView.formFrom",
+        "Value": "From"
+      },
+      {
+        "Key": "Cart.GiftOptions.product.printedCardIncluded.title",
+        "Value": "Include printed card"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "checkout": {
+    "total": 72,
+    "limit": 72,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Checkout.AddressValidation.originalAddress",
+        "Value": "Original Address"
+      },
+      {
+        "Key": "Checkout.AddressValidation.subtitle",
+        "Value": "To ensure accurate delivery, we suggest the changes highlighted below. Please choose which address you would like to use. If neither option is correct, edit your address."
+      },
+      {
+        "Key": "Checkout.AddressValidation.suggestedAddress",
+        "Value": "Suggested Address"
+      },
+      {
+        "Key": "Checkout.AddressValidation.title",
+        "Value": "Verify your address"
+      },
+      {
+        "Key": "Checkout.Addresses.billToNewAddress",
+        "Value": "Bill to new address"
+      },
+      {
+        "Key": "Checkout.Addresses.billingAddressTitle",
+        "Value": "Billing address"
+      },
+      {
+        "Key": "Checkout.Addresses.shippingAddressTitle",
+        "Value": "Shipping address"
+      },
+      {
+        "Key": "Checkout.BillToShippingAddress.cartSyncError",
+        "Value": "We were unable to save your changes. Please try again later."
+      },
+      {
+        "Key": "Checkout.BillToShippingAddress.title",
+        "Value": "Bill to shipping address"
+      },
+      {
+        "Key": "Checkout.EmptyCart.button",
+        "Value": "Start shopping"
+      },
+      {
+        "Key": "Checkout.EmptyCart.title",
+        "Value": "Your cart is empty"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.estimated",
+        "Value": "Estimated Shipping"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.freeShipping",
+        "Value": "Free"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.label",
+        "Value": "Shipping"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.taxToBeDetermined",
+        "Value": "TBD"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.withTaxes",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Checkout.EstimateShipping.withoutTaxes",
+        "Value": "Excluding taxes"
+      },
+      {
+        "Key": "Checkout.LoginForm.account",
+        "Value": "Already have an account?"
+      },
+      {
+        "Key": "Checkout.LoginForm.ariaLabel",
+        "Value": "Email"
+      },
+      {
+        "Key": "Checkout.LoginForm.cartSyncError",
+        "Value": "We were unable to save your changes. Please try again later."
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.alreadyHaveAccount",
+        "Value": "It looks like you already have an account."
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.forFasterCheckout",
+        "Value": "for a faster checkout."
+      },
+      {
+        "Key": "Checkout.LoginForm.emailExists.signInButton",
+        "Value": "Sign in"
+      },
+      {
+        "Key": "Checkout.LoginForm.floatingLabel",
+        "Value": "Email *"
+      },
+      {
+        "Key": "Checkout.LoginForm.invalidEmailError",
+        "Value": "Please enter a valid email address."
+      },
+      {
+        "Key": "Checkout.LoginForm.missingEmailError",
+        "Value": "Enter an email address."
+      },
+      {
+        "Key": "Checkout.LoginForm.placeholder",
+        "Value": "Enter your email address"
+      },
+      {
+        "Key": "Checkout.LoginForm.signIn",
+        "Value": "Sign In"
+      },
+      {
+        "Key": "Checkout.LoginForm.signOut",
+        "Value": "Sign Out"
+      },
+      {
+        "Key": "Checkout.LoginForm.switch",
+        "Value": "Do you want to switch account?"
+      },
+      {
+        "Key": "Checkout.LoginForm.title",
+        "Value": "Contact details"
+      },
+      {
+        "Key": "Checkout.MergedCartBanner.items.many",
+        "Value": "{{count}} items from a previous session were added to your cart. Please review your new subtotal."
+      },
+      {
+        "Key": "Checkout.MergedCartBanner.items.one",
+        "Value": "1 item from a previous session was added to your cart. Please review your new subtotal."
+      },
+      {
+        "Key": "Checkout.OutOfStock.actions.removeOutOfStock",
+        "Value": "Remove out of stock items"
+      },
+      {
+        "Key": "Checkout.OutOfStock.actions.reviewCart",
+        "Value": "Review cart"
+      },
+      {
+        "Key": "Checkout.OutOfStock.alert",
+        "Value": "Out of stock!"
+      },
+      {
+        "Key": "Checkout.OutOfStock.lowInventory.many",
+        "Value": "Only {{count}} left!"
+      },
+      {
+        "Key": "Checkout.OutOfStock.lowInventory.one",
+        "Value": "Last item!"
+      },
+      {
+        "Key": "Checkout.OutOfStock.message",
+        "Value": "The following items are out of stock:"
+      },
+      {
+        "Key": "Checkout.OutOfStock.title",
+        "Value": "Your cart contains items that are out of stock"
+      },
+      {
+        "Key": "Checkout.PaymentMethods.cartSyncError",
+        "Value": "We were unable to save your changes. Please try again later."
+      },
+      {
+        "Key": "Checkout.PaymentMethods.emptyState",
+        "Value": "No payment methods available"
+      },
+      {
+        "Key": "Checkout.PaymentMethods.title",
+        "Value": "Payment"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.availableCreditLabel",
+        "Value": "Available Credit"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitError",
+        "Value": "Payment On Account cannot be used for this order because your order amount exceeds your credit amount."
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarning",
+        "Value": "The credit limit is {{creditLimit}}. It will be exceeded by {{exceededAmount}} with this order."
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningMiddle",
+        "Value": ". It will be exceeded by"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningPrefix",
+        "Value": "The credit limit is"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.exceedLimitWarningSuffix",
+        "Value": "with this order."
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberHint",
+        "Value": ""
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberLabel",
+        "Value": "Custom Reference Number"
+      },
+      {
+        "Key": "Checkout.PaymentOnAccount.referenceNumberPlaceholder",
+        "Value": "Enter custom reference number"
+      },
+      {
+        "Key": "Checkout.PlaceOrder.button",
+        "Value": "Place Order"
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.missingReferenceNumberError",
+        "Value": "Reference number is required"
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberHint",
+        "Value": ""
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberLabel",
+        "Value": "Custom Reference Number"
+      },
+      {
+        "Key": "Checkout.PurchaseOrder.referenceNumberPlaceholder",
+        "Value": "Enter custom reference number"
+      },
+      {
+        "Key": "Checkout.Quote.dataError",
+        "Value": "We were unable to retrieve the quote data. Please try again later."
+      },
+      {
+        "Key": "Checkout.Quote.permissionDenied",
+        "Value": "You do not have permission to checkout with this quote."
+      },
+      {
+        "Key": "Checkout.ServerError.button",
+        "Value": "Try again"
+      },
+      {
+        "Key": "Checkout.ServerError.contactSupport",
+        "Value": "If you continue to have issues, please contact support."
+      },
+      {
+        "Key": "Checkout.ServerError.permissionDenied",
+        "Value": "You do not have permission to complete checkout. Please contact your administrator for assistance."
+      },
+      {
+        "Key": "Checkout.ServerError.title",
+        "Value": "We were unable to process your order"
+      },
+      {
+        "Key": "Checkout.ServerError.unexpected",
+        "Value": "An unexpected error occurred while processing your order. Please try again later."
+      },
+      {
+        "Key": "Checkout.ShippingMethods.cartSyncError",
+        "Value": "We were unable to save your changes. Please try again later."
+      },
+      {
+        "Key": "Checkout.ShippingMethods.emptyState",
+        "Value": "This order can't be shipped to the address provided. Please review the address details you entered and make sure they're correct."
+      },
+      {
+        "Key": "Checkout.ShippingMethods.title",
+        "Value": "Shipping options"
+      },
+      {
+        "Key": "Checkout.Summary.Edit",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Checkout.Summary.heading",
+        "Value": "Your Cart ({count})"
+      },
+      {
+        "Key": "Checkout.TermsAndConditions.error",
+        "Value": "Please accept the Terms and Conditions to continue."
+      },
+      {
+        "Key": "Checkout.TermsAndConditions.label",
+        "Value": "I have read, understand, and accept our <a href='https://www.adobe.com/legal/terms.html' target='_blank'>Terms of Use, Terms of Sales, Privacy Policy, and Return Policy</a>."
+      },
+      {
+        "Key": "Checkout.title",
+        "Value": "Checkout"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "company": {
+    "total": 343,
+    "limit": 343,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Company.shared.fields.companyName",
+        "Value": "Company Name"
+      },
+      {
+        "Key": "Company.shared.fields.companyEmail",
+        "Value": "Company Email"
+      },
+      {
+        "Key": "Company.shared.fields.email",
+        "Value": "Email"
+      },
+      {
+        "Key": "Company.shared.fields.legalName",
+        "Value": "Legal Name"
+      },
+      {
+        "Key": "Company.shared.fields.vatTaxId",
+        "Value": "VAT/Tax ID"
+      },
+      {
+        "Key": "Company.shared.fields.resellerId",
+        "Value": "Reseller ID"
+      },
+      {
+        "Key": "Company.shared.fields.accountInformation",
+        "Value": "Account Information"
+      },
+      {
+        "Key": "Company.shared.fields.legalAddress",
+        "Value": "Legal Address"
+      },
+      {
+        "Key": "Company.shared.fields.streetAddress",
+        "Value": "Street Address"
+      },
+      {
+        "Key": "Company.shared.fields.city",
+        "Value": "City"
+      },
+      {
+        "Key": "Company.shared.fields.country",
+        "Value": "Country"
+      },
+      {
+        "Key": "Company.shared.fields.stateProvince",
+        "Value": "State/Province"
+      },
+      {
+        "Key": "Company.shared.fields.zipPostalCode",
+        "Value": "ZIP/Postal Code"
+      },
+      {
+        "Key": "Company.shared.fields.phoneNumber",
+        "Value": "Phone Number"
+      },
+      {
+        "Key": "Company.shared.fields.status",
+        "Value": "Status"
+      },
+      {
+        "Key": "Company.shared.fields.region",
+        "Value": "Region"
+      },
+      {
+        "Key": "Company.shared.fields.postalCode",
+        "Value": "Postal Code"
+      },
+      {
+        "Key": "Company.shared.fields.jobTitle",
+        "Value": "Job Title"
+      },
+      {
+        "Key": "Company.shared.fields.workPhoneNumber",
+        "Value": "Work Phone Number"
+      },
+      {
+        "Key": "Company.shared.fields.userRole",
+        "Value": "User Role"
+      },
+      {
+        "Key": "Company.shared.fields.title",
+        "Value": "New Company"
+      },
+      {
+        "Key": "Company.shared.fields.companyInformation",
+        "Value": "Company Information"
+      },
+      {
+        "Key": "Company.shared.fields.street",
+        "Value": "Street Address"
+      },
+      {
+        "Key": "Company.shared.fields.streetLine2",
+        "Value": "Street Address Line 2"
+      },
+      {
+        "Key": "Company.shared.fields.postcode",
+        "Value": "ZIP/Postal Code"
+      },
+      {
+        "Key": "Company.shared.fields.telephone",
+        "Value": "Phone Number"
+      },
+      {
+        "Key": "Company.shared.fields.companyAdmin",
+        "Value": "Company Administrator"
+      },
+      {
+        "Key": "Company.shared.fields.adminJobTitle",
+        "Value": "Job Title"
+      },
+      {
+        "Key": "Company.shared.fields.adminWorkTelephone",
+        "Value": "Work Phone Number"
+      },
+      {
+        "Key": "Company.shared.fields.adminEmail",
+        "Value": "Email"
+      },
+      {
+        "Key": "Company.shared.fields.adminFirstname",
+        "Value": "First Name"
+      },
+      {
+        "Key": "Company.shared.fields.adminLastname",
+        "Value": "Last Name"
+      },
+      {
+        "Key": "Company.shared.fields.adminGender",
+        "Value": "Gender"
+      },
+      {
+        "Key": "Company.shared.fields.address",
+        "Value": "Address"
+      },
+      {
+        "Key": "Company.shared.fields.submit",
+        "Value": "Register Company"
+      },
+      {
+        "Key": "Company.shared.fields.submitting",
+        "Value": "Registering..."
+      },
+      {
+        "Key": "Company.shared.fields.required",
+        "Value": "Required"
+      },
+      {
+        "Key": "Company.shared.fields.createCompanyError",
+        "Value": "Failed to create company. Please try again."
+      },
+      {
+        "Key": "Company.shared.fields.unexpectedError",
+        "Value": "An unexpected error occurred. Please try again."
+      },
+      {
+        "Key": "Company.shared.buttons.edit",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Company.shared.buttons.cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.shared.buttons.save",
+        "Value": "Save Changes"
+      },
+      {
+        "Key": "Company.shared.buttons.saving",
+        "Value": "Saving..."
+      },
+      {
+        "Key": "Company.shared.buttons.close",
+        "Value": "Close"
+      },
+      {
+        "Key": "Company.shared.buttons.confirm",
+        "Value": "Confirm"
+      },
+      {
+        "Key": "Company.shared.validation.required",
+        "Value": "This field is required"
+      },
+      {
+        "Key": "Company.shared.validation.invalidEmail",
+        "Value": "Please enter a valid email address"
+      },
+      {
+        "Key": "Company.shared.validation.companyNameRequired",
+        "Value": "Company name is required"
+      },
+      {
+        "Key": "Company.shared.validation.emailRequired",
+        "Value": "Email is required"
+      },
+      {
+        "Key": "Company.shared.validation.emailNotAvailable",
+        "Value": "This email is already used by another company"
+      },
+      {
+        "Key": "Company.shared.validation.phoneInvalid",
+        "Value": "Please enter a valid phone number"
+      },
+      {
+        "Key": "Company.shared.validation.postalCodeInvalid",
+        "Value": "Please enter a valid postal code"
+      },
+      {
+        "Key": "Company.shared.validation.companyNameLengthError",
+        "Value": "Company name must not exceed 40 characters"
+      },
+      {
+        "Key": "Company.shared.validation.legalNameLengthError",
+        "Value": "Legal name must not exceed 80 characters"
+      },
+      {
+        "Key": "Company.shared.validation.vatTaxIdLengthError",
+        "Value": "VAT/Tax ID must not exceed 40 characters"
+      },
+      {
+        "Key": "Company.shared.validation.resellerIdLengthError",
+        "Value": "Reseller ID must not exceed 40 characters"
+      },
+      {
+        "Key": "Company.shared.validation.roleNameRequired",
+        "Value": "This is a required field."
+      },
+      {
+        "Key": "Company.shared.validation.roleNameExists",
+        "Value": "User role with this name already exists. Enter a different name to save this role."
+      },
+      {
+        "Key": "Company.shared.messages.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "Company.shared.messages.noData",
+        "Value": "No data available"
+      },
+      {
+        "Key": "Company.shared.messages.error",
+        "Value": "An error occurred"
+      },
+      {
+        "Key": "Company.shared.messages.success",
+        "Value": "Operation completed successfully"
+      },
+      {
+        "Key": "Company.shared.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "Company.shared.ariaLabels.editButton",
+        "Value": "Edit company profile"
+      },
+      {
+        "Key": "Company.shared.ariaLabels.cancelButton",
+        "Value": "Cancel editing"
+      },
+      {
+        "Key": "Company.shared.ariaLabels.saveButton",
+        "Value": "Save company profile changes"
+      },
+      {
+        "Key": "Company.shared.ariaLabels.closeButton",
+        "Value": "Close dialog"
+      },
+      {
+        "Key": "Company.CompanyProfile.containerTitle",
+        "Value": "Company Profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.containerTitle",
+        "Value": "Edit Company Profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.companySuccess",
+        "Value": "Company profile updated successfully"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.companyError",
+        "Value": "Failed to update company profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.buttonSecondary",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.CompanyProfile.editCompanyProfile.buttonPrimary",
+        "Value": "Save Changes"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.noDataMessage",
+        "Value": "Company profile not available. Please contact your administrator."
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.contacts",
+        "Value": "Contacts"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.companyAdministrator",
+        "Value": "Company Administrator"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.salesRepresentative",
+        "Value": "Sales Representative"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.paymentInformation",
+        "Value": "Payment Information"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.availablePaymentMethods",
+        "Value": "Available Payment Methods"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.shippingInformation",
+        "Value": "Shipping Information"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.availableShippingMethods",
+        "Value": "Available Shipping Methods"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.noPaymentMethods",
+        "Value": "This company has no payment methods. Please contact store administrator."
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.noShippingMethods",
+        "Value": "This company has no shipping methods. Please contact store administrator."
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.companyDetails",
+        "Value": "Company Details"
+      },
+      {
+        "Key": "Company.CompanyProfile.companyProfileCard.addressInformation",
+        "Value": "Address Information"
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.loadError",
+        "Value": "Failed to load company profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.updateError",
+        "Value": "Failed to update company profile"
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.loadingProfile",
+        "Value": "Loading company profile..."
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.savingProfile",
+        "Value": "Saving company profile..."
+      },
+      {
+        "Key": "Company.CompanyProfile.messages.noDataToUpdate",
+        "Value": "No data to update"
+      },
+      {
+        "Key": "Company.CompanyStructure.containerTitle",
+        "Value": "Company Structure"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.addUser",
+        "Value": "Add User"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.addTeam",
+        "Value": "Add Team"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.editSelected",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.remove",
+        "Value": "Remove"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.ok",
+        "Value": "OK"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.close",
+        "Value": "Close"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.save",
+        "Value": "Save"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.deleting",
+        "Value": "Deleting..."
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.removing",
+        "Value": "Removing..."
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.expandAll",
+        "Value": "Expand All"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.buttons.collapseAll",
+        "Value": "Collapse All"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.titles.addUser",
+        "Value": "Add User"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.titles.editUser",
+        "Value": "Edit User"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.titles.addTeam",
+        "Value": "Add Team"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.titles.editTeam",
+        "Value": "Edit Team"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.jobTitle",
+        "Value": "Job Title"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.userRole",
+        "Value": "User Role"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.firstName",
+        "Value": "First Name"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.lastName",
+        "Value": "Last Name"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.email",
+        "Value": "Email"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.workPhoneNumber",
+        "Value": "Work Phone Number"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.status",
+        "Value": "Status"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.teamTitle",
+        "Value": "Team Title"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.fields.description",
+        "Value": "Description"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.selectRole",
+        "Value": "Select role..."
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.active",
+        "Value": "Active"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.inactive",
+        "Value": "Inactive"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.companyAdministrator",
+        "Value": "Company Administrator"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.delete",
+        "Value": "Delete"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.expand",
+        "Value": "Expand"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.options.collapse",
+        "Value": "Collapse"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.addUser",
+        "Value": "Add user"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.addTeam",
+        "Value": "Add team"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.editSelected",
+        "Value": "Edit selected"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.removeSelected",
+        "Value": "Remove selected"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.showDescription",
+        "Value": "Show description"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.companyStructureActions",
+        "Value": "Company structure actions"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.expandAllNodes",
+        "Value": "Expand all nodes"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.ariaLabels.collapseAllNodes",
+        "Value": "Collapse all nodes"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.messages.processing",
+        "Value": "Processing..."
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.messages.teamDescription",
+        "Value": "Team description"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.firstNameRequired",
+        "Value": "First name is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.lastNameRequired",
+        "Value": "Last name is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.emailRequired",
+        "Value": "Email is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.emailInvalid",
+        "Value": "Enter a valid email"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.jobTitleRequired",
+        "Value": "Job title is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.workPhoneRequired",
+        "Value": "Work phone number is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.selectRole",
+        "Value": "Select a role"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.teamTitleRequired",
+        "Value": "Team title is required"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.firstNameMaxLength",
+        "Value": "First name must not exceed 255 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.lastNameMaxLength",
+        "Value": "Last name must not exceed 255 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.emailMaxLength",
+        "Value": "Email must not exceed 254 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.jobTitleMaxLength",
+        "Value": "Job title must not exceed 255 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.telephoneMaxLength",
+        "Value": "Phone number must not exceed 20 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.teamNameMaxLength",
+        "Value": "Team title must not exceed 39 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.teamDescriptionMaxLength",
+        "Value": "Team description must not exceed 1000 characters"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.firstNameInvalidChars",
+        "Value": "First name contains invalid characters. Only letters, numbers, spaces, and ,-._'`& are allowed"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.lastNameInvalidChars",
+        "Value": "Last name contains invalid characters. Only letters, numbers, spaces, and ,-._'`& are allowed"
+      },
+      {
+        "Key": "Company.CompanyStructure.shared.validation.telephoneInvalidChars",
+        "Value": "Phone number contains invalid characters. Only 0-9, +, -, (, ), and spaces are allowed"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.loadError",
+        "Value": "Failed to load company structure"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.updateError",
+        "Value": "Failed to update company structure"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.noStructureData",
+        "Value": "No structure data."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.cannotDeleteUser",
+        "Value": "Cannot Delete User"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.cannotDeleteTeam",
+        "Value": "Cannot Delete This Team"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeUserConfirm",
+        "Value": "Remove this user from Company structure?"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.deleteTeamConfirm",
+        "Value": "Delete this team?"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeItemsConfirm",
+        "Value": "Remove {count} item(s)?"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeUserMessage",
+        "Value": "Removing a user changes the account status to Inactive. The user's content is still available to the Company administrator, but the user cannot log in."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.cannotDeleteUserMessage",
+        "Value": "This user has active users or teams assigned to it and cannot be deleted. Please unassign the users or teams first."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.cannotDeleteTeamMessage",
+        "Value": "This team has active users or teams assigned to it and cannot be deleted. Please unassign the users or teams first."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeItemsMessage",
+        "Value": "This action will remove the selected items from the company structure."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.deleteTeamMessage",
+        "Value": "This action cannot be undone. Are you sure you want to delete this team?"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.failedToMoveItem",
+        "Value": "Failed to move item"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.createUserError",
+        "Value": "Failed to create user. You may not have permission to perform this action."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.createTeamError",
+        "Value": "Failed to create team. You may not have permission to perform this action."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.saveUserError",
+        "Value": "An error occurred while saving the user."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.saveTeamError",
+        "Value": "An error occurred while saving the team."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.createUserSuccess",
+        "Value": "The customer was successfully created."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.updateUserSuccess",
+        "Value": "The customer was successfully updated."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.createTeamSuccess",
+        "Value": "The team was successfully created."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.updateTeamSuccess",
+        "Value": "The team was successfully updated."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeUserSuccess",
+        "Value": "User was successfully removed from company structure."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.deleteTeamSuccess",
+        "Value": "Team was successfully deleted."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.removeMultipleSuccess",
+        "Value": "{count} item(s) were successfully removed."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.moveUserSuccess",
+        "Value": "User was successfully moved."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.moveTeamSuccess",
+        "Value": "Team was successfully moved."
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.loadRolesError",
+        "Value": "Failed to load roles"
+      },
+      {
+        "Key": "Company.CompanyStructure.messages.fetchPermissionsError",
+        "Value": "Failed to fetch permissions"
+      },
+      {
+        "Key": "Company.CompanyUsers.filters.showAll",
+        "Value": "Show All Users"
+      },
+      {
+        "Key": "Company.CompanyUsers.filters.showActive",
+        "Value": "Show Active Users"
+      },
+      {
+        "Key": "Company.CompanyUsers.filters.showInactive",
+        "Value": "Show Inactive Users"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.id",
+        "Value": "ID"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.name",
+        "Value": "Name"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.email",
+        "Value": "Email"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.role",
+        "Value": "Role"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.team",
+        "Value": "Team"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.status",
+        "Value": "Status"
+      },
+      {
+        "Key": "Company.CompanyUsers.columns.actions",
+        "Value": "Actions"
+      },
+      {
+        "Key": "Company.CompanyUsers.status.active",
+        "Value": "Active"
+      },
+      {
+        "Key": "Company.CompanyUsers.status.inactive",
+        "Value": "Inactive"
+      },
+      {
+        "Key": "Company.CompanyUsers.emptyTeam",
+        "Value": "-"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.itemsRange",
+        "Value": "Items {start}-{end} of {total}"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.itemsPerPage",
+        "Value": "Items per page:"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.show",
+        "Value": "Show"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.perPage",
+        "Value": "per page"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.previous",
+        "Value": "Previous"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.next",
+        "Value": "Next"
+      },
+      {
+        "Key": "Company.CompanyUsers.pagination.pageInfo",
+        "Value": "Page {current} of {total}"
+      },
+      {
+        "Key": "Company.CompanyUsers.emptyActions",
+        "Value": ""
+      },
+      {
+        "Key": "Company.CompanyUsers.noUsersFound",
+        "Value": "No users found."
+      },
+      {
+        "Key": "Company.CompanyUsers.actions.manage",
+        "Value": "Manage"
+      },
+      {
+        "Key": "Company.CompanyUsers.actions.edit",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Company.CompanyUsers.actions.addNewUser",
+        "Value": "Add New User"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.loadingUsers",
+        "Value": "Loading company users"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.usersTable",
+        "Value": "Company users table"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.filterOptions",
+        "Value": "User filter options"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.paginationNav",
+        "Value": "Pagination navigation"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.pageNavigation",
+        "Value": "Page navigation"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.pageSizeSelector",
+        "Value": "Items per page selector"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.previousPageFull",
+        "Value": "Go to previous page, current page {current}"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.nextPageFull",
+        "Value": "Go to next page, current page {current}"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.currentPage",
+        "Value": "Current page {current} of {total}"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.showingUsers",
+        "Value": "Showing {count} users"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.dataLoaded",
+        "Value": "Loaded {count} users"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.dataError",
+        "Value": "Failed to load users."
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.manageUser",
+        "Value": "Manage user {name}"
+      },
+      {
+        "Key": "Company.CompanyUsers.ariaLabels.editUser",
+        "Value": "Edit user {name}"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.title",
+        "Value": "Manage user"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveText",
+        "Value": "Reactivate the user's account by selecting \"Set as Active\"."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveText",
+        "Value": "Temporarily lock the user's account by selecting \"Set as Inactive\"."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteText",
+        "Value": "Permanently delete the user's account and all associated content by selecting \"Delete\". This action cannot be reverted."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveButton",
+        "Value": "Set as Active"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveButton",
+        "Value": "Set as Inactive"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.settingActiveButton",
+        "Value": "Setting Active..."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.settingInactiveButton",
+        "Value": "Setting Inactive..."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteButton",
+        "Value": "Delete"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deletingButton",
+        "Value": "Deleting..."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.cancelButton",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveErrorGeneric",
+        "Value": "An unexpected error occurred while setting user as active."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveErrorSpecific",
+        "Value": "Failed to set user as active."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveErrorGeneric",
+        "Value": "An unexpected error occurred while setting user as inactive."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveErrorSpecific",
+        "Value": "Failed to set user as inactive."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteErrorGeneric",
+        "Value": "An unexpected error occurred."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteErrorSpecific",
+        "Value": "Failed to delete user."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setActiveSuccess",
+        "Value": "User was successfully activated."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.setInactiveSuccess",
+        "Value": "User was successfully deactivated."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.deleteSuccess",
+        "Value": "User was successfully deleted."
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.ariaLabels.closeModal",
+        "Value": "Close modal"
+      },
+      {
+        "Key": "Company.CompanyUsers.managementModal.ariaLabels.modalDescription",
+        "Value": "User management options including setting as inactive or deleting the user account"
+      },
+      {
+        "Key": "Company.CompanyRegistration.success.pendingApproval",
+        "Value": "Thank you! We're reviewing your request and will contact you soon."
+      },
+      {
+        "Key": "Company.CompanyRegistration.success.companyDetails",
+        "Value": "Company Information"
+      },
+      {
+        "Key": "Company.CustomerCompanyInfo.individualUserMessage",
+        "Value": "You don't have a company account yet."
+      },
+      {
+        "Key": "Company.CustomerCompanyInfo.createAccountCta",
+        "Value": "Create a Company Account"
+      },
+      {
+        "Key": "Company.CompanyCredit.title",
+        "Value": "Company Credit"
+      },
+      {
+        "Key": "Company.CompanyCredit.creditAvailable",
+        "Value": "Available Credit"
+      },
+      {
+        "Key": "Company.CompanyCredit.creditLimit",
+        "Value": "Credit Limit"
+      },
+      {
+        "Key": "Company.CompanyCredit.outstandingBalance",
+        "Value": "Outstanding Balance"
+      },
+      {
+        "Key": "Company.CompanyCredit.messages.loadError",
+        "Value": "Failed to load company credit"
+      },
+      {
+        "Key": "Company.CompanyCredit.emptyState.title",
+        "Value": "No Credit Information"
+      },
+      {
+        "Key": "Company.CompanyCredit.emptyState.message",
+        "Value": "There is no credit information to display."
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.title",
+        "Value": "Credit History"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.date",
+        "Value": "Date"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.operation",
+        "Value": "Operation"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.amount",
+        "Value": "Amount"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.outstandingBalance",
+        "Value": "Outstanding Balance"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.availableCredit",
+        "Value": "Available Credit"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.creditLimit",
+        "Value": "Credit Limit"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.customReference",
+        "Value": "Custom Reference #"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.columns.updatedBy",
+        "Value": "Updated By"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.pagination.itemsRange",
+        "Value": "Items {start}-{end} of {total}"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.pagination.show",
+        "Value": "Show"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.emptyState.title",
+        "Value": "No Credit History"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.emptyState.message",
+        "Value": "There is no credit history to display."
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.dataLoaded",
+        "Value": "Loaded {count} credit history entries"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.dataError",
+        "Value": "Failed to load credit history entries. Please try again."
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.historyTable",
+        "Value": "Credit history table"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.paginationNav",
+        "Value": "Pagination navigation"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.pageSizeSelector",
+        "Value": "Items per page selector"
+      },
+      {
+        "Key": "Company.CompanyCreditHistory.ariaLabels.showingHistory",
+        "Value": "Showing {count} credit history entries"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.createTitle",
+        "Value": "Add New Role"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.editTitle",
+        "Value": "Edit Role"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.roleInformation",
+        "Value": "Role Information"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.roleName",
+        "Value": "Role Name"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.rolePermissions",
+        "Value": "Role Permissions"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.permissionsDescription",
+        "Value": "Granting permissions does not affect which features are available for your company account. The merchant must enable features to make them available for your account."
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.expandAll",
+        "Value": "Expand All"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.collapseAll",
+        "Value": "Collapse All"
+      },
+      {
+        "Key": "Company.EditRoleAndPermission.saveRole",
+        "Value": "Save Role"
+      },
+      {
+        "Key": "Company.FormText.requiredFieldError",
+        "Value": "This is a required field."
+      },
+      {
+        "Key": "Company.FormText.numericError",
+        "Value": "Only numeric values are allowed."
+      },
+      {
+        "Key": "Company.FormText.alphaNumWithSpacesError",
+        "Value": "Only alphanumeric characters and spaces are allowed."
+      },
+      {
+        "Key": "Company.FormText.alphaNumericError",
+        "Value": "Only alphanumeric characters are allowed."
+      },
+      {
+        "Key": "Company.FormText.alphaError",
+        "Value": "Only alphabetic characters are allowed."
+      },
+      {
+        "Key": "Company.FormText.emailError",
+        "Value": "Please enter a valid email address."
+      },
+      {
+        "Key": "Company.FormText.phoneError",
+        "Value": "Please enter a valid phone number."
+      },
+      {
+        "Key": "Company.FormText.postalCodeError",
+        "Value": "Please enter a valid postal code."
+      },
+      {
+        "Key": "Company.FormText.lengthTextError",
+        "Value": "Text length must be between {min} and {max} characters."
+      },
+      {
+        "Key": "Company.FormText.urlError",
+        "Value": "Please enter a valid URL"
+      },
+      {
+        "Key": "Company.FormText.nameError",
+        "Value": "Please enter a valid name"
+      },
+      {
+        "Key": "Company.FormText.selectCountry",
+        "Value": "Please select a country"
+      },
+      {
+        "Key": "Company.FormText.selectRegion",
+        "Value": "Please select a region, state or province"
+      },
+      {
+        "Key": "Company.FormText.selectCountryFirst",
+        "Value": "Please select a country first"
+      },
+      {
+        "Key": "Company.FormText.companyNameLengthError",
+        "Value": "Company name must be between {min} and {max} characters."
+      },
+      {
+        "Key": "Company.FormText.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "Company.FormText.submitting",
+        "Value": "Registering your company..."
+      },
+      {
+        "Key": "Company.AcceptInvitation.title",
+        "Value": "Accept Company Invitation"
+      },
+      {
+        "Key": "Company.AcceptInvitation.loadingText",
+        "Value": "Processing your invitation..."
+      },
+      {
+        "Key": "Company.AcceptInvitation.successMessage",
+        "Value": "You have successfully accepted the invitation to the company."
+      },
+      {
+        "Key": "Company.AcceptInvitation.myAccountButton",
+        "Value": "My Account"
+      },
+      {
+        "Key": "Company.AcceptInvitation.loginButton",
+        "Value": "Go to Login"
+      },
+      {
+        "Key": "Company.AcceptInvitation.invalidLinkError",
+        "Value": "Invalid invitation link. Please check the URL and try again."
+      },
+      {
+        "Key": "Company.AcceptInvitation.companyDisabledError",
+        "Value": "Company functionality is not enabled. Please contact the store administrator."
+      },
+      {
+        "Key": "Company.AcceptInvitation.expiredLinkError",
+        "Value": "This invitation link has expired or is no longer valid."
+      },
+      {
+        "Key": "Company.AcceptInvitation.genericError",
+        "Value": "An error occurred while processing your invitation. Please try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.containerTitle",
+        "Value": "Company Roles & Permissions"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.noAccess.title",
+        "Value": "Access Restricted"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.noAccess.message",
+        "Value": "You do not have permission to view roles and permissions. Please contact your company administrator."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.error.title",
+        "Value": "Error Loading Roles"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.error.message",
+        "Value": "An error occurred while loading roles and permissions. Please try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.deleteModal.title",
+        "Value": "Delete This Role?"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.deleteModal.message",
+        "Value": "This action cannot be undone. Are you sure you want to delete this role?"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.deleteModal.confirm",
+        "Value": "Delete"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.deleteModal.cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.cannotDeleteModal.title",
+        "Value": "Cannot Delete Role"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.cannotDeleteModal.message",
+        "Value": "This role cannot be deleted because users are assigned to it. Reassign the users to another role to continue."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.cannotDeleteModal.ok",
+        "Value": "OK"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.createSuccess",
+        "Value": "Role \"{roleName}\" created successfully!"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.createError",
+        "Value": "Failed to create role. Please try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.createErrorPermissions",
+        "Value": "Failed to create role. Please check your permissions and try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.updateSuccess",
+        "Value": "Role \"{roleName}\" updated successfully!"
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.updateError",
+        "Value": "Failed to update role. Please try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.updateErrorPermissions",
+        "Value": "Failed to update role. Please check your permissions and try again."
+      },
+      {
+        "Key": "Company.RolesAndPermissions.alerts.deleteError",
+        "Value": "Failed to delete role. Please try again."
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.addNewRole",
+        "Value": "Add New Role"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.columnId",
+        "Value": "ID"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.columnRole",
+        "Value": "Role"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.columnUsers",
+        "Value": "Users"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.columnActions",
+        "Value": "Actions"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.editButton",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.duplicateButton",
+        "Value": "Duplicate"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.deleteButton",
+        "Value": "Delete"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.viewOnlyLabel",
+        "Value": "View Only"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.systemRoleLabel",
+        "Value": "System Role"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.itemCount",
+        "Value": "Item(s)"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.itemsRange",
+        "Value": "Items {start}-{end} of {total}"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.show",
+        "Value": "Show"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.perPage",
+        "Value": "per page"
+      },
+      {
+        "Key": "Company.RoleAndPermissionTable.deleteRole.success",
+        "Value": "You have deleted role \"{roleName}\"."
+      },
+      {
+        "Key": "Company.Table.sortedAscending",
+        "Value": "Sorted ascending by {label}"
+      },
+      {
+        "Key": "Company.Table.sortedDescending",
+        "Value": "Sorted descending by {label}"
+      },
+      {
+        "Key": "Company.Table.sortBy",
+        "Value": "Sort by {label}"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "global": {
+    "total": 29,
+    "limit": 29,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Global.CommerceOrderHeader.backToAllOrders",
+        "Value": "< Back to all orders"
+      },
+      {
+        "Key": "Global.CommerceOrderHeader.orderHeaderTitle",
+        "Value": "Order"
+      },
+      {
+        "Key": "Global.CommerceReturnHeader.backToAllReturns",
+        "Value": "< Back to all returns"
+      },
+      {
+        "Key": "Global.CommercePOHeader.backToAllPOs",
+        "Value": "< Back to all purchase orders"
+      },
+      {
+        "Key": "Global.CommercePOHeader.poHeaderTitle",
+        "Value": "Purchase order"
+      },
+      {
+        "Key": "Global.quantityLabel",
+        "Value": "Quantity"
+      },
+      {
+        "Key": "Global.AddProductToCart",
+        "Value": "Add to Cart"
+      },
+      {
+        "Key": "Global.AddingToCart",
+        "Value": "Adding to Cart"
+      },
+      {
+        "Key": "Global.UpdateProductInCart",
+        "Value": "Update in Cart"
+      },
+      {
+        "Key": "Global.UpdatingInCart",
+        "Value": "Updating Cart"
+      },
+      {
+        "Key": "Global.MiniCartAddedMessage",
+        "Value": "Product(s) added to your cart"
+      },
+      {
+        "Key": "Global.MiniCartUpdatedMessage",
+        "Value": "Product(s) updated in your cart"
+      },
+      {
+        "Key": "Global.CartEditButton",
+        "Value": "Edit"
+      },
+      {
+        "Key": "Global.CartMoveToWishlist",
+        "Value": "Move to wishlist"
+      },
+      {
+        "Key": "Global.CartRemoveFromWishlist",
+        "Value": "Remove from wishlist"
+      },
+      {
+        "Key": "Global.CartUpdatedProductMessage",
+        "Value": "{product} was updated in your shopping cart."
+      },
+      {
+        "Key": "Global.CartUpdatedProductName",
+        "Value": "Product"
+      },
+      {
+        "Key": "Global.ViewProduct",
+        "Value": "View Product"
+      },
+      {
+        "Key": "Global.SelectProductOptions",
+        "Value": "Select Options"
+      },
+      {
+        "Key": "Global.Cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "Global.ViewAllDetails",
+        "Value": "View all details"
+      },
+      {
+        "Key": "Global.ProductLoadError",
+        "Value": "Failed to load product details"
+      },
+      {
+        "Key": "Global.Search",
+        "Value": "Search"
+      },
+      {
+        "Key": "Global.SearchViewAll",
+        "Value": "View all"
+      },
+      {
+        "Key": "Global.Filters",
+        "Value": "Filters"
+      },
+      {
+        "Key": "Global.NegotiableQuoteRequestButton",
+        "Value": "Request a Quote"
+      },
+      {
+        "Key": "Dropin.PriceRange.from.label",
+        "Value": "From"
+      },
+      {
+        "Key": "Dropin.PriceRange.to.label",
+        "Value": "To"
+      },
+      {
+        "Key": "Dropin.PriceRange.asLowAs.label",
+        "Value": "As low as"
+      }
+    ],
+    ":colWidths": [
+      300,
+      300
+    ]
+  },
+  "order": {
+    "total": 223,
+    "limit": 223,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Order.CreateReturn.headerText",
+        "Value": "Return items"
+      },
+      {
+        "Key": "Order.CreateReturn.downloadableCount",
+        "Value": "Files"
+      },
+      {
+        "Key": "Order.CreateReturn.returnedItems",
+        "Value": "Returned items:"
+      },
+      {
+        "Key": "Order.CreateReturn.stockStatus.inStock",
+        "Value": "In stock"
+      },
+      {
+        "Key": "Order.CreateReturn.stockStatus.outOfStock",
+        "Value": "Out of stock"
+      },
+      {
+        "Key": "Order.CreateReturn.giftCard.sender",
+        "Value": "Sender"
+      },
+      {
+        "Key": "Order.CreateReturn.giftCard.recipient",
+        "Value": "Recipient"
+      },
+      {
+        "Key": "Order.CreateReturn.giftCard.message",
+        "Value": "Note"
+      },
+      {
+        "Key": "Order.CreateReturn.success.title",
+        "Value": "Return submitted"
+      },
+      {
+        "Key": "Order.CreateReturn.success.message",
+        "Value": "Your return request has been successfully submitted."
+      },
+      {
+        "Key": "Order.CreateReturn.buttons.nextStep",
+        "Value": "Continue"
+      },
+      {
+        "Key": "Order.CreateReturn.buttons.backStep",
+        "Value": "Back"
+      },
+      {
+        "Key": "Order.CreateReturn.buttons.submit",
+        "Value": "Submit return"
+      },
+      {
+        "Key": "Order.CreateReturn.buttons.backStore",
+        "Value": "Back to order"
+      },
+      {
+        "Key": "Order.OrderCostSummary.headerText",
+        "Value": "Order summary"
+      },
+      {
+        "Key": "Order.OrderCostSummary.headerReturnText",
+        "Value": "Return summary"
+      },
+      {
+        "Key": "Order.OrderCostSummary.subtotal.title",
+        "Value": "Subtotal"
+      },
+      {
+        "Key": "Order.OrderCostSummary.shipping.title",
+        "Value": "Shipping"
+      },
+      {
+        "Key": "Order.OrderCostSummary.shipping.freeShipping",
+        "Value": "Free shipping"
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.accordionTitle",
+        "Value": "Taxes"
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.accordionTotalTax",
+        "Value": "Tax Total"
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.totalExcludingTaxes",
+        "Value": "Total excluding taxes"
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.title",
+        "Value": "Tax"
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.incl",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Order.OrderCostSummary.tax.excl",
+        "Value": "Excluding taxes"
+      },
+      {
+        "Key": "Order.OrderCostSummary.discount.title",
+        "Value": "Discount"
+      },
+      {
+        "Key": "Order.OrderCostSummary.discount.subtitle",
+        "Value": "discounted"
+      },
+      {
+        "Key": "Order.OrderCostSummary.total.title",
+        "Value": "Total"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.viewAllOrdersButton",
+        "Value": "View all returns"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.ariaLabelLink",
+        "Value": "Redirect to full order information"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.emptyOrdersListMessage",
+        "Value": "No returns"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.minifiedViewTitle",
+        "Value": "Recent returns"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.orderNumber",
+        "Value": "Order number:"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnNumber",
+        "Value": "Return number:"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.carrier",
+        "Value": "Carrier:"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.itemText.none",
+        "Value": ""
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.itemText.one",
+        "Value": "item"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.itemText.many",
+        "Value": "items"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.pending",
+        "Value": "Pending"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.authorized",
+        "Value": "Authorized"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.partiallyAuthorized",
+        "Value": "Partially authorized"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.received",
+        "Value": "Received"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.partiallyReceived",
+        "Value": "Partially received"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.approved",
+        "Value": "Approved"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.partiallyApproved",
+        "Value": "Partially approved"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.rejected",
+        "Value": "Rejected"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.partiallyRejected",
+        "Value": "Partially rejected"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.denied",
+        "Value": "Denied"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.processedAndClosed",
+        "Value": "Processed and closed"
+      },
+      {
+        "Key": "Order.Returns.minifiedView.returnsList.returnStatus.closed",
+        "Value": "Closed"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.viewAllOrdersButton",
+        "Value": "View all orders"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.ariaLabelLink",
+        "Value": "Redirect to full order information"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.emptyOrdersListMessage",
+        "Value": "No returns"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.minifiedViewTitle",
+        "Value": "Returns"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.orderNumber",
+        "Value": "Order number:"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnNumber",
+        "Value": "Return number:"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.carrier",
+        "Value": "Carrier:"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.itemText.none",
+        "Value": ""
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.itemText.one",
+        "Value": "item"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.itemText.many",
+        "Value": "items"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.pending",
+        "Value": "Pending"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.authorized",
+        "Value": "Authorized"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.partiallyAuthorized",
+        "Value": "Partially authorized"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.received",
+        "Value": "Received"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.partiallyReceived",
+        "Value": "Partially received"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.approved",
+        "Value": "Approved"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.partiallyApproved",
+        "Value": "Partially approved"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.rejected",
+        "Value": "Rejected"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.partiallyRejected",
+        "Value": "Partially rejected"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.denied",
+        "Value": "Denied"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.processedAndClosed",
+        "Value": "Processed and closed"
+      },
+      {
+        "Key": "Order.Returns.fullSizeView.returnsList.returnStatus.closed",
+        "Value": "Closed"
+      },
+      {
+        "Key": "Order.OrderProductListContent.cancelledTitle",
+        "Value": "Cancelled"
+      },
+      {
+        "Key": "Order.OrderProductListContent.allOrdersTitle",
+        "Value": "Your order"
+      },
+      {
+        "Key": "Order.OrderProductListContent.returnedTitle",
+        "Value": "Returned"
+      },
+      {
+        "Key": "Order.OrderProductListContent.refundedTitle",
+        "Value": "Your refunded"
+      },
+      {
+        "Key": "Order.OrderProductListContent.downloadableCount",
+        "Value": "Files"
+      },
+      {
+        "Key": "Order.OrderProductListContent.stockStatus.inStock",
+        "Value": "In stock"
+      },
+      {
+        "Key": "Order.OrderProductListContent.stockStatus.outOfStock",
+        "Value": "Out of stock"
+      },
+      {
+        "Key": "Order.OrderProductListContent.GiftCard.sender",
+        "Value": "Sender"
+      },
+      {
+        "Key": "Order.OrderProductListContent.GiftCard.recipient",
+        "Value": "Recipient"
+      },
+      {
+        "Key": "Order.OrderProductListContent.GiftCard.message",
+        "Value": "Note"
+      },
+      {
+        "Key": "Order.OrderSearchForm.title",
+        "Value": "Enter your information to view order details"
+      },
+      {
+        "Key": "Order.OrderSearchForm.description",
+        "Value": "You can find your order number in the receipt you received via email."
+      },
+      {
+        "Key": "Order.OrderSearchForm.button",
+        "Value": "View Order"
+      },
+      {
+        "Key": "Order.OrderSearchForm.email",
+        "Value": "Email"
+      },
+      {
+        "Key": "Order.OrderSearchForm.lastname",
+        "Value": "Last Name"
+      },
+      {
+        "Key": "Order.OrderSearchForm.orderNumber",
+        "Value": "Order Number"
+      },
+      {
+        "Key": "Order.Form.notifications.requiredFieldError",
+        "Value": "This is a required field."
+      },
+      {
+        "Key": "Order.ShippingStatusCard.orderNumber",
+        "Value": "Order number:"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.returnNumber",
+        "Value": "Return number:"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.itemText.none",
+        "Value": ""
+      },
+      {
+        "Key": "Order.ShippingStatusCard.itemText.one",
+        "Value": "Package contents ({{count}} item)"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.itemText.many",
+        "Value": "Package contents ({{count}} items)"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.trackButton",
+        "Value": "Track package"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.carrier",
+        "Value": "Carrier:"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.prepositionOf",
+        "Value": "of"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.returnOrderCardTitle",
+        "Value": "Package details"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.shippingCardTitle",
+        "Value": "Package details"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.shippingInfoTitle",
+        "Value": "Shipping information"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.notYetShippedTitle",
+        "Value": "Not yet shipped"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.notYetShippedImagesTitle.singular",
+        "Value": "Package contents ({{count}} item)"
+      },
+      {
+        "Key": "Order.ShippingStatusCard.notYetShippedImagesTitle.plural",
+        "Value": "Package contents ({{count}} items)"
+      },
+      {
+        "Key": "Order.OrderStatusContent.noInfoTitle",
+        "Value": "Check back later for more details."
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnMessage",
+        "Value": "The order was placed on {ORDER_CREATE_DATE} and your return process started on {RETURN_CREATE_DATE}"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.pending",
+        "Value": "Pending"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.authorized",
+        "Value": "Authorized"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.partiallyAuthorized",
+        "Value": "Partially authorized"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.received",
+        "Value": "Received"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.partiallyReceived",
+        "Value": "Partially received"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.approved",
+        "Value": "Approved"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.partiallyApproved",
+        "Value": "Partially approved"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.rejected",
+        "Value": "Rejected"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.partiallyRejected",
+        "Value": "Partially rejected"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.denied",
+        "Value": "Denied"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.processedAndClosed",
+        "Value": "Processed and closed"
+      },
+      {
+        "Key": "Order.OrderStatusContent.returnStatus.closed",
+        "Value": "Closed"
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.cancel",
+        "Value": "Cancel order"
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.createReturn",
+        "Value": "Return or replace"
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.createAnotherReturn",
+        "Value": "Start another return"
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.reorder",
+        "Value": "Reorder"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPending.title",
+        "Value": "Pending"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPending.message",
+        "Value": "The order was successfully placed on {DATE} and your order is processing. Check back for more details when your order ships."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPending.messageWithoutDate",
+        "Value": "Your order is processing. Check back for more details when your order ships."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderProcessing.title",
+        "Value": "Processing"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderProcessing.message",
+        "Value": "The order was successfully placed on {DATE} and your order is processing. Check back for more details when your order ships."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderProcessing.messageWithoutDate",
+        "Value": "Your order is processing. Check back for more details when your order ships."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderOnHold.title",
+        "Value": "On hold"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderOnHold.message",
+        "Value": "We’ve run into an issue while processing your order on {DATE}. Please check back later or contact us at support@adobe.com for more information."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderOnHold.messageWithoutDate",
+        "Value": "We’ve run into an issue while processing your order. Please check back later or contact us at support@adobe.com for more information."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderReceived.title",
+        "Value": "Order received"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderReceived.message",
+        "Value": "The order was successfully placed on {DATE} and your order is processing. Check back for more details when your order ships."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderReceived.messageWithoutDate",
+        "Value": "Your order is processing. Check back for more details when your order ships."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderComplete.title",
+        "Value": "Complete"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderComplete.message",
+        "Value": "Your order is complete. Need help with your order? Contact us at support@adobe.com"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderCanceled.title",
+        "Value": "Canceled"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderCanceled.message",
+        "Value": "This order was cancelled by you. You should see a refund to your original payment method with 5-7 business days."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderCanceled.messageWithoutDate",
+        "Value": "This order was cancelled by you. You should see a refund to your original payment method with 5-7 business days."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderSuspectedFraud.title",
+        "Value": "Suspected fraud"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderSuspectedFraud.message",
+        "Value": "We’ve run into an issue while processing your order on {DATE}. Please check back later or contact us at support@adobe.com for more information."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderSuspectedFraud.messageWithoutDate",
+        "Value": "We’ve run into an issue while processing your order. Please check back later or contact us at support@adobe.com for more information."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaymentReview.title",
+        "Value": "Payment Review"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaymentReview.message",
+        "Value": "The order was successfully placed on {DATE} and your order is processing. Check back for more details when your order ships."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaymentReview.messageWithoutDate",
+        "Value": "Your order is processing. Check back for more details when your order ships."
+      },
+      {
+        "Key": "Order.OrderStatusContent.guestOrderCancellationRequested.title",
+        "Value": "Cancellation requested"
+      },
+      {
+        "Key": "Order.OrderStatusContent.guestOrderCancellationRequested.message",
+        "Value": "The cancellation has been requested on {DATE}. Check your email for further instructions."
+      },
+      {
+        "Key": "Order.OrderStatusContent.guestOrderCancellationRequested.messageWithoutDate",
+        "Value": "The cancellation has been requested. Check your email for further instructions."
+      },
+      {
+        "Key": "Order.CustomerDetails.headerText",
+        "Value": "Customer information"
+      },
+      {
+        "Key": "Order.CustomerDetails.freeShipping",
+        "Value": "Free shipping"
+      },
+      {
+        "Key": "Order.CustomerDetails.orderReturnLabels.createdReturnAt",
+        "Value": "Return requested on:"
+      },
+      {
+        "Key": "Order.CustomerDetails.orderReturnLabels.returnStatusLabel",
+        "Value": "Return status:"
+      },
+      {
+        "Key": "Order.CustomerDetails.orderReturnLabels.orderNumberLabel",
+        "Value": "Order number:"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.pending",
+        "Value": "Pending"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.authorized",
+        "Value": "Authorized"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.partiallyAuthorized",
+        "Value": "Partially authorized"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.received",
+        "Value": "Received"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.partiallyReceived",
+        "Value": "Partially received"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.approved",
+        "Value": "Approved"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.partiallyApproved",
+        "Value": "Partially approved"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.rejected",
+        "Value": "Rejected"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.partiallyRejected",
+        "Value": "Partially rejected"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.denied",
+        "Value": "Denied"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.processedAndClosed",
+        "Value": "Processed and closed"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnStatus.closed",
+        "Value": "Closed"
+      },
+      {
+        "Key": "Order.CustomerDetails.email.title",
+        "Value": "Contact details"
+      },
+      {
+        "Key": "Order.CustomerDetails.shippingAddress.title",
+        "Value": "Shipping address"
+      },
+      {
+        "Key": "Order.CustomerDetails.shippingMethods.title",
+        "Value": "Shipping method"
+      },
+      {
+        "Key": "Order.CustomerDetails.billingAddress.title",
+        "Value": "Billing address"
+      },
+      {
+        "Key": "Order.CustomerDetails.paymentMethods.title",
+        "Value": "Payment method"
+      },
+      {
+        "Key": "Order.CustomerDetails.returnInformation.title",
+        "Value": "Return details"
+      },
+      {
+        "Key": "Order.Errors.invalidOrder",
+        "Value": "Invalid order. Please try again."
+      },
+      {
+        "Key": "Order.Errors.invalidSearch",
+        "Value": "No order found with these order details."
+      },
+      {
+        "Key": "Order.OrderCancel.buttonText",
+        "Value": "Cancel Order"
+      },
+      {
+        "Key": "Order.OrderCancelForm.title",
+        "Value": "Cancel order"
+      },
+      {
+        "Key": "Order.OrderCancelForm.description",
+        "Value": "Select a reason for canceling the order"
+      },
+      {
+        "Key": "Order.OrderCancelForm.label",
+        "Value": "Reason for cancel"
+      },
+      {
+        "Key": "Order.OrderCancelForm.button",
+        "Value": "Submit Cancellation"
+      },
+      {
+        "Key": "Order.OrderCancelForm.errorHeading",
+        "Value": "Error"
+      },
+      {
+        "Key": "Order.OrderCancelForm.errorDescription",
+        "Value": "There was an error processing your order cancellation."
+      },
+      {
+        "Key": "Order.OrderCostSummary.appliedGiftCards.label.singular",
+        "Value": "Gift card"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalCanceledReversal.messageWithoutDate",
+        "Value": "The PayPal transaction reversal was canceled. Please check your order details for more information."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalCanceledReversal.message",
+        "Value": "The PayPal transaction reversal was canceled on {DATE}. Please check your order details for more information."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalReversed.message",
+        "Value": "The PayPal payment was reversed on {DATE}. Please contact us for further details."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPaypal.message",
+        "Value": "Your order is awaiting PayPal payment confirmation since {DATE}. Please check your PayPal account for the payment status."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderAuthorized.title",
+        "Value": "Authorized"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderAuthorized.message",
+        "Value": "Your order was successfully authorized on {DATE}. We will begin processing your order shortly."
+      },
+      {
+        "Key": "Order.OrderHeader.CreateAccount.message",
+        "Value": "Save your information for faster checkout next time."
+      },
+      {
+        "Key": "Order.CreateReturn.configurationsList.quantity",
+        "Value": "Quantity"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderClosed.message",
+        "Value": "The order placed on {DATE} has been closed. For any further assistance, please contact support."
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.orderGiftWrapping.inclTax",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.itemGiftWrapping.inclTax",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Order.OrderCostSummary.appliedGiftCards.label.plural",
+        "Value": "Gift cards"
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.itemGiftWrapping.exclTax",
+        "Value": "Excluding taxes"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderRejected.title",
+        "Value": "Rejected"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPlaceholder.messageWithoutDate",
+        "Value": "Your order has been in its current status for some time."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderRejected.messageWithoutDate",
+        "Value": "Your order was rejected. Please contact us for more information."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPayment.title",
+        "Value": "Pending Payment"
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.confirmGuestReturn",
+        "Value": "Return request confirmed"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalCanceledReversal.title",
+        "Value": "PayPal Canceled Reversal"
+      },
+      {
+        "Key": "Order.OrderStatusContent.actions.confirmGuestReturnMessage",
+        "Value": "Your return request has been successfully confirmed."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalReversed.title",
+        "Value": "PayPal Reversed"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPayment.message",
+        "Value": "The order was successfully placed on {DATE}, but it is awaiting payment. Please complete the payment so we can start processing your order."
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.printedCard.exclTax",
+        "Value": "Excluding taxes"
+      },
+      {
+        "Key": "Order.OrderCostSummary.totalFree",
+        "Value": "Free"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPayment.messageWithoutDate",
+        "Value": "Your order is awaiting payment. Please complete the payment so we can start processing your order."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderAuthorized.messageWithoutDate",
+        "Value": "Your order was successfully authorized. We will begin processing your order shortly."
+      },
+      {
+        "Key": "Order.OrderHeader.CreateAccount.button",
+        "Value": "Create an account"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderRejected.message",
+        "Value": "Your order was rejected on {DATE}. Please contact us for more information."
+      },
+      {
+        "Key": "Order.OrderHeader.defaultTitle",
+        "Value": "Thank you for your order!"
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.itemGiftWrapping.title",
+        "Value": "Item gift wrapping"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPlaceholder.message",
+        "Value": "Your order has been in its current status since {DATE}."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderClosed.messageWithoutDate",
+        "Value": "Your order has been closed. For any further assistance, please contact support."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPaypal.messageWithoutDate",
+        "Value": "Your order is awaiting PayPal payment confirmation. Please check your PayPal account for the payment status."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPaypalReversed.messageWithoutDate",
+        "Value": "The PayPal payment was reversed. Please contact us for further details."
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPlaceholder.title",
+        "Value": ""
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderPendingPaypal.title",
+        "Value": "Pending PayPal"
+      },
+      {
+        "Key": "Order.OrderHeader.title",
+        "Value": "{{name}}, thank you for your order!"
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.orderGiftWrapping.exclTax",
+        "Value": "Excluding taxes"
+      },
+      {
+        "Key": "Order.OrderStatusContent.orderClosed.title",
+        "Value": "Closed"
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.printedCard.title",
+        "Value": "Printer card"
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.printedCard.inclTax",
+        "Value": "Including taxes"
+      },
+      {
+        "Key": "Order.OrderCostSummary.giftOptionsTax.orderGiftWrapping.title",
+        "Value": "Order gift wrapping"
+      },
+      {
+        "Key": "Order.OrderHeader.order",
+        "Value": "ORDER #{{order}}"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "payment-services": {
+    "total": 14,
+    "limit": 14,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.invalidError",
+        "Value": "Enter valid cvv."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.missingError",
+        "Value": "This field is required."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.cvv.placeholder",
+        "Value": "CVV*"
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.invalidError",
+        "Value": "Enter valid expiration date."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.missingError",
+        "Value": "This field is required."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.expirationDate.placeholder",
+        "Value": "MM/YY*"
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.invalidError",
+        "Value": "Enter valid card number."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.label",
+        "Value": ""
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.missingError",
+        "Value": "This field is required."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.formFields.number.placeholder",
+        "Value": "Card number*"
+      },
+      {
+        "Key": "PaymentServices.CreditCard.messages.methodNotAvailable",
+        "Value": "Payment method not available. Please contact support."
+      },
+      {
+        "Key": "PaymentServices.CreditCard.messages.methodNotLoaded",
+        "Value": "Failed to load payment method. Please try again later."
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "pdp": {
+    "total": 19,
+    "limit": 19,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "PDP.Product.Incrementer.label",
+        "Value": "Item Quantity"
+      },
+      {
+        "Key": "PDP.Product.OutOfStock.label",
+        "Value": "Out of Stock"
+      },
+      {
+        "Key": "PDP.Product.AddToCart.label",
+        "Value": "Add to Cart"
+      },
+      {
+        "Key": "PDP.Product.Details.label",
+        "Value": "Details"
+      },
+      {
+        "Key": "PDP.Product.RegularPrice.label",
+        "Value": "Regular Price"
+      },
+      {
+        "Key": "PDP.Product.SpecialPrice.label",
+        "Value": "Special Price"
+      },
+      {
+        "Key": "PDP.Product.PriceRange.From.label",
+        "Value": "From"
+      },
+      {
+        "Key": "PDP.Product.PriceRange.To.label",
+        "Value": "to"
+      },
+      {
+        "Key": "PDP.Product.Image.label",
+        "Value": "{product} Image {key} of {total}"
+      },
+      {
+        "Key": "PDP.Swatches.Required.label",
+        "Value": "Required"
+      },
+      {
+        "Key": "PDP.Swatches.ChooseOption.label",
+        "Value": "Choose an option"
+      },
+      {
+        "Key": "PDP.Carousel.label",
+        "Value": "Carousel"
+      },
+      {
+        "Key": "PDP.Carousel.Next.label",
+        "Value": "Next"
+      },
+      {
+        "Key": "PDP.Carousel.Previous.label",
+        "Value": "Previous"
+      },
+      {
+        "Key": "PDP.Carousel.Slide.label",
+        "Value": "Slide"
+      },
+      {
+        "Key": "PDP.Carousel.Controls.label",
+        "Value": "Carousel Controls"
+      },
+      {
+        "Key": "PDP.Carousel.Controls.Button.label",
+        "Value": "Show slide {key} of {total}"
+      },
+      {
+        "Key": "PDP.Overlay.Close.label",
+        "Value": "Close"
+      },
+      {
+        "Key": "PDP.Zoom.Close.label",
+        "Value": "Close"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "purchase-order": {
+    "total": 134,
+    "limit": 134,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "PurchaseOrders.customerPurchaseOrders.containerTitle",
+        "Value": "My purchase orders"
+      },
+      {
+        "Key": "PurchaseOrders.customerPurchaseOrders.noPurchaseOrders",
+        "Value": "No purchase orders found."
+      },
+      {
+        "Key": "PurchaseOrders.companyPurchaseOrders.containerTitle",
+        "Value": "Company purchase orders"
+      },
+      {
+        "Key": "PurchaseOrders.companyPurchaseOrders.noPurchaseOrders",
+        "Value": "No company purchase orders found."
+      },
+      {
+        "Key": "PurchaseOrders.requireApprovalPurchaseOrders.containerTitle",
+        "Value": "Requires my approval"
+      },
+      {
+        "Key": "PurchaseOrders.requireApprovalPurchaseOrders.noPurchaseOrders",
+        "Value": "No purchase orders requiring my approval found."
+      },
+      {
+        "Key": "PurchaseOrders.approvalRulesList.containerTitle",
+        "Value": "Approval rules"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRulesList.emptyTitle",
+        "Value": "No approval rules found"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRulesList.ariaLabel.editRule",
+        "Value": "Edit approval rule {{ruleName}}"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRulesList.ariaLabel.deleteRule",
+        "Value": "Delete approval rule {{ruleName}}"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRulesList.ariaLabel.viewRule",
+        "Value": "View approval rule {{ruleName}}"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRulesList.buttons.newRule",
+        "Value": "Add New Rule"
+      },
+      {
+        "Key": "PurchaseOrders.alertMessages.header.approve",
+        "Value": "Approve Purchase Orders"
+      },
+      {
+        "Key": "PurchaseOrders.alertMessages.header.reject",
+        "Value": "Reject Purchase Orders"
+      },
+      {
+        "Key": "PurchaseOrders.alertMessages.header.error",
+        "Value": "Error"
+      },
+      {
+        "Key": "PurchaseOrders.alertMessages.description.approve",
+        "Value": "The selected purchase orders were approved successfully."
+      },
+      {
+        "Key": "PurchaseOrders.alertMessages.description.reject",
+        "Value": "The selected purchase orders were rejected successfully."
+      },
+      {
+        "Key": "PurchaseOrders.alertMessages.description.error",
+        "Value": "An error occurred while processing your request."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.noPurchaseOrders.default",
+        "Value": "No purchase orders found."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.pagination.status",
+        "Value": "Items {{from}} to {{to}} of {{total}} total"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.pagination.pageSizeLabel.start",
+        "Value": "Show"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.pagination.pageSizeLabel.end",
+        "Value": "per page"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.loading",
+        "Value": "Loading purchase orders..."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.actionView",
+        "Value": "View"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.actionEdit",
+        "Value": "Edit"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.actionDelete",
+        "Value": "Delete"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.rulesStatus.enabled",
+        "Value": "Enabled"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.rulesStatus.disabled",
+        "Value": "Disabled"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.ruleTypes.grand_total",
+        "Value": "Grand Total"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.ruleTypes.number_of_skus",
+        "Value": "Number of SKUs"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.ruleTypes.any_item",
+        "Value": "Any Item"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.ruleTypes.all_items",
+        "Value": "All Items"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.appliesToAll",
+        "Value": "All"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.order_placed",
+        "Value": "Order placed"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.order_failed",
+        "Value": "Order failed"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.pending",
+        "Value": "Pending"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.approved",
+        "Value": "Approved"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.rejected",
+        "Value": "Rejected"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.canceled",
+        "Value": "Canceled"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.order_in_progress",
+        "Value": "Order in progress"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.approval_required",
+        "Value": "Approval required"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.statusOrder.approved_pending_payment",
+        "Value": "Approved pending Payment"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.poNumber",
+        "Value": "PO #"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.orderNumber",
+        "Value": "Order #"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.createdDate",
+        "Value": "Created"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.updatedDate",
+        "Value": "Updated"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.createdBy",
+        "Value": "Created By"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.status",
+        "Value": "Status"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.total",
+        "Value": "Total"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.action",
+        "Value": "Action"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.ruleName",
+        "Value": "Rule Name"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.ruleType",
+        "Value": "Rule Type"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.appliesTo",
+        "Value": "Applies To"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.approver",
+        "Value": "Approver"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrdersTable.tableColumns.selectAllAriaLabel",
+        "Value": "Select all not approved purchase orders"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderConfirmation.title",
+        "Value": "Your Purchase Order has been submitted for approval."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderConfirmation.messagePrefix",
+        "Value": "Your Purchase Order request number is"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderConfirmation.messageSuffix",
+        "Value": "A copy of this Purchase Order will be emailed to you shortly."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.pending.title",
+        "Value": "Pending Approval"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.pending.message",
+        "Value": "Purchase order is awaiting approval."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.approval_required.title",
+        "Value": "Approval Required"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.approval_required.message",
+        "Value": "Purchase order requires approval before it can be processed."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.approved.title",
+        "Value": "Approved"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.approved.message",
+        "Value": "Purchase order has been approved."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.order_in_progress.title",
+        "Value": "Processing in Progress"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.order_in_progress.message",
+        "Value": "Purchase order is currently being processed."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.order_placed.title",
+        "Value": "Placed"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.order_placed.message",
+        "Value": "Purchase order has been placed successfully."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.order_failed.title",
+        "Value": "Failed"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.order_failed.message",
+        "Value": "Purchase order processing has failed."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.rejected.title",
+        "Value": "Rejected"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.rejected.message",
+        "Value": "Purchase order has been rejected."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.canceled.title",
+        "Value": "Canceled"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.canceled.message",
+        "Value": "Purchase order has been canceled."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.approved_pending_payment.title",
+        "Value": "Approved - Pending Payment"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.status.approved_pending_payment.message",
+        "Value": "Purchase order has been approved and is awaiting payment."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.alertMessages.success.approval",
+        "Value": "The purchase order was approved successfully."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.alertMessages.success.reject",
+        "Value": "The purchase order was rejected successfully."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.alertMessages.success.cancel",
+        "Value": "The purchase order was canceled successfully."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.alertMessages.success.placeOrder",
+        "Value": "The sales order was placed successfully."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.alertMessages.errors.approval",
+        "Value": "An error occurred while approving the purchase order. Please try again."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.alertMessages.errors.reject",
+        "Value": "An error occurred while rejecting the purchase order. Please try again."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.alertMessages.errors.cancel",
+        "Value": "An error occurred while canceling the purchase order. Please try again."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.alertMessages.errors.placeOrder",
+        "Value": "An error occurred while placing the sales order. Please try again."
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.buttons.approve",
+        "Value": "Approve"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.buttons.reject",
+        "Value": "Reject"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.buttons.cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "PurchaseOrders.purchaseOrderStatus.buttons.placeOrder",
+        "Value": "Place Order"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.headerText",
+        "Value": "Purchase Order Approval Rule"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.titleAppliesTo",
+        "Value": "Applies To"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.titleRuleType",
+        "Value": "Rule Type"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.titleRequiresApprovalRole",
+        "Value": "Requires Approval From"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.enabled",
+        "Value": "Rule Enabled"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.disabled",
+        "Value": "Rule Disabled"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.inputRuleName.floatingLabel",
+        "Value": "Rule Name"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.inputRuleName.placeholder",
+        "Value": "Rule Name"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.textAreaDescription.label",
+        "Value": "Rule Description"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.appliesTo.allUsers",
+        "Value": "All Users"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.appliesTo.specificRoles",
+        "Value": "Specific Roles"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.ruleTypeOptions.grandTotal",
+        "Value": "Grand Total"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.ruleTypeOptions.shippingInclTax",
+        "Value": "Shipping Cost"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.ruleTypeOptions.numberOfSkus",
+        "Value": "Number of SKUs"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.conditionOperators.moreThan",
+        "Value": "is more than"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.conditionOperators.lessThan",
+        "Value": "is less than"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.conditionOperators.moreThanOrEqualTo",
+        "Value": "is more than or equal to"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.conditionOperators.lessThanOrEqualTo",
+        "Value": "is less than or equal to"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.inputQuantity.floatingLabel",
+        "Value": "Enter Amount"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.inputQuantity.placeholder",
+        "Value": "Enter Amount"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.inputAmount.floatingLabel",
+        "Value": "Enter Amount"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.inputAmount.placeholder",
+        "Value": "Enter Amount"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.buttons.cancel",
+        "Value": "Cancel"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.fields.buttons.save",
+        "Value": "Save"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.errorsMessages.required",
+        "Value": "This field is required."
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.errorsMessages.quantity",
+        "Value": "Quantity must be greater than 0."
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.errorsMessages.amount",
+        "Value": "Amount must be greater than 0."
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleForm.errorsMessages.approvers",
+        "Value": "Please select at least one approver."
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.containerTitle",
+        "Value": "View Approval Rule"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.buttons.back",
+        "Value": "Back to Rules List"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.ruleName",
+        "Value": "Rule Name:"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.status",
+        "Value": "Status:"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.description",
+        "Value": "Description:"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.appliesTo",
+        "Value": "Applies To:"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.requiresApprovalFrom",
+        "Value": "Requires Approval From:"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.ruleType",
+        "Value": "Rule Type:"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.amount.label",
+        "Value": "amount"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.statusView.enabled",
+        "Value": "Enabled"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.statusView.disabled",
+        "Value": "Disabled"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.condition.attribute.grand_total",
+        "Value": "Grand Total"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.condition.attribute.shipping_incl_tax",
+        "Value": "Shipping Cost"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.condition.attribute.number_of_skus",
+        "Value": "Number of SKUs"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.condition.operator.more_than",
+        "Value": "Is more than"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.condition.operator.less_than",
+        "Value": "Is less than"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.condition.operator.more_than_or_equal_to",
+        "Value": "Is more than or equal to"
+      },
+      {
+        "Key": "PurchaseOrders.approvalRuleDetails.fields.condition.operator.less_than_or_equal_to",
+        "Value": "Is less than or equal to"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "quick-order": {
+    "total": 71,
+    "limit": 71,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "QuickOrder.Search.placeholder",
+        "Value": "Search by SKU..."
+      },
+      {
+        "Key": "QuickOrder.Search.ariaLabel",
+        "Value": "Search for products by SKU"
+      },
+      {
+        "Key": "QuickOrder.Search.emptyState",
+        "Value": "No results found"
+      },
+      {
+        "Key": "QuickOrder.Search.resultsAvailable",
+        "Value": "results available"
+      },
+      {
+        "Key": "QuickOrder.Search.resultAvailable",
+        "Value": "result available"
+      },
+      {
+        "Key": "QuickOrder.Search.srInstructions",
+        "Value": "Use arrow keys or Tab to navigate, Enter or Space to select, Escape to close."
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.title",
+        "Value": "Add Products by SKU"
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.helperText",
+        "Value": "Use commas or paragraphs to separate SKUs."
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.textArea.label",
+        "Value": "Enter Multiple SKUs"
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.textArea.placeholder",
+        "Value": "Enter SKUs here..."
+      },
+      {
+        "Key": "QuickOrder.SkuListInput.button",
+        "Value": "Add to List"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.title",
+        "Value": "Add from File"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.helperText",
+        "Value": "File must be in .csv format and include SKU and QTY columns "
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.downloadSample",
+        "Value": "Download sample"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.inputLabel",
+        "Value": "Choose File"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.selectedFile",
+        "Value": "Selected file"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.invalidFile",
+        "Value": "Invalid CSV file"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.emptyFile",
+        "Value": "File is empty"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.missingColumns",
+        "Value": "Must contain SKU and QTY columns"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.extraColumns",
+        "Value": "Must contain only SKU and QTY columns"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.maxRowsExceeded",
+        "Value": "File exceeds maximum of {maxRows} rows"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.skuRequired",
+        "Value": "Row {rowNumber}: SKU is required"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.invalidQuantity",
+        "Value": "Row {rowNumber}: QTY must be a positive integer"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.noValidData",
+        "Value": "File contains no valid data rows"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.onlyCSV",
+        "Value": "Only CSV files are allowed"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.failedToRead",
+        "Value": "Failed to read file"
+      },
+      {
+        "Key": "QuickOrder.CsvFileInput.uploadCSVErrors.failedToParse",
+        "Value": "Failed to parse CSV file"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.title",
+        "Value": "Enter SKU or search by Product Name"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.quantity",
+        "Value": "Quantity: "
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.price",
+        "Value": "Price: "
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.sku",
+        "Value": "SKU"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.remove",
+        "Value": "Remove"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.removeItem",
+        "Value": "Remove item"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.showOptions",
+        "Value": "Show additional options"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.hideOptions",
+        "Value": "Hide additional options"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.additionalOptions",
+        "Value": "Additional options"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.noAdditionalOptions",
+        "Value": "No additional options available"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.emptyList",
+        "Value": "No products in the list"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.productNotFound",
+        "Value": "Product not found"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.productNotFoundDescription",
+        "Value": "The product with SKU {sku} could not be found"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.configurableProductError",
+        "Value": "Configuration required"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.configurableProductErrorDescription",
+        "Value": "Use ProductOptions Slot in QuickOrderItems container to enable configurable product options."
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.configurableOptionsWarning",
+        "Value": "Product configuration required"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.configurableOptionsWarningDescription",
+        "Value": "Please select all required product options before adding to cart"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.productOptions",
+        "Value": "Product Options"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.outOfStock",
+        "Value": "Out of Stock"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.addAllToCart",
+        "Value": "Add to Cart"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.disabledMessage",
+        "Value": "Quick Order feature disabled"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.validationError",
+        "Value": "Product(s) require(s) your attention"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.backendError",
+        "Value": "An error occurred while adding products to the cart"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.success",
+        "Value": "{count} product(s) successfully added to the cart"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.partialSuccess",
+        "Value": "{count} of {total} products were added to the cart. Some products could not be added"
+      },
+      {
+        "Key": "QuickOrder.QuickOrderItem.notification.unexpectedError",
+        "Value": "An unexpected error has occurred"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.imageColumn",
+        "Value": "Image"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.attributesColumn",
+        "Value": "Attributes"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.skuColumn",
+        "Value": "SKU"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.availabilityColumn",
+        "Value": "Availability"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.priceColumn",
+        "Value": "Price"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.minOrderColumn",
+        "Value": "Min Order / Pack Size"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.quantityColumn",
+        "Value": "Quantity"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.subtotalColumn",
+        "Value": "Subtotal"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.clearButton",
+        "Value": "Clear"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.saveToCsvButton",
+        "Value": "Save to CSV"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.collectDataButton",
+        "Value": "Collect Data"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.inStock",
+        "Value": "In Stock"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.outOfStock",
+        "Value": "Out of Stock"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.tableCaption",
+        "Value": "Product Variants Grid"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.quantityLabel",
+        "Value": "Quantity for"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.showAll",
+        "Value": "Show All Items"
+      },
+      {
+        "Key": "QuickOrder.VariantsGrid.showLess",
+        "Value": "Show Less"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "quote-management": {
+    "total": 2,
+    "limit": 2,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "NegotiableQuote.Request.Button.label",
+        "Value": "Request a Quote"
+      },
+      {
+        "Key": "NegotiableQuote.Request.Button.insufficientTotalMessage",
+        "Value": "Minimum cart subtotal of {count} is required to request a quote"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "recommendations": {
+    "total": 3,
+    "limit": 3,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Recommendations.ProductList.addToCart",
+        "Value": "Add To Cart"
+      },
+      {
+        "Key": "Recommendations.ProductList.selectOptions",
+        "Value": "Select Options"
+      },
+      {
+        "Key": "Recommendations.ProductList.viewProduct",
+        "Value": "View Product"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "requisition-list": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {}
+    ],
+    ":colWidths": []
+  },
+  "search": {
+    "total": 21,
+    "limit": 21,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Search.PLP.SortDropdown.sortASC",
+        "Value": "Price: Low to High"
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.productName",
+        "Value": "Product Name"
+      },
+      {
+        "Key": "Search.SearchInput.viewAllButton",
+        "Value": "View All"
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.positionLabel",
+        "Value": "Position"
+      },
+      {
+        "Key": "Search.PLP.Warning.searchError",
+        "Value": "An error occurred while searching."
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.relevanceLabel",
+        "Value": "Most Relevant"
+      },
+      {
+        "Key": "Search.ResultsInfo.products",
+        "Value": "products"
+      },
+      {
+        "Key": "Search.Facet.showLess",
+        "Value": "Show less"
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.title",
+        "Value": "Sort by"
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.sortAttributeDESC",
+        "Value": "{{label}}: High to Low"
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.productLowStock",
+        "Value": "Low Stock"
+      },
+      {
+        "Key": "Search.Facet.clearAll",
+        "Value": "Clear all"
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.productInStock",
+        "Value": "In Stock"
+      },
+      {
+        "Key": "Search.PLP.Warning.noResults",
+        "Value": "Your search returned no results."
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.option",
+        "Value": "Sort by: {{selectedOption}}"
+      },
+      {
+        "Key": "Search.Facet.showMore",
+        "Value": "Show more"
+      },
+      {
+        "Key": "Search.ResultsInfo.resultsFor",
+        "Value": "Results for"
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.sortAttributeASC",
+        "Value": "{{label}}: Low to High"
+      },
+      {
+        "Key": "Search.PLP.Warning.minQueryLength",
+        "Value": "Your search term {SEARCH_PHRASE} has not reached the minimum of {{minQueryLength}} characters."
+      },
+      {
+        "Key": "Search.SearchInput.placeholder",
+        "Value": "Search"
+      },
+      {
+        "Key": "Search.PLP.SortDropdown.sortDESC",
+        "Value": "Price: High to Low"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "wishlist": {
+    "total": 17,
+    "limit": 17,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Wishlist.EmptyWishlist.heading",
+        "Value": "Your wishlist is empty"
+      },
+      {
+        "Key": "Wishlist.Alert.addProduct.message",
+        "Value": "{product} has been added to your wishlist"
+      },
+      {
+        "Key": "Wishlist.Login.logIn",
+        "Value": "Log in"
+      },
+      {
+        "Key": "Wishlist.Alert.moveToCart.heading",
+        "Value": "Moved to cart"
+      },
+      {
+        "Key": "Wishlist.Wishlist.loading",
+        "Value": "Loading..."
+      },
+      {
+        "Key": "ProductItem.TrashActionButton",
+        "Value": "Remove this product from wishlist"
+      },
+      {
+        "Key": "Wishlist.Alert.addProduct.heading",
+        "Value": "Added to wishlist"
+      },
+      {
+        "Key": "ProductItem.CartActionButton",
+        "Value": "Move To Cart"
+      },
+      {
+        "Key": "Wishlist.Alert.moveToCart.message",
+        "Value": "{product} has been moved to your cart"
+      },
+      {
+        "Key": "Wishlist.EmptyWishlist.message",
+        "Value": "Add items by clicking on the heart icon."
+      },
+      {
+        "Key": "Wishlist.Login.sync",
+        "Value": " to sync your saved items across all your devices."
+      },
+      {
+        "Key": "Wishlist.Wishlist.heading",
+        "Value": "Wishlist {count}"
+      },
+      {
+        "Key": "Wishlist.EmptyWishlist.cta",
+        "Value": "Start shopping"
+      },
+      {
+        "Key": "Wishlist.Alert.removeProduct.heading",
+        "Value": "Removed from wishlist"
+      },
+      {
+        "Key": "Wishlist.Alert.viewWishlist",
+        "Value": "View wishlist"
+      },
+      {
+        "Key": "ProductItem.CustomizeActionButton",
+        "Value": "Customize"
+      },
+      {
+        "Key": "Wishlist.Alert.removeProduct.message",
+        "Value": "{product} has been removed from your wishlist"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "dnt": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "dnt-sheet": "*",
+        "dnt-columns": "Key"
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "company-switcher": {
+    "total": 1,
+    "limit": 1,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "",
+        "Value": ""
+      }
+    ],
+    ":colWidths": [
+      50,
+      50
+    ]
+  },
+  "ratings-reviews": {
+    "total": 4,
+    "limit": 4,
+    "offset": 0,
+    "data": [
+      {
+        "Key": "Review.title",
+        "Value": "Reviews"
+      },
+      {
+        "Key": "Review.loading",
+        "Value": "Loading reviews…"
+      },
+      {
+        "Key": "Review.error",
+        "Value": "Unable to load reviews."
+      },
+      {
+        "Key": "Review.retry",
+        "Value": "Try again"
+      }
+    ],
+    ":colWidths": [
+      152,
+      152
+    ]
+  },
+  ":names": [
+    "account",
+    "auth",
+    "cart",
+    "checkout",
+    "company",
+    "global",
+    "order",
+    "payment-services",
+    "pdp",
+    "purchase-order",
+    "quick-order",
+    "quote-management",
+    "recommendations",
+    "requisition-list",
+    "search",
+    "wishlist",
+    "dnt",
+    "company-switcher",
+    "ratings-reviews"
+  ],
+  ":version": 3,
+  ":type": "multi-sheet"
+}
